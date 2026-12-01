@@ -1,46 +1,68 @@
 ---
 name: "rof-fiscal-fator-r"
-description: "ROF Contabilidade - análise do FATOR R do Simples Nacional (Anexo III x Anexo V) para qualquer empresa ou cliente novo: diz se a atividade/CNAE é alcançada pelo Fator R (LC 123/2006, art. 18, §§ 5º-B, 5º-D, 5º-I, 5º-J, 5º-K, 5º-M, 24 a 26), calcula o Fator R mês a mês, o pró-labore mínimo para ficar no Anexo III, compara o DAS no III e no V e explica o que muda em 2027 com a Reforma Tributária (CBS no DAS, opção por IBS/CBS por fora, reduções da saúde e profissões regulamentadas). Também orienta abertura de empresa (MEI x ME, escolha de CNAE) quando o Fator R entra na decisão. Usar quando falarem em Fator R, folha x receita, 28%, pró-labore para Anexo III, Anexo V, planejamento de pró-labore, abertura de CNPJ de profissional de saúde/serviços, ou Simples Nacional em 2027."
+description: "ROF Contabilidade - análise do FATOR R do Simples Nacional (Anexo III x Anexo V) com base legal integral: LC 123/2006 art. 18 §§ 5º-B, 5º-D, 5º-I, 5º-J, 5º-K, 5º-M, 24 a 26 (redação LC 155/2016), LC 214/2025, Resolução CGSN 140/2018 art. 21, 22, 25 e 26 com a redação das Resoluções CGSN 190/2026 e 196/2026 (efeitos a partir de 1º/01/2027: janela de 12 meses antecedentes ao mês anterior ao PA, fator r = 0,28 nos 2 primeiros meses, novos Anexos III e V com CBS e IBS, opção semestral por IBS/CBS no regime regular). Diz se a atividade é alcançada, calcula o Fator R mês a mês pela regra vigente em cada período de apuração, o pró-labore mínimo e o DAS no III x V. Usar quando falarem em Fator R, fator r, folha x receita, 28%, pró-labore para Anexo III, Anexo V, abertura de CNPJ de profissional de saúde/serviços, Resolução CGSN 190 ou 196, ou Simples Nacional em 2027."
 ---
 
-# ROF - Fator R (Simples Nacional): hoje e em 2027
+# ROF - Fator R (Simples Nacional): base legal, regra até 2026 e regra a partir de 2027
 
-Entrega: **parecer curto em linguagem simples** (para o cliente) + **quadro técnico** (para a analista), e,
-quando houver números, a **planilha/saída do script** `fator_r.py`.
+Entrega: **parecer técnico com citação do dispositivo** (para a analista), **resumo em linguagem simples** (para o
+cliente) e, quando houver números, a saída do `scripts/fator_r.py`. Toda afirmação sobre o Fator R deve vir com o
+dispositivo legal. Blogs e sites de contabilidade **não** são fonte: só lei complementar, resolução CGSN e o PGDAS-D.
 
 ## 1. Perguntas antes de analisar (uma mensagem só)
 
-1. CNPJ (se já existe) **ou** descrição exata do que o cliente faz / vai fazer (o serviço real, não só o CNAE).
-2. Faturamento mensal dos últimos 12 meses (ou previsto, se for abertura).
-3. Folha mensal dos últimos 12 meses: pró-labore, salários, 13º, férias, FGTS, INSS patronal (se houver).
-4. Quem são os clientes (pessoa física, clínicas/empresas do Lucro Presumido/Real, órgão público) - pesa na decisão de 2027.
-5. Data de início de atividade (se tiver menos de 12 meses).
+1. CNPJ (se já existe) **ou** descrição exata do serviço prestado (o serviço real, não só o CNAE).
+2. Receita bruta mensal (mercado interno e exportação separados) dos últimos 13 meses, ou a prevista.
+3. Folha mensal efetivamente paga nos últimos 13 meses: pró-labore, salários, 13º, férias, FGTS e CPP recolhidos.
+4. Data de inscrição no CNPJ / início de atividade.
+5. Perfil dos clientes (PF, PJ do Lucro Real/Presumido, órgão público) - pesa na opção por IBS/CBS fora do DAS.
 
-Se a empresa tem skill própria (`rof-contabilidade-<empresa>`), ler o anexo/regime registrado lá primeiro.
+São 13 meses porque, a partir de 2027, a janela pula o mês imediatamente anterior ao período de apuração (seção 4).
+Se a empresa tem skill própria (`rof-contabilidade-<empresa>`), ler o anexo registrado lá primeiro.
 
-## 2. A atividade é alcançada pelo Fator R? (base legal - LC 123/2006, art. 18)
+## 2. Hierarquia das fontes
 
-O texto da lei não usa o nome "Fator R": é a **razão folha de salários ÷ receita bruta** (§5º-J e §5º-M),
-medida nos **12 meses anteriores ao período de apuração** (§5º-K). **≥ 28% → Anexo III; < 28% → Anexo V.**
+| Nível | Norma | O que define |
+|---|---|---|
+| Lei complementar | **LC 123/2006, art. 18, §§ 5º-B, 5º-D, 5º-I, 5º-J, 5º-K, 5º-M, 24, 25 e 26** (redação da LC 155/2016) | Quais atividades, o limite de 28%, o que é folha de salários |
+| Lei complementar | **LC 214/2025** (IBS/CBS) - art. 516 deu nova redação ao art. 3º, §1º e incluiu o §19 da LC 123 (receita bruta); arts. 541 a 544 (revogações, remissões e produção de efeitos); **LC 227/2026** (art. 168: nova redação do art. 22 da LC 123 - repasses do IBS) | Receita bruta (denominador do Fator R), CBS/IBS no DAS, opção pelo regime regular |
+| Regulamento | **Resolução CGSN 140/2018**, arts. 21, 22, 25 e 26 + Anexos III e V | Cálculo do RBT12, do fator "r" e as tabelas |
+| Regulamento | **Resolução CGSN 190/2026** (04/08/2026, DOU 10/08/2026) | Reescreve os arts. 21, 22, 26, 40-C, 40-D e os Anexos da Res. 140 com efeitos a partir de 1º/01/2027 |
+| Regulamento | **Resolução CGSN 196/2026** (16/11/2026, DOU 24/11/2026) | Ajusta a Res. 190, substitui os Anexos I a V (art. 3º), revoga o art. 26, §6º, I a III, da Res. 140 (art. 7º, III) e cria o art. 144-C (fim do regime de caixa) |
 
-### 2.1 Grupo A - Anexo V, vai para o III se folha ≥ 28% (§5º-I + §5º-J)
+**Ponto técnico importante:** no texto compilado da LC 123 (Planalto), os §§ 5º-J, 5º-K, 5º-M, 24, 25 e 26 do art. 18
+continuam com a redação da LC 155/2016. **Não há nota de alteração pela LC 214/2025 nesses parágrafos.** O §5º-K
+ainda diz "doze meses anteriores ao período de apuração". O deslocamento da janela para "12 meses antecedentes ao
+**mês anterior** ao período de apuração" vem da **Resolução CGSN 190/2026** (nova redação do art. 26 da Res. 140),
+que cita como fundamento o art. 18, §24 e o art. 2º, inciso I e §6º da LC 123 (competência do CGSN para regulamentar).
+Para o PGDAS-D a partir de 01/2027 vale a regra da resolução, porque é ela que o sistema aplica. Se o cliente
+questionar a legalidade, registrar a divergência entre o texto da LC (§5º-K) e o da resolução, sem tomar partido.
+
+## 3. Atividades alcançadas (LC 123/2006, art. 18)
+
+O texto legal não usa o nome "Fator R". Fala na razão entre folha de salários e receita bruta (§§ 5º-J e 5º-M). Na
+Resolução CGSN 140, as atividades estão no **art. 25, §1º, inciso V**, e os títulos dos Anexos III e V (Res. 196/2026,
+art. 3º) repetem a regra: Anexo III para os "serviços descritos no inciso V quando o fator 'r' for igual ou superior a
+28%", e Anexo V "quando o fator 'r' for inferior a 28%".
+
+### 3.1 §5º-I + §5º-J: Anexo V, que vira Anexo III se r ≥ 0,28
 | Inciso §5º-I | Atividade |
 |---|---|
 | II | Medicina veterinária |
-| V | Serviços de comissaria, despachantes, tradução e interpretação |
+| V | Serviços de comissaria, de despachantes, de tradução e de interpretação |
 | VI | Engenharia, medição, cartografia, topografia, geologia, geodésia, testes, suporte e análises técnicas e tecnológicas, pesquisa, design, desenho e agronomia |
 | VII | Representação comercial e demais atividades de intermediação de negócios e serviços de terceiros |
 | VIII | Perícia, leilão e avaliação |
 | IX | Auditoria, economia, consultoria, gestão, organização, controle e administração |
 | X | Jornalismo e publicidade |
 | XI | Agenciamento, exceto de mão de obra |
-| XII | Outras atividades de natureza intelectual, técnica, científica, desportiva, artística ou cultural, profissão regulamentada ou não, que não sejam do Anexo III ou IV |
+| XII | Outras atividades do setor de serviços decorrentes de atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, que constitua profissão regulamentada ou não, desde que não sujeitas ao Anexo III ou IV |
 
-(Incisos I, III e IV do §5º-I foram revogados pela LC 155/2016 e as atividades passaram para o §5º-B, abaixo.)
+Os incisos I, III e IV foram revogados pela LC 155/2016: medicina, odontologia e psicologia passaram para o §5º-B.
 
-### 2.2 Grupo B - Anexo III, cai para o V se folha < 28% (§5º-M)
-**§5º-M, I - incisos do §5º-B:**
-| Inciso §5º-B | Atividade |
+### 3.2 §5º-M: Anexo III, que cai para o Anexo V se r < 0,28
+**§5º-M, I: "nos incisos XVI, XVIII, XIX, XX e XXI do § 5º-B"**
+| §5º-B | Atividade |
 |---|---|
 | XVI | Fisioterapia |
 | XVIII | Arquitetura e urbanismo |
@@ -48,103 +70,158 @@ medida nos **12 meses anteriores ao período de apuração** (§5º-K). **≥ 28
 | XX | Odontologia e prótese dentária |
 | XXI | Psicologia, psicanálise, terapia ocupacional, acupuntura, podologia, fonoaudiologia, clínicas de nutrição e de vacinação e bancos de leite |
 
-**§5º-M, II - todo o §5º-D:**
-| Inciso §5º-D | Atividade |
+**§5º-M, II: "no § 5º-D"** (o parágrafo inteiro, sem restrição de inciso)
+| §5º-D | Atividade |
 |---|---|
 | I | Administração e locação de imóveis de terceiros |
-| II | Academias de dança, capoeira, ioga e artes marciais |
-| III | Academias de atividades físicas, desportivas, natação e escolas de esportes |
-| IV | Elaboração de programas de computador, inclusive jogos, desenvolvidos no estabelecimento do optante |
+| II | Academias de dança, de capoeira, de ioga e de artes marciais |
+| III | Academias de atividades físicas, desportivas, de natação e escolas de esportes |
+| IV | Elaboração de programas de computadores, inclusive jogos eletrônicos, desenvolvidos em estabelecimento do optante |
 | V | Licenciamento ou cessão de direito de uso de programas de computação |
-| VI | Planejamento, confecção, manutenção e atualização de páginas eletrônicas, no estabelecimento do optante |
+| VI | Planejamento, confecção, manutenção e atualização de páginas eletrônicas, em estabelecimento do optante |
 | IX | Empresas montadoras de estandes para feiras |
 | XII | Laboratórios de análises clínicas ou de patologia clínica |
-| XIII | Tomografia, diagnóstico por imagem, registros gráficos e métodos óticos, ressonância magnética |
+| XIII | Tomografia, diagnósticos médicos por imagem, registros gráficos e métodos óticos, ressonância magnética |
 | XIV | Serviços de prótese em geral |
 
-> Atenção: pela letra do §5º-M, II o §5º-D inteiro está sujeito ao Fator R (inclusive locação/administração de
-> imóveis de terceiros e academias). Parte do mercado ainda trata academias e administração de imóveis como Anexo III
-> direto. Antes de afirmar, conferir o **Anexo VI da Resolução CGSN 140/2018** (tabela CNAE x anexo) e o histórico
-> do DAS da empresa; se houver divergência, dizer que há divergência e recomendar manter folha ≥ 28% por segurança.
+Pela letra do §5º-M, II, todo o §5º-D está sujeito ao fator r, inclusive locação e administração de imóveis de
+terceiros e academias. Se o PGDAS-D ou o histórico da empresa vier tratando essas atividades como Anexo III fixo,
+apontar a divergência com o dispositivo e recomendar manter r ≥ 0,28.
 
-### 2.3 NÃO alcançadas pelo Fator R
-- **Anexo III direto:** creche e ensino, agência de correios, agência de viagem, autoescola, lotérica, instalação/reparos/
-  manutenção, transporte municipal, **escritórios contábeis**, produções culturais, **corretagem de seguros** (§5º-B XVII),
-  **estética e beleza** (9602-5/01 e 9602-5/02) e os serviços residuais do §5º-F.
-- **Anexo IV** (§5º-C): construção civil, vigilância, limpeza, paisagismo, **advocacia** - CPP fora do DAS, sem Fator R.
-- **MEI:** não tem Fator R (DAS fixo).
+### 3.3 Fora do Fator R
+- **§5º-B, demais incisos (Anexo III fixo):** I ensino; II agência de correios; III agência de viagem; IV autoescola;
+  V lotérica; IX instalação, reparos e manutenção; XIII transporte municipal; **XIV escritórios contábeis**;
+  XV produções culturais; **XVII corretagem de seguros** (o §5º-M não inclui o XVII).
+- **§5º-F (residual):** serviços não listados vão para o Anexo III fixo. Exemplos: estética e beleza
+  (9602-5/01 e 9602-5/02) e massoterapia não acupuntural.
+- **§5º-C (Anexo IV):** construção, vigilância, limpeza, paisagismo, advocacia.
+- **MEI (art. 18-A):** valor fixo, sem fator r. Em 2027-2028 o DAS do MEI passa a incluir CBS (R$ 0,994) e IBS
+  (R$ 0,006), conforme o Anexo XIII da Res. 140, incluído pela Res. 190.
 
-### 2.4 Casos frequentes no escritório
-| Caso | Conclusão |
+### 3.4 Casos do escritório
+| Caso | Enquadramento |
 |---|---|
-| Massoterapia / práticas integrativas (8690-9/01) | Não está listada no §5º-B XXI (salvo acupuntura). Tende ao Anexo III direto (residual). Divergência no mercado → recomendar pró-labore ≥ 28% por segurança. Não é permitida ao MEI. |
-| Massagem estética (9602-5/02) | Anexo III direto; permitida ao MEI. |
-| Fisioterapia | Fator R (§5º-M, I + §5º-B XVI). |
-| Médico, dentista, psicólogo, nutricionista, fono | Fator R (§5º-B XIX a XXI). |
-| Software / TI | Desenvolvimento e licenciamento: §5º-D IV/V (Fator R); consultoria/suporte em TI: §5º-I VI/IX (Fator R). |
-| Representação comercial | §5º-I VII (Fator R). |
-| Contabilidade | Anexo III direto (§5º-B XIV), sem Fator R. |
+| Massoterapia (8690-9/01) | Não está no §5º-B XXI, salvo acupuntura, nem no §5º-D. Vai para o §5º-F, **Anexo III fixo**. Não é permitida ao MEI. Se houver acupuntura, aplica-se o §5º-B XXI e o fator r. |
+| Massagem estética (9602-5/02) | §5º-F, Anexo III fixo. Permitida ao MEI. |
+| Fisioterapia | §5º-B XVI + §5º-M, I: fator r. |
+| Médico, dentista, psicólogo, nutricionista, fonoaudiólogo, terapeuta ocupacional | §5º-B XIX a XXI + §5º-M, I: fator r. |
+| Software e sites | §5º-D IV a VI + §5º-M, II: fator r. |
+| Consultoria e suporte em TI | §5º-I VI ou IX: fator r. |
+| Representação comercial | §5º-I VII: fator r. |
+| Contabilidade | §5º-B XIV: Anexo III fixo. |
 
-O anexo é da **atividade efetivamente prestada em cada nota** (item da LC 116 + discriminação), não só do CNAE principal.
+O anexo é o da **atividade efetivamente prestada em cada nota** (item da LC 116 + discriminação), não só o do CNAE principal.
 
-## 3. O que entra na folha (§§ 24 a 26 do art. 18)
+## 4. Regra de cálculo: até 2026 x a partir de 2027
 
-**Entra** (efetivamente pago nos 12 meses anteriores ao mês de apuração): salários, **pró-labore**, 13º, férias + 1/3,
-horas extras e demais remunerações a pessoas físicas por trabalho, **FGTS** recolhido e **contribuição patronal
-previdenciária (CPP/INSS patronal)** recolhida. Só valem remunerações declaradas no eSocial/DCTFWeb (art. 32, IV, Lei 8.212/91 - §25).
+### 4.1 Composição da folha (inalterada) - LC 123, art. 18, §§ 24 a 26; Res. 140, art. 26, §1º
+- **Entra:** o montante **pago** a título de remuneração a pessoas físicas pelo trabalho e de **pró-labore**,
+  **mais** a contribuição patronal previdenciária (CPP) e o FGTS **efetivamente recolhidos**.
+- **Só vale o que foi informado** na forma do art. 32, IV, da Lei 8.212/1991 (§25). Hoje isso significa eSocial e DCTFWeb.
+- **Não entra (§26):** aluguéis e distribuição de lucros.
+- Regime de caixa da folha: conta o mês do **pagamento**, não o da competência.
 
-**Não entra** (§26): **distribuição de lucros** e **aluguéis**. Também não entram RPA de prestador PJ, estagiário
-sem declaração, retiradas não declaradas.
+### 4.2 Até o PA de dezembro/2026 - Res. 140, art. 26 (redação anterior) + LC 123, §5º-K
+- FS12 e RBT12 = **12 meses anteriores ao período de apuração (PA)**.
+- Exemplo: no PA de 11/2026, a base vai de 11/2025 a 10/2026.
 
-## 4. Cálculo
+### 4.3 A partir do PA de janeiro/2027 - Res. 140 com redação da Res. 190/2026 (efeitos em 1º/01/2027, art. 9º, II, na redação da Res. 196)
+- **Art. 26, I:** folha "nos 12 (doze) meses antecedentes ao **mês anterior** ao período de apuração".
+- **Art. 26, II:** receita bruta total acumulada, **mercados interno e externo**, no mesmo período.
+- **Art. 26, §5º, IV e V:** FS12 e RBT12r medidos nos 12 meses antecedentes ao mês anterior ao PA.
+- **Art. 21, II, "a":** o RBT12 da alíquota também passa a ser a "receita bruta acumulada nos doze meses
+  antecedentes ao mês anterior ao do período de apuração".
+- **Exemplo:** no PA de **01/2027**, a base vai de **12/2025 a 11/2026**. O mês de 12/2026 fica de fora.
+- **Transição:** o PA de 12/2026 usa 12/2025 a 11/2026, e o PA de 01/2027 usa a mesma janela. Um mesmo mês de
+  folha ou receita pode pesar em dois PAs seguidos, e um aumento de pró-labore só passa a contar com dois meses de atraso.
+  **Planejamento:** para ter r ≥ 0,28 no PA X, o pró-labore precisa estar pago até o mês X-2.
+
+### 4.4 Início de atividade a partir de 2027
+- **Art. 2º, IV:** empresa em início de atividade é a inscrita no CNPJ até o fim do ano-calendário da inscrição.
+- **Art. 22, §2º, I:** no 1º e no 2º mês de atividade, aplica-se a **alíquota da 1ª faixa** do anexo.
+- **Art. 26, §6º:** "O fator 'r' referente aos 2 (dois) primeiros meses de início de atividades será considerado
+  **0,28**". Na prática, o Anexo III vale automaticamente nos dois primeiros meses.
+- **Art. 22, §2º, II:** do 3º ao 13º mês, RBT12 = média aritmética da receita dos meses antecedentes ao mês anterior
+  ao PA × 12.
+- **Art. 26, §4º:** com mais de 2 e menos de 14 meses de atividade, a folha é anualizada pelo mesmo critério da receita.
+- **Art. 22, §4º:** a partir do 14º mês, aplica-se a regra geral.
+- A Res. 196/2026, no art. 7º, III, revogou os incisos I a III do §6º do art. 26 da Res. 140, que traziam a regra antiga
+  de início de atividade.
+- O §7º do art. 26 trata do cálculo após o 2º mês. Os incisos não estavam no texto consultado: conferir no DOU antes de citar.
+
+### 4.5 Tabelas - Anexos III e V da Res. 140 (substituídos pela Res. 196/2026, art. 3º)
+| Faixa (RBT12) | Anexo III nominal / dedução | Anexo V nominal / dedução |
+|---|---|---|
+| 1ª até 180.000 | 6,00% / 0 | 15,50% / 0 |
+| 2ª até 360.000 | 11,20% / 9.360 | 18,00% / 4.500 |
+| 3ª até 720.000 | 13,50% / 17.640 | 19,50% / 9.900 |
+| 4ª até 1.800.000 | 16,00% / 35.640 | 20,50% / 17.100 |
+| 5ª até 3.600.000 | 21,00% / 125.640 | 23,00% / 62.100 |
+| 6ª até 4.800.000 | **32,90%** (2027-2028) e **33,00%** (2029 em diante) / 648.000 | **30,40%** (2027-2028) e **30,50%** (2029 em diante) / 540.000 |
+
+**Partilha da 1ª faixa** (CBS no lugar de PIS/Cofins; IBS entra aos poucos no lugar do ISS):
+| Ano | Anexo III CBS / IBS | Anexo V CBS / IBS |
+|---|---|---|
+| 2027-2028 | 15,43% / 0,17% | 16,96% / 0,19% |
+| 2029 | 15,60% / 3,35% | 17,15% / 1,40% |
+| 2030 | 15,60% / 6,70% | 17,15% / 2,80% |
+| 2031 | 15,60% / 10,05% | 17,15% / 4,20% |
+| 2032 | 15,60% / 13,40% | 17,15% / 5,60% |
+| 2033 | 15,60% / 33,50% | 17,15% / 14,00% |
+
+A alíquota total do anexo, escolhida pelo fator r, já contém CBS e IBS. Quanto ao ISS, a Res. 140, art. 21, III
+(redação da Res. 196) limita o percentual efetivo a 5% e redistribui a diferença aos tributos federais e ao IBS da
+mesma faixa.
+
+## 5. Opção por IBS/CBS fora do DAS e efeito sobre o Fator R
+
+- **Res. 140, art. 40-C** (incluído pela Res. 190): o optante pode apurar IBS e CBS pelo regime regular da LC 214.
+  Nesse caso, essas parcelas não são cobradas no DAS.
+- **Art. 22-A:** quem opta paga o DAS do art. 22 **deduzidas as parcelas de CBS e IBS da faixa**. O fator r continua
+  escolhendo o anexo para o restante: IRPJ, CSLL, CPP e ISS ou ICMS.
+- **Art. 40-D:** a opção é semestral e irretratável.
+  - Semestre que começa em janeiro: opção de 1º a 30/09 do ano anterior.
+  - Semestre que começa em julho: opção de 1º a 31/03.
+  - Sem renúncia, a opção se mantém nos semestres seguintes (§1º).
+  - Cancelamento (§2º, redação da Res. 196): de 1º a 30/11, para a opção de setembro, e de 1º a 31/05, para a de março.
+  - Empresa nova faz a opção junto com a do Simples, com efeitos desde a inscrição no CNPJ (§§3º e 4º).
+- **Art. 40-E:** quem recebeu ressarcimento de créditos de IBS/CBS no ano corrente ou no anterior fica impedido de
+  recolhê-los pelo DAS (LC 214, art. 41, §5º).
+- **Receita bruta:** os valores de IBS e CBS recolhidos no regime regular **não integram a receita bruta**
+  (Res. 140, art. 2º, §5º, VIII, redação da Res. 190). Isso afeta o denominador do fator r.
+- **Regime de caixa:** a Res. 140, art. 144-C (incluído pela Res. 196) manda o optante pelo regime de caixa em 2026
+  levar os valores não recebidos até 31/12/2026 para a base de dezembro/2026. Isso aumenta a receita de 12/2026, que
+  entra no RBT12 dos PAs de 2027.
+
+## 6. Cálculo
 
 ```bash
 S=.claude/skills/rof-fiscal-fator-r/scripts
-python3 $S/fator_r.py --receitas receitas.csv --folhas folhas.csv --mes 2026-12
-python3 $S/fator_r.py --simular --receita-mensal 8000           # abertura / planejamento
+python3 $S/fator_r.py --receitas receitas.csv --folhas folhas.csv --mes 2027-01 [--inicio 2026-10]
+python3 $S/fator_r.py --simular --receita-mensal 8000 [--folha-mensal 2240] [--ano 2027]
 ```
+- CSV com uma linha por mês, no formato `AAAA-MM;valor`. A folha já deve vir com FGTS e CPP recolhidos, pelo mês do pagamento.
+- O script escolhe a regra pelo PA: até 12/2026 usa os 12 meses anteriores; a partir de 01/2027 usa os 12 meses
+  antecedentes ao mês anterior. Aplica a regra de início de atividade, as tabelas do ano, o pró-labore mínimo e o DAS no III e no V.
+- Pró-labore mínimo sem outra folha: o necessário para FS12 ≥ 0,28 × RBT12. Somar ao custo o INSS de 11% do sócio
+  e o IRRF, e comparar o custo total, não só o DAS.
 
-- `receitas.csv` / `folhas.csv`: `AAAA-MM;valor` por linha.
-- O script mostra RBT12, folha 12 meses, Fator R, anexo, alíquota efetiva no III e no V, DAS de cada um,
-  **pró-labore mínimo** para chegar a 28% e a economia mensal.
-- Pró-labore mínimo (sem funcionários, Anexo III com CPP dentro do DAS): `0,28 × RBT12 ÷ 12` por mês.
-  Somar ao custo o INSS de 11% do sócio (até o teto) e o IRRF da tabela progressiva - comparar **custo total**, não só o DAS.
-- **Início de atividade** (art. 18, §2º): RBT12 proporcional = média da receita dos meses de atividade × 12
-  (no 1º mês, a receita do próprio mês × 12). Fazer o mesmo com a folha. Conferir a regra vigente da Resolução CGSN 140
-  para os primeiros meses (ver §5 sobre a mudança anunciada para 2027).
+## 7. Como entregar
+1. **Parecer técnico:** atividade → dispositivo (LC 123, art. 18, §...) → anexo; regra do período (seção 4.2 ou 4.3,
+   com o artigo da Res. 140 e a resolução que deu a redação); cálculo; alertas.
+2. **Resumo para o cliente:** se a atividade é ou não de Fator R, o pró-labore mínimo e até quando ele precisa ser
+   pago, o DAS no III e no V e o que muda em 2027.
+3. **Alertas obrigatórios:**
+   - Atividade da nota diferente do CNAE.
+   - Folha não declarada no eSocial ou na DCTFWeb.
+   - Distribuição de lucros sendo usada como se fosse pró-labore.
+   - r entre 0,28 e 0,30.
+   - Aumento de pró-labore feito tarde demais para a janela de 2027 (X-2).
+   - Divergência entre o texto da LC e o da resolução.
+4. Se a analista firmar uma interpretação, registrar aqui na seção 3.4, com data e dispositivo.
 
-Fórmulas: Fator R = folha12 ÷ RBT12. Alíquota efetiva = (RBT12 × alíquota nominal − parcela a deduzir) ÷ RBT12.
-
-## 5. O que muda em 2027 (Reforma Tributária - EC 132/2023, LC 214/2025 e LC 227/2026)
-
-**O que NÃO muda:** o Fator R continua. A lista de atividades, os 28%, a composição da folha (§§ 5º-J, 5º-K, 5º-M, 24-26)
-não foram alterados pela LC 214/2025 (conferido no texto compilado da LC 123 no Planalto). A LC 214 alterou o conceito
-de receita bruta (art. 3º, §1º e §19 da LC 123) - isso mexe no **denominador** do Fator R; conferir caso a caso.
-
-**O que muda:**
-1. **CBS no lugar do PIS/Cofins dentro do DAS** a partir de 01/2027. A partilha do DAS muda, mas a alíquota total
-   do anexo continua sendo escolhida pelo Fator R. IBS entra no DAS gradualmente no lugar de ICMS/ISS de 2029 a 2033.
-2. **Opção por recolher IBS/CBS por fora do DAS (regime regular / "híbrido")**: semestral. Para efeitos em 2027 a
-   janela foi em setembro/2026 (fontes divergem nos prazos - confirmar no Portal do Simples). Quem opta paga IBS/CBS
-   com alíquota cheia e crédito pleno; o **Fator R passa a valer só para o restante do DAS** (IRPJ, CSLL, CPP e ISS/ICMS
-   enquanto existirem). MEI não tem essa opção.
-3. **Clientes PJ (clínicas, empresas do Lucro Real/Presumido):** no DAS, o crédito de IBS/CBS que o cliente toma é só
-   o valor efetivamente recolhido no DAS (baixo). Se o cliente pressionar por crédito, simular o regime regular.
-4. **Reduções do regime regular** (só importam se optar por fora do DAS): serviços de saúde do Anexo III da LC 214
-   com **redução de 60%**; profissões intelectuais regulamentadas (medicina, odontologia, fisioterapia, psicologia,
-   engenharia, arquitetura, contabilidade etc.) com **redução de 30%**. Massoterapia e terapias não regulamentadas
-   **não** têm redução garantida - conferir a lista.
-5. **Período de apuração / primeiros meses:** fontes de mercado (2026) falam em deslocar a janela de 12 meses
-   (ex.: DAS de jan/2027 usando dez/2025 a nov/2026) e em Fator R fixo de 0,28 nos 2 primeiros meses de atividade,
-   por regulamentação do CGSN. **Não confirmado no texto da LC 123** - antes de usar, conferir a Resolução CGSN
-   vigente e o PGDAS-D. Até confirmar, calcular pela regra atual e avisar.
-
-## 6. Como entregar
-
-1. **Parecer para o cliente** (curto, sem juridiquês): a atividade é ou não Fator R; qual pró-labore mínimo;
-   quanto paga no III x V; o que muda em 2027 para ele.
-2. **Quadro técnico:** atividade → dispositivo legal → anexo; cálculo mês a mês; alertas.
-3. **Alertas obrigatórios:** atividade da nota diferente do CNAE; folha não declarada no eSocial; distribuição de lucros
-   sendo usada como "pró-labore"; Fator R oscilando perto de 28% (risco de cair no V num mês); divergência de
-   interpretação (dizer que é divergência).
-4. Quando a analista decidir uma interpretação (ex.: academias Anexo III direto), registrar aqui na seção 2.4.
+## 8. Pendências de conferência no DOU
+- Res. CGSN 196/2026: texto lido em réplica (LegisWeb), não no DOU, porque o in.gov.br estava fora do ar. Conferir as tabelas.
+- Res. 140, art. 26, §7º: incisos não localizados.
+- LC 123, art. 13, §§10 e 11, citados pela Res. 190 como base da opção por IBS/CBS: não aparecem no texto compilado
+  do Planalto consultado. Conferir na LC 214/2025 (disposições finais) ou na LC 227/2026.
