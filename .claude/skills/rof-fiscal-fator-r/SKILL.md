@@ -1,6 +1,6 @@
 ---
 name: "rof-fiscal-fator-r"
-description: "ROF Contabilidade - análise do FATOR R do Simples Nacional (Anexo III x Anexo V) com base legal integral: LC 123/2006 art. 18 §§ 5º-B, 5º-D, 5º-I, 5º-J, 5º-K, 5º-M, 24 a 26 (redação LC 155/2016), LC 214/2025, Resolução CGSN 140/2018 art. 21, 22, 25 e 26 com a redação das Resoluções CGSN 190/2026 e 196/2026 (efeitos a partir de 1º/01/2027: janela de 12 meses antecedentes ao mês anterior ao PA, fator r = 0,28 nos 2 primeiros meses, novos Anexos III e V com CBS e IBS, opção semestral por IBS/CBS no regime regular). Diz se a atividade é alcançada, calcula o Fator R mês a mês pela regra vigente em cada período de apuração, o pró-labore mínimo e o DAS no III x V. Usar quando falarem em Fator R, fator r, folha x receita, 28%, pró-labore para Anexo III, Anexo V, abertura de CNPJ de profissional de saúde/serviços, Resolução CGSN 190 ou 196, ou Simples Nacional em 2027."
+description: "ROF Contabilidade - análise do FATOR R do Simples Nacional (Anexo III x Anexo V) com base legal integral: LC 123/2006 art. 18 §§ 5º-B, 5º-D, 5º-I, 5º-J, 5º-K, 5º-M, 24 a 26 (redação LC 155/2016), LC 214/2025, Resolução CGSN 140/2018 art. 21, 22, 25 e 26 com a redação das Resoluções CGSN 190/2026 e 196/2026 (efeitos a partir de 1º/01/2027: janela de 12 meses antecedentes ao mês anterior ao PA, fator r = 0,28 nos 2 primeiros meses, novos Anexos III e V com CBS e IBS, opção semestral por IBS/CBS no regime regular). Diz se a atividade é alcançada, calcula o Fator R mês a mês pela regra vigente em cada período de apuração, o pró-labore mínimo e o DAS no III x V. Usar quando falarem em Fator R, fator r, folha x receita, 28%, pró-labore para Anexo III, Anexo V, abertura de CNPJ de profissional de saúde/serviços, Resolução CGSN 190 ou 196, ou Simples Nacional em 2027. Também gera o Word 'Panorama Simples Nacional 2027 - Fator R' (palestra/reunião), orienta abertura de CNPJ de massoterapeuta/terapeuta/profissional de saúde (MEI x ME, CNAE 9602-5/02 x 8690-9/01, exigência das clínicas) e traz calendário e checklist de 2027 (20/12/2026 informação prévia de receita e folha, fim do regime de caixa art. 144-C)."
 ---
 
 # ROF - Fator R (Simples Nacional): base legal, regra até 2026 e regra a partir de 2027
@@ -193,6 +193,112 @@ mesma faixa.
   levar os valores não recebidos até 31/12/2026 para a base de dezembro/2026. Isso aumenta a receita de 12/2026, que
   entra no RBT12 dos PAs de 2027.
 
+## 5-A. Outras mudanças de 2027 que mexem no Fator R
+
+### Receita bruta mais ampla (denominador)
+- LC 123, art. 3º, §1º (redação da LC 214/2025, art. 516): inclui "as demais receitas da atividade ou objeto principal".
+  O §19 (incluído pela LC 214) manda considerar "todas as atividades econômicas exercidas".
+- Res. 140, art. 2º (redação da Res. 190):
+  - **§3º-A:** operações com bens materiais ou imateriais, inclusive direitos, ou com serviços.
+  - **§4º:** gorjetas não repassadas integralmente aos trabalhadores; royalties, aluguéis e demais receitas de cessão
+    de direito de uso ou gozo.
+  - **§5º, VII a IX (não integram):** rendimentos de aplicações financeiras; IBS e CBS do regime regular; gorjetas
+    repassadas integralmente.
+- **Efeito:** aluguel, royalties e licenciamento passam a pesar no RBT12r e reduzem o r.
+
+### Fim do regime de caixa - Res. 140, art. 144-C (incluído pela Res. 196/2026)
+- Quem estava no regime de caixa em 2026 leva tudo o que tiver a receber em 31/12/2026, "ainda que de parcelas não
+  vencidas", para a base de **dez/2026**. O recebimento posterior não é tributado de novo (§1º).
+- Devolução ou cancelamento a partir de 01/01/2027 de operação tributada até 31/12/2026 é ajustado no período
+  original (§2º).
+- **Efeito no Fator R:** dez/2026 entra no RBT12r dos PAs de **fev/2027 a jan/2028**. O r cai durante 12 PAs.
+  - Exemplo: receita de R$ 8.000/mês, R$ 20.000 a receber e pró-labore de R$ 2.240. O RBT12r de fev/2027 fica em
+    R$ 116.000 e o r em 23,2%, o que leva ao Anexo V.
+  - Simular sempre e, se preciso, ajustar o pró-labore já a partir de dez/2026.
+
+### Informação prévia de receita e folha - Res. 140, arts. 144-D e 144-E (Res. 190; efeitos imediatos pelo art. 9º, I)
+- **Quem informa:**
+  - empresas cuja opção pelo Simples produz efeitos em 01/01/2027 e que em 2026 não estavam no Simples ou
+    estiveram só em parte do ano;
+  - ex-MEI desenquadrado do Simei em 2026.
+  - Não se aplica a empresa nova que está no Simples desde a inscrição (§1º).
+- **Onde:** módulo "Receitas Anteriores à Opção" do PGDAS-D, pré-preenchido com dados da EFD-Contribuições e do eSocial (§§2º e 3º).
+- **Prazos:** dez/2025 a nov/2026 até **20/12/2026**; dez/2026 até **20/01/2027**.
+- **Sem manifestação, vale o pré-preenchimento**, inclusive para a alíquota efetiva disponibilizada aos emissores de
+  documentos fiscais. Um pró-labore fora do eSocial reduz a FS12 e o r.
+
+### Crédito do cliente PJ e alíquota nos documentos fiscais
+- O adquirente só se credita de IBS e CBS no limite do valor efetivamente devido no DAS. No Anexo III, 1ª faixa,
+  isso é cerca de 0,94% da nota (6% × 15,6%).
+- Havendo divergência entre a nota e o PGDAS-D, prevalece o PGDAS-D (Res. 196).
+- A alíquota efetiva calculada com o RBT12 e a FS12 é disponibilizada aos emissores (art. 144-E, parágrafo único;
+  LC 123, art. 23, §2º). Erro na folha aparece também nas notas.
+- **Pendente:** conferir no DOU o dispositivo exato da LC 214 sobre o crédito do adquirente antes de citar.
+
+### Outros pontos
+- **ISS retido:** no mês de início de atividade e no seguinte, a alíquota é de 2% (Res. 140, art. 27, II).
+- **MEI 2027-2028:** valor fixo com CBS de R$ 0,994 e IBS de R$ 0,006 (Anexo XIII da Res. 140, incluído pela Res. 190).
+
+### Calendário
+| Data | Evento | Base |
+|---|---|---|
+| até 20/12/2026 | Receita e folha de dez/2025 a nov/2026 de quem entra no Simples em 01/01/2027 | art. 144-E, I |
+| 31/12/2026 | Fim do regime de caixa; o saldo a receber entra em dez/2026 | art. 144-C |
+| 01/01/2027 | Novas regras: janela, tabelas, CBS e IBS no DAS | Res. 190, art. 9º, II |
+| 20/01/2027 | Informar a competência de dez/2026 | art. 144-E, II |
+| fev/2027 | Primeiro DAS (PA jan/2027) com as regras novas | art. 26 |
+| 01 a 31/03/2027 | Opção por IBS e CBS no regime regular para o 2º semestre de 2027 | art. 40-D, II |
+| 01 a 31/05/2027 | Cancelamento da opção de março | art. 40-D, §2º, II |
+| 01 a 30/09/2027 | Opção para o 1º semestre de 2028 (cancelamento de 01 a 30/11) | art. 40-D, I e §2º, I |
+| 2029 a 2033 | O IBS cresce no DAS no lugar do ISS | Anexos III e V |
+
+### Checklist para empresas do Fator R
+1. Classificar a atividade de cada nota: Grupo A (§5º-I), Grupo B (§5º-M) ou fora do Fator R.
+2. Calcular o r de jan/2027 a mar/2027 pela nova janela.
+3. Revisar o pró-labore agora, pela regra PA-2, com margem: mirar 30%.
+4. Conferir eSocial e DCTFWeb: o que não está declarado não conta e alimenta o pré-preenchimento.
+5. Simular dez/2026 para quem usa regime de caixa.
+6. Separar aluguel, royalties e cessão de direitos, que agora entram no denominador.
+7. Para quem entra no Simples em 01/01/2027, inclusive ex-MEI: conferir o PGDAS-D até 20/12/2026.
+8. Mapear os clientes PJ e avaliar a opção por IBS e CBS fora do DAS na janela de março/2027.
+9. Revisar contratos e preços com clínicas e empresas, porque o crédito fica limitado ao que é pago no DAS.
+10. Documentar a interpretação adotada nos casos com divergência (§5º-D e §5º-F).
+
+## 5-B. Abertura de CNPJ de profissional de saúde ou terapia (MEI x ME)
+
+Usar quando o cliente vai abrir empresa para atender clínicas.
+
+| CNAE | Descrição | MEI? | Simples | Item da LC 116 na nota |
+|---|---|---|---|---|
+| 9602-5/02 | Estética e outros cuidados com a beleza | Sim | Anexo III fixo (§5º-F) | 6.02 (esteticistas, tratamento de pele) |
+| 8690-9/01 | Práticas integrativas e complementares em saúde | Não | Anexo III fixo, salvo acupuntura (§5º-B XXI, fator r) | 4.09 (terapias de qualquer espécie) |
+| 8690-9/99 | Outras atividades de atenção à saúde | Não | Conforme a atividade | 4.09 ou o item próprio |
+
+- **MEI não tem fator r** (DAS fixo, art. 18-A). Se o cliente "vai entrar no Fator R", ele vai ser ME no Simples.
+- **Clínica de saúde recusa o CNAE de estética** quando o serviço é terapêutico. Os motivos: a nota não corresponde
+  ao serviço; a Vigilância Sanitária, o CNES e os convênios exigem atividade de saúde; e a própria tributação da clínica.
+  Antes de abrir, o cliente deve perguntar às clínicas qual CNAE e qual item da LC 116 elas exigem.
+- **Recomendação padrão** para quem atende clínicas como terapeuta:
+  - SLU no Simples, com o 8690-9/01 como CNAE principal e o 9602-5/02 como secundário;
+  - pró-labore de pelo menos 28% por segurança, mesmo quando a atividade for Anexo III fixo;
+  - contrato de prestação de serviços com autonomia, para evitar vínculo empregatício;
+  - guardar os certificados dos cursos (a Lei 3.968/1961 trata da profissão de massagista).
+- **Limite do MEI:** R$ 81 mil/ano. Para 2027, conferir se houve alteração.
+
+## 5-C. Entregas prontas
+
+- **Panorama 2027 em Word** (apresentação ou reunião com clientes):
+  ```bash
+  node .claude/skills/rof-fiscal-fator-r/scripts/gera_panorama_docx.js Panorama_Fator_R_2027.docx
+  ```
+  São 12 páginas: visão geral, base normativa, o que permanece, as 10 mudanças com base legal, exemplo numérico,
+  calendário, checklist, controvérsias e referências. O conteúdo está no script; ao mudar a norma, atualizar o
+  script e esta skill juntos. O texto também está em `references/panorama-2027.md`. Versão gerada em 02/12/2026
+  para a apresentação de 15/12/2026, também em `Fator-R-2027/` na raiz do repositório.
+- **Roteiro de reunião com o cliente:** usar a seção 5-B (pontos 1 a 9 em linguagem simples) e a frase de fechamento:
+  "Se você só fizer estética, o MEI resolve. Se vai atender clínicas como terapeuta, o certo é empresa no Simples,
+  com pró-labore bem definido."
+
 ## 6. Cálculo
 
 ```bash
@@ -220,8 +326,16 @@ python3 $S/fator_r.py --simular --receita-mensal 8000 [--folha-mensal 2240] [--a
    - Divergência entre o texto da LC e o da resolução.
 4. Se a analista firmar uma interpretação, registrar aqui na seção 3.4, com data e dispositivo.
 
+## 7-A. Arquivos da skill
+- `scripts/fator_r.py`: calculadora (regra até 2026 e regra a partir de 2027, início de atividade, Anexos III e V).
+- `scripts/gera_panorama_docx.js`: gera o Word do panorama 2027.
+- `references/panorama-2027.md`: texto integral do panorama, para consulta rápida ou para responder perguntas.
+- `references/res-cgsn-190-trechos.md`: trechos literais da Res. CGSN 190/2026 (arts. 2º, 21, 22, 22-A, 26, 27,
+  40-C a 40-E, 144-D, 144-E e 9º). Usar para citar o texto exato. Ler antes de afirmar qualquer regra de 2027.
+
 ## 8. Pendências de conferência no DOU
 - Res. CGSN 196/2026: texto lido em réplica (LegisWeb), não no DOU, porque o in.gov.br estava fora do ar. Conferir as tabelas.
 - Res. 140, art. 26, §7º: incisos não localizados.
+- Dispositivo exato da LC 214/2025 sobre o crédito do adquirente de optante do Simples.
 - LC 123, art. 13, §§10 e 11, citados pela Res. 190 como base da opção por IBS/CBS: não aparecem no texto compilado
   do Planalto consultado. Conferir na LC 214/2025 (disposições finais) ou na LC 227/2026.
