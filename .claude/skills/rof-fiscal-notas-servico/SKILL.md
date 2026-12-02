@@ -45,10 +45,15 @@ se continuar a dúvida, dizer que é dúvida.
   "conferir"/"?", decidir e gravar `"anexo"` na nota (com o porquê em `"apontamentos"`). Quando a analista definir um anexo
   diferente do da tabela, **atualizar `ITENS_LC116`** para valer nas próximas empresas.
 - Uma empresa pode ter receitas em anexos diferentes no mesmo mês: o quadro separa por anexo.
-- **Anexo III** direto: contabilidade, fisioterapia, academias, ensino, estética/beleza, corretagem, agência de viagem,
-  software (§5º-D), manutenção/reparos, transporte municipal, locação de bens móveis etc.
-- **Anexo V (Fator R)** (§5º-I e §5º-J): medicina, odontologia, psicologia, nutrição, fono, engenharia, arquitetura,
-  consultoria, auditoria, publicidade, representação comercial, intermediação, despachante, tradução, TI (consultoria/suporte) etc.
+- **Anexo III** direto: contabilidade (§5º-B XIV), corretagem de seguros (§5º-B XVII), ensino, estética/beleza,
+  massoterapia e práticas integrativas (§5º-F), agência de viagem, manutenção/reparos, transporte municipal, locação de bens móveis etc.
+- **Anexo V (Fator R)**, que vira III com folha ≥ 28%:
+  - §5º-I + §5º-J: engenharia, consultoria, auditoria, publicidade, representação comercial, intermediação,
+    despachante, tradução, veterinária, TI (consultoria/suporte) etc.;
+  - §5º-M I: fisioterapia, arquitetura, medicina, enfermagem, odontologia, psicologia, nutrição, fono, terapia
+    ocupacional, acupuntura;
+  - §5º-M II, todo o §5º-D: software, sites, academias, administração de imóveis de terceiros, laboratórios, imagem, próteses.
+  - Lista completa e regras de 2027: skill `rof-fiscal-fator-r`.
 - **Anexo IV** (§5º-C): construção civil, vigilância, limpeza/conservação, paisagismo, advocacia. CPP fora do DAS e
   **sofre retenção de INSS 11%** quando houver cessão de mão de obra/empreitada.
 - **Atividade impeditiva** (cessão/locação de mão de obra fora do Anexo IV, holding, factoring etc.): apontar como ERRO grave.
