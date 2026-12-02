@@ -1,0 +1,103 @@
+|0000|68396130000129|
+|6000|X||||
+|6100|02/11/2026|8|504|1050,00||Transferência recebida pelo Pix - FELIPE CORREA FIORI - •••.374.449-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 7222 Conta: 19842-1||||
+|6000|X||||
+|6100|02/11/2026|362|8|50,00||Transferência enviada pelo Pix - MAGDA GOBETTI DA SILVA TRACZ - •••.138.509-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 273 Conta: 22925-2||||
+|6000|X||||
+|6100|03/11/2026|8|526|950,00||Transferência recebida pelo Pix - LUCAS ZEN RIBEIRO PINTO - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|03/11/2026|188|8|1950,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|03/11/2026|8|504|500,00||Transferência recebida pelo Pix - RESTAURANTE OLIVA S GRILL LTDA - 11.255.186/0001-46 - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 1270 Conta: 13005925-1||||
+|6000|X||||
+|6100|03/11/2026|188|8|500,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|05/11/2026|8|504|400,00||Transferência recebida pelo Pix - GEAN CARLOS TOMAZZONI - •••.341.880-•• - BCO DO BRASIL S.A. (0001) Agência: 162 Conta: 92943-3||||
+|6000|X||||
+|6100|05/11/2026|188|8|400,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|06/11/2026|8|504|400,00||Transferência recebida pelo Pix - MARILDA CELIA ALVES IMBELLONI - •••.981.296-•• - BCO BRADESCO S.A. (0237) Agência: 2329 Conta: 356604-8||||
+|6000|X||||
+|6100|06/11/2026|188|8|400,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|06/11/2026|8|504|800,00||Transferência recebida pelo Pix - ANA ELISE GRITLET - •••.935.739-•• - BCO DO BRASIL S.A. (0001) Agência: 3510 Conta: 31540-0||||
+|6000|X||||
+|6100|06/11/2026|188|8|670,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|07/11/2026|11|8|130,00||Aplicação RDB||||
+|6000|X||||
+|6100|13/11/2026|8|504|800,00||Transferência recebida pelo Pix - TANIA PEREIRA SOARES - •••.034.379-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 4417 Conta: 1033347-1||||
+|6000|X||||
+|6100|13/11/2026|11|432|0,35||Rendimento do dia - Caixinha RDB Nubank||||
+|6000|X||||
+|6100|14/11/2026|11|432|0,01||Rendimento do dia - Caixinha RDB Nubank||||
+|6000|X||||
+|6100|15/11/2026|11|8|130,00||Aplicação RDB||||
+|6000|X||||
+|6100|15/11/2026|11|8|670,00||Aplicação RDB||||
+|6000|X||||
+|6100|15/11/2026|8|11|670,00||Resgate RDB||||
+|6000|C||||
+|6100|15/11/2026||8|670,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6100|15/11/2026|188||352,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6100|15/11/2026|526||318,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|16/11/2026|8|504|720,00||Transferência recebida pelo Pix - AIESSA ZANCHETT FEDRIGO - •••.376.749-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 1844 Conta: 1001092-2||||
+|6000|X||||
+|6100|16/11/2026|11|8|130,00||Aplicação RDB||||
+|6000|X||||
+|6100|16/11/2026|8|11|429,39||Resgate RDB||||
+|6000|X||||
+|6100|16/11/2026|467|8|390,00||Transferência enviada pelo Pix - CARPE DIEM ACADEMIA - 04.290.728/0001-56 - BCO BRADESCO S.A. (0237) Agência: 5718 Conta: 223262-6||||
+|6000|X||||
+|6100|16/11/2026|526|8|629,39||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|16/11/2026|8|504|1140,00||Transferência recebida pelo Pix - MICHELLE SHIMANOE NAZARIO - •••.013.779-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 9626 Conta: 3634-8||||
+|6000|X||||
+|6100|17/11/2026|8|526|900,00||Transferência recebida pelo Pix - LUCAS ZEN RIBEIRO PINTO - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|17/11/2026|11|8|254,90||Aplicação RDB||||
+|6000|X||||
+|6100|17/11/2026|526|8|1500,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|17/11/2026|11|8|258,10||Aplicação RDB||||
+|6000|X||||
+|6100|17/11/2026|11|8|27,00||Aplicação RDB||||
+|6000|X||||
+|6100|17/11/2026|8|504|500,00||Transferência recebida pelo Pix - LUCAS ZEN RIBEIRO PINTO - •••.669.109-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 2971 Conta: 1098545-7||||
+|6000|X||||
+|6100|18/11/2026|8|504|500,00||Transferência recebida pelo Pix - LUCAS ZEN RIBEIRO PINTO - •••.669.109-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 2971 Conta: 1098545-7||||
+|6000|X||||
+|6100|19/11/2026|191|8|308,00||Pagamento de boleto efetuado - RECEITA FED-DARF NUM||||
+|6000|X||||
+|6100|19/11/2026|479|8|420,59||Pagamento de boleto efetuado - DAS-SIMPLES NACIONAL||||
+|6000|X||||
+|6100|19/11/2026|8|11|30,00||Resgate RDB||||
+|6000|X||||
+|6100|19/11/2026|510|8|300,00||Transferência enviada pelo Pix - ROF CONTABILIDADE - 37.264.420/0001-95 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 742718528-3||||
+|6000|X||||
+|6100|19/11/2026|11|8|1,41||Aplicação RDB||||
+|6000|X||||
+|6100|19/11/2026|8|11|179,90||Resgate RDB||||
+|6000|X||||
+|6100|19/11/2026|467|8|179,90||Transferência enviada pelo Pix - SOCIAL FIT - 50.056.362/0001-72 - COOP SICREDI CAMPOS GERAIS E GRANDE CURITIBA PR/SP Agência: 730 Conta: 1826-5||||
+|6000|X||||
+|6100|21/11/2026|8|504|200,00||Transferência recebida pelo Pix - ALLAN ALVES MOREIRA - •••.844.938-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 2977 Conta: 2035702-4||||
+|6000|X||||
+|6100|21/11/2026|526|8|200,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|23/11/2026|8|504|1080,00||Transferência recebida pelo Pix - PAULO SERGIO DINIZ REIKDAL FILHO - •••.549.749-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 4079 Conta: 6355-0||||
+|6000|X||||
+|6100|23/11/2026|365|8|134,55||Pagamento de boleto efetuado - JUNTA COMERCIAL DO PARANA||||
+|6000|X||||
+|6100|23/11/2026|11|8|268,49||Aplicação RDB||||
+|6000|X||||
+|6100|23/11/2026|526|8|601,96||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|25/11/2026|467|8|75,00||Transferência enviada pelo Pix - CENTRO DE FITNESS PERFORMANCE E SAUDE FOURBIO LTDA - 29.181.299/0001-00 - COOP SUL Agência: 4368 Conta: 88433-2||||
+|6000|X||||
+|6100|27/11/2026|8|504|500,00||Transferência recebida pelo Pix - MICHEL DIEGO SANCHES - •••.346.679-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 6665 Conta: 5544-5||||
+|6000|X||||
+|6100|27/11/2026|526|8|500,00||Transferência enviada pelo Pix - Lucas Zen Ribeiro Pinto - •••.669.109-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3722 Conta: 53781-2||||
+|6000|X||||
+|6100|30/11/2026|8|504|1300,00||Transferência recebida pelo Pix - DANIELLE BITTENCOURT LIASCH - •••.627.369-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 3812 Conta: 54279-7||||
