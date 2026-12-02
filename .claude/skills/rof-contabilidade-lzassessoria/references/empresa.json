@@ -1,0 +1,160 @@
+{
+  "razao_social": "LZ ASSESSORIA ESPORTIVA LTDA",
+  "nome_fantasia": "LZ ASSESSORIA",
+  "cnpj": "68.396.130/0001-29",
+  "codigo_dominio": "1010",
+  "regime": "Simples Nacional",
+  "anexo_ou_presuncao": "Anexo V com estratégia de Fator R (meta >= 28% para tributar pelo Anexo III)",
+  "fator_r": true,
+  "regime_receita": "competencia (receita pela integração fiscal; banco baixa Clientes 504)",
+  "atividade": "93.13-1-00 Atividades de condicionamento físico (personal trainer / assessoria esportiva)",
+  "cnaes": [
+    "93.13-1-00"
+  ],
+  "perfil_custo": "servico_pessoal_socio_unico",
+  "perfil_custo_obs": "Sócio único presta o serviço: aluguel de espaço em academias e pró-labore são custo do serviço (467).",
+  "abertura": "23/07/2026",
+  "capital_social": "1.000,00",
+  "simples_consulta": {
+    "optante": true,
+    "inicio": "23/07/2026",
+    "exclusao": null,
+    "consultado_em": "termo de deferimento no Drive (Societario)"
+  },
+  "contas_vigiadas": [
+    "362",
+    "526"
+  ],
+  "socios": [
+    {
+      "nome": "LUCAS ZEN RIBEIRO PINTO",
+      "cpf": "106.669.109-60",
+      "cpf_final": "669.109",
+      "conta_socio": "526",
+      "pro_labore": {
+        "07/2026": {
+          "bruto": 2000.0,
+          "inss": 220.0,
+          "liquido": 1780.0
+        },
+        "08/2026": {
+          "bruto": 2000.0,
+          "inss": 220.0,
+          "liquido": 1780.0
+        },
+        "09/2026": {
+          "bruto": 2800.0,
+          "inss": 308.0,
+          "liquido": 2492.0
+        },
+        "10/2026": {
+          "bruto": 2800.0,
+          "inss": 308.0,
+          "liquido": 2492.0
+        }
+      },
+      "contas_pessoais": [
+        "Itaú ag 3722 cc 53781-2",
+        "Nubank cc 45420692-2",
+        "Santander ag 2971 cc 1098545-7"
+      ]
+    }
+  ],
+  "funcionarios": false,
+  "bancos": [
+    {
+      "banco": "Nubank",
+      "conta": "436875117-6",
+      "conta_contabil": "8",
+      "obs": "saldo sempre zero, varre para o RDB"
+    },
+    {
+      "banco": "RDB Nubank",
+      "conta": "aplicação automática",
+      "conta_contabil": "11"
+    }
+  ],
+  "contas_padrao": {
+    "banco": "8",
+    "aplicacao": "11",
+    "rendimento": "432",
+    "clientes": "504",
+    "custo_servicos": "467",
+    "servicos_terceiros": "362",
+    "honorarios_contabeis": "510",
+    "simples": "479",
+    "inss": "191",
+    "pro_labore_a_pagar": "188",
+    "socio": "526",
+    "tarifa": "não usada até 10/2026",
+    "fornecedores": "506"
+  },
+  "responsavel": "Rosangela",
+  "liminares": [],
+  "gabarito": "LZ_ASSESSORIA_08_2026_v6.txt (Drive, pasta 08_2026)",
+  "regras": [
+    {
+      "padrao": "Aplicação RDB",
+      "tipo": "saida",
+      "debito": "11",
+      "credito": "8"
+    },
+    {
+      "padrao": "Resgate RDB",
+      "tipo": "entrada",
+      "debito": "8",
+      "credito": "11"
+    },
+    {
+      "padrao": "Transferência recebida",
+      "tipo": "entrada",
+      "debito": "8",
+      "credito": "504",
+      "obs": "clientes PF/PJ, InfinitePay (LZ ASSESSORIA CloudWalk) e Lucas pela conta Santander"
+    },
+    {
+      "padrao": "LUCAS ZEN RIBEIRO PINTO.*NU PAGAMENTOS",
+      "tipo": "entrada",
+      "debito": "8",
+      "credito": "526"
+    },
+    {
+      "padrao": "LUCAS ZEN RIBEIRO PINTO",
+      "tipo": "saida",
+      "debito": "188 até o líquido do pró-labore de N−1 (recibo da folha); excedente 526. Exceção só 11/2026: 188 até 4.272,00",
+      "credito": "8"
+    },
+    {
+      "padrao": "INOVE BEACH|CARPE DIEM|SOCIAL FIT|FOURBIO",
+      "tipo": "saida",
+      "debito": "467",
+      "credito": "8"
+    },
+    {
+      "padrao": "ROF CONTABILIDADE",
+      "tipo": "saida",
+      "debito": "510",
+      "credito": "8"
+    },
+    {
+      "padrao": "DAS-SIMPLES NACIONAL",
+      "tipo": "saida",
+      "debito": "479",
+      "credito": "8"
+    },
+    {
+      "padrao": "RECEITA FED-DARF",
+      "tipo": "saida",
+      "debito": "191",
+      "credito": "8",
+      "obs": "DARF 1099 INSS pró-labore; conferir guia"
+    }
+  ],
+  "saldo_188_pro_labore_a_pagar": {
+    "data": "31/10/2026",
+    "valor": 4272.0,
+    "natureza": "C",
+    "fonte": "Razão Domínio 188, 01/07 a 31/10/2026",
+    "uso": "Somente 11/2026 (acerto do pró-labore de 07/2026 não pago). De 12/2026 em diante não usar."
+  }
+}
