@@ -64,3 +64,14 @@
 | 7 | GPS 2× 327,40 | Continua sem guia → 191 provável |
 
 **Conta 362 depois das decisões:** R$ 12.059,98, contra uma média de R$ 1.811,91. São pagamentos sem nota, com risco de INSS (20% patronal sobre contribuinte individual) e de IRRF sobre os pagamentos a pessoa física.
+
+## Conferência com a folha de 10/2026 (Extrato Mensal, 03/12/2026)
+
+| Item | Folha 10 | Pago em 19/11 | Situação |
+|---|---|---|---|
+| FGTS | 119,26 | CEF 552,86 = 119,26 + consignado 433,60 | **bate** (192 + 564) |
+| INSS (DCTFWeb) | 511,29 (segurado 111,80 + empresa 298,15 + RAT 14,90 + terceiros 86,44) | DARF 511,29 | **bate** (191) |
+| Líquido do Lucas | 945,36 (faltas de 3 dias + DSR; afastamento por doença de 30/10 a 13/11) | PIX de 1.766,40 | pago 821,04 a mais que o líquido. Continua lançado em 187, conforme decisão anterior: **conferir** |
+| GPS 2× 327,40 | **não consta na folha** | 654,80 | não é INSS do Lucas. Confirmar de quem é (sócios como contribuintes individuais?) |
+
+A folha de 11/2026 ainda não chegou.

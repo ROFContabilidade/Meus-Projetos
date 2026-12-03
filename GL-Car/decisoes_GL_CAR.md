@@ -77,3 +77,4 @@ Se o valor fugir mais de 20% do padrão ou o favorecido mudar, perguntar de novo
 - Comissões BV/PAN pequenas recebidas no Santander e repassadas ao Itaú no mesmo dia → 504 no Santander; transferência Santander→Itaú lançada uma vez.
 - Retiradas 10: Gustavo 13.309,54 (inclui Rendimento 172,50), Leonardo 14.500,00. Planilha anual refeita em ordem 10→11.
 - Folha 10 e 11: aguardando (Rosangela vai pôr na pasta Extrato de 11).
+- Folha 10 conferida: FGTS 119,26 + consignado 433,60 = CEF 552,86; INSS total 511,29 = DARF. Líquido Lucas 945,36 × pago 1.766,40. GPS 2×327,40 NÃO é da folha (perguntar de quem é). Folha 11 pendente.
