@@ -62,10 +62,10 @@ Se o valor fugir mais de 20% do padrão ou o favorecido mudar, perguntar de novo
 | Data | Padrão/favorecido | Decisão (conta, natureza) | Vale até | Validado por |
 |---|---|---|---|---|
 | 11/2026 | Andriana Dalla Stella (7.000) e Gabriela Cordeiro Dalla S. (1.500) — PF parentes, sem nota | 362 (não é 530 nem retirada) | reabrir se o valor fugir 20% | Rosangela, 03/12/2026 |
-| 11/2026 | Tatiane Vieira Soc. Ind. de Advocacia (3.500), sem NFS-e | Procurar despesa judicial no mês (custas/guia TJ); sem isso e sem nota → 362 | idem | Rosangela, 03/12/2026 |
-| 11/2026 | Adriano Lopes Pereira MEI 51.267.998/0001-26 (5.999), sem nota | 362 | idem | Rosangela, 03/12/2026 |
+| 11/2026 | Tatiane Vieira Soc. Ind. de Advocacia (3.500), sem NFS-e | PJ confirmada (CNPJ 55.403.071/0001-27 no extrato) → 506 | idem | Rosangela, 03/12/2026 |
+| 11/2026 | Adriano Lopes Pereira MEI 51.267.998/0001-26 (5.999), sem nota | PJ confirmada (CNPJ no extrato) → 506 | idem | Rosangela, 03/12/2026 |
 | 11/2026 | PIS/COFINS 10/2026 pagos a maior (40,54 + 187,10 = 227,64) | Rosangela vai pedir RESTITUIÇÃO (não compensar). Saldo devedor fica em 179/180 até a restituição | até restituir | Rosangela, 03/12/2026 |
 | 11/2026 | DARF 511,29 (19/11) | DCTFWeb 10/2026 INSS: segurados 111,80 + patronal 313,05 (298,15 + GILRAT 14,90) + terceiros 86,44 = 511,29 → 191. PROVADO pelo print da DCTFWeb (total da DCTFWeb 1.356,48 com PIS 150,51 e COFINS 694,68) | — | print DCTFWeb, 03/12/2026 |
 | 11/2026 | GPS 2× 327,40 (19/11) | Continua sem guia → 191 PROVÁVEL; pedir a guia | — | pendente |
 | 11/2026 | PF parente de sócio ≥ R$ 1.000 sem nota | 362 (exceção à regra PF ≥ 1.000 → 530) | sempre | Rosangela, 03/12/2026 |
-| 11/2026 | ATENÇÃO conflito | Regra antiga "PJ sem cadastro nem nota → 506" × decisão de 03/12 (Tatiane/Adriano, PJ sem nota → 362). Aplicado 362 só a esses dois; demais PJ pequenos seguem 506 até a contadora unificar | — | pendente |
+| 11/2026 | REGRA sem nota (confirmada) | Pagamento sem nota: PJ CONFIRMADA (CNPJ no extrato/comprovante ou razão social Ltda/S.A./MEI) → 506; se não dá para confirmar que é PJ → 362. Não há conflito com a regra antiga | sempre | Rosangela, 03/12/2026 |

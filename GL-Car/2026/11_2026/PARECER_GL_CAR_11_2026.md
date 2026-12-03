@@ -38,7 +38,7 @@
 3. **Comissões não recebidas em novembro:** Santander Financiamento 6.797,23, BV 2.583,53 e PAN 505,27. Conferir em dezembro.
 4. **Extrato de outubro do Santander foi até 03/11:** se o TXT de 10 já levou o dia 03/11, há duplicidade com este mês.
 5. **Unimed 1.211,00 (NFS-e de 03/11):** não aparece paga em nenhum extrato.
-6. **Conta 362:** R$ 21.558,98 (veja as decisões abaixo).
+6. **Conta 362:** R$ 12.059,98 (veja as decisões abaixo).
 
 ## Prováveis (sem perguntar, conforme as regras)
 
@@ -57,10 +57,10 @@
 |---|---|---|
 | 1 | Andriana Dalla Stella 7.000,00 | 362 |
 | 2 | Gabriela Cordeiro Dalla S. 1.500,00 | 362 |
-| 3 | Tatiane Vieira Advocacia 3.500,00 | 362. Sem NFS-e e sem custa ou guia judicial no mês |
-| 4 | Adriano Lopes Pereira (MEI) 5.999,00 | 362 |
+| 3 | Tatiane Vieira Advocacia 3.500,00 | 506. PJ confirmada pelo CNPJ no extrato |
+| 4 | Adriano Lopes Pereira (MEI) 5.999,00 | 506. PJ confirmada pelo CNPJ no extrato |
 | 5 | PIS/COFINS 10 pagos a mais: 227,64 | Restituição. O saldo devedor fica em 179/180 até a restituição |
 | 6 | DARF 511,29 | PROVADO pelo print da DCTFWeb 10/2026 (INSS 111,80 + 313,05 + 86,44) → 191 |
 | 7 | GPS 2× 327,40 | Continua sem guia → 191 provável |
 
-**Conta 362 depois das decisões:** R$ 21.558,98, contra uma média de R$ 1.811,91. São pagamentos sem nota, com risco de INSS (20% patronal sobre contribuinte individual) e de IRRF sobre os pagamentos a pessoa física.
+**Conta 362 depois das decisões:** R$ 12.059,98, contra uma média de R$ 1.811,91. São pagamentos sem nota, com risco de INSS (20% patronal sobre contribuinte individual) e de IRRF sobre os pagamentos a pessoa física.
