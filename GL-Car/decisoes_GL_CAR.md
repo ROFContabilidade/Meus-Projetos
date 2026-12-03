@@ -69,3 +69,11 @@ Se o valor fugir mais de 20% do padrão ou o favorecido mudar, perguntar de novo
 | 11/2026 | GPS 2× 327,40 (19/11) | Continua sem guia → 191 PROVÁVEL; pedir a guia | — | pendente |
 | 11/2026 | PF parente de sócio ≥ R$ 1.000 sem nota | 362 (exceção à regra PF ≥ 1.000 → 530) | sempre | Rosangela, 03/12/2026 |
 | 11/2026 | REGRA sem nota (confirmada) | Pagamento sem nota: PJ CONFIRMADA (CNPJ no extrato/comprovante ou razão social Ltda/S.A./MEI) → 506; se não dá para confirmar que é PJ → 362. Não há conflito com a regra antiga | sempre | Rosangela, 03/12/2026 |
+
+## Memória 10/2026 (escriturado em 03/12/2026)
+- Saldos: Santander 37.524,76→27.343,18 · Itaú 13.618,89→1.604,29 · Rendimento 1.726,30→0 · MP 0→0 (conferidos com os extratos de 09). Extrato Santander de out. vai até 03/11: o dia 03/11 fica em novembro.
+- Guias 09 pagas 19/10: PIS 177,06 (179), COFINS 817,20 (180), IRPJ 3º tri 3.902,40 (**176**, plano padrão, a confirmar), CSLL 3º tri 2.496,24 (**177**, a confirmar), ISS 1.362,01 (173), DCTFWeb 616,07 (191), GPS 2×328,47 (191), CEF 576,71 = 192 143,11 + 564 433,60.
+- Entrada e saída de mesmo valor no mesmo dia (repasse integral, ex.: 766.800 Porsche/Stuttgart e 766.800 → Edson Leandro dos Reis) → C 530 / D 530, sem receita (o pareia_530 só casa repasse MENOR).
+- Comissões BV/PAN pequenas recebidas no Santander e repassadas ao Itaú no mesmo dia → 504 no Santander; transferência Santander→Itaú lançada uma vez.
+- Retiradas 10: Gustavo 13.309,54 (inclui Rendimento 172,50), Leonardo 14.500,00. Planilha anual refeita em ordem 10→11.
+- Folha 10 e 11: aguardando (Rosangela vai pôr na pasta Extrato de 11).
