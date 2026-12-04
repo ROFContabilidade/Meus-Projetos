@@ -78,3 +78,4 @@ Se o valor fugir mais de 20% do padrão ou o favorecido mudar, perguntar de novo
 - Retiradas 10: Gustavo 13.309,54 (inclui Rendimento 172,50), Leonardo 14.500,00. Planilha anual refeita em ordem 10→11.
 - Folha 10 e 11: aguardando (Rosangela vai pôr na pasta Extrato de 11).
 - Folha 10 conferida: FGTS 119,26 + consignado 433,60 = CEF 552,86; INSS total 511,29 = DARF. Líquido Lucas 945,36 × pago 1.766,40. GPS 2×327,40 NÃO é da folha (perguntar de quem é). Folha 11 pendente.
+- REGRA 530 (Rosangela 04/12/2026): repasse de até 2 dias ANTES ou depois do recebimento (até 20 dias depois, dif. ≤15%, valor igual também vale) casa; sem repasse = 100% em 504. Entrada e saída iguais no mesmo dia (ex.: 766.800 ×2 em 10/2026) casam normalmente. IRPJ/CSLL: a provisão vem do fiscal; no extrato só baixa o DARF pago (176/177).

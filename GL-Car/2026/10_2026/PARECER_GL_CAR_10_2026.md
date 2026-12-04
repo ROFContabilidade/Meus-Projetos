@@ -19,8 +19,8 @@ O extrato do Santander de outubro foi até 03/11. O lançamento de 03/11 (Aloir 
 |---|---|---|---|
 | PIS 09 | 177,06 | 179 | |
 | COFINS 09 | 817,20 | 180 | |
-| IRPJ 3º tri (2089) | 3.902,40 | **176** | conta do plano padrão do escritório: **confirmar** |
-| CSLL 3º tri (2372) | 2.496,24 | **177** | conta do plano padrão do escritório: **confirmar** |
+| IRPJ 3º tri (2089) | 3.902,40 | 176 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
+| CSLL 3º tri (2372) | 2.496,24 | 177 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
 | ISS 09 | 1.362,01 | 173 | |
 | DCTFWeb INSS 09 | 616,07 | 191 | |
 | GPS 2× 328,47 | 656,94 | 191 | provável, guia não está na pasta |
@@ -37,17 +37,20 @@ Sem pró-labore. A planilha anual foi refeita em ordem, outubro e depois novembr
 
 ## Pontos de atenção
 
-1. **R$ 766.800,00 × 2, repasse integral.**
-   - 02/10: "Transferência entre contas WP0AC2YA1TL050011" (chassi Porsche), saída no mesmo dia para **Stuttgart Veículos**.
-   - 05/10: PIX do CNPJ 22.704.850/0001-03, saída no mesmo dia para **Edson Leandro dos Reis**.
-   - Entrada igual à saída: lancei C 530 / D 530, saldo zero e sem receita. Se a GL teve comissão nessas operações, ela não passou pelo banco. Vale confirmar com o cliente se houve nota de intermediação.
-2. **Receita 504 × faturamento.** Pela regra do 530, os recebimentos sem repasse foram inteiros para 504: **R$ 247.951,40**, contra **R$ 8.802,68** de NFS-e emitidas em outubro. Pares casados:
-   - BV 33.914,93 → Gongra 31.000
-   - BV 29.632,40 → Maycon 27.000
-   - 21.000 → Junior Mourão 20.000
-   - 10.000 → Metrosul 9.600
-   - Repasses sem recebimento no mês: Cristiano Berlim 48.755,34 + 10.000 + 6.217, Metrosul 23.000, Milton 2.322 + 1.107, Edilson 1.000.
-   - Mesmo alerta de novembro: pedir ao cliente a relação dos veículos vendidos e repassados.
+1. **R$ 766.800,00 × 2: movimento real do extrato Santander, regra 530 normal.**
+   - 02/10: entrou "Transferência entre contas WP0AC2YA1TL050011" e no mesmo dia saiu PIX para **Stuttgart Veículos**, mesmo valor.
+   - 05/10: entrou PIX do CNPJ 22.704.850/0001-03 e no mesmo dia saiu PIX para **Edson Leandro dos Reis**, mesmo valor.
+   - Tem repasse no mesmo dia, então foi casado: D banco / C 530, sem diferença para 504.
+2. **Regra aplicada (Rosangela 04/12):** repasse de até 2 dias antes ou depois do recebimento (até 20 dias depois, diferença de até 15%) é casado. Recebimento sem repasse vai 100% para 504.
+   - **Receita 504 no mês: R$ 159.951,40**, incluindo as comissões. NFS-e emitidas em outubro: R$ 8.802,68.
+   - Pares casados:
+     - 766.800 → Stuttgart
+     - 766.800 → Edson Leandro
+     - BV 33.914,93 → Gongra 31.000
+     - BV 29.632,40 → Maycon 27.000
+     - 21.000 → Junior Mourão 20.000
+     - 10.000 → Cristiano Berlim 10.000
+   - Repasses sem recebimento (D 530): Cristiano 48.755,34 + 6.217, Metrosul 23.000 + 9.600, Milton 2.322 + 1.107, Edilson 1.000.
 3. **Comissões recebidas (504):**
    - BV 776,20 e 451,85, e PAN 505,27, repassadas ao Itaú no mesmo dia.
    - Santander Corretora 7,99 (NFS-e 64).
@@ -58,7 +61,6 @@ Sem pró-labore. A planilha anual foi refeita em ordem, outubro e depois novembr
 
 ## Prováveis (regras e padrão dos meses anteriores)
 
-- IRPJ 176, CSLL 177
 - GPS → 191
 - FGTS split
 - Auto Peças Positiva → 527
