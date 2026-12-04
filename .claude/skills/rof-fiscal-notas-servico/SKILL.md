@@ -133,6 +133,12 @@ EFD-Reinf (R-2010) / DCTFWeb, ISS na guia do município. Prestado com retenção
 
 ### Cruzar com os relatórios
 
+**Sempre abrir a pasta `Relatorio` antes de montar a planilha**: listar com `search_files` e `parentId = '<id da Relatorio>'`
+(a busca por `ancestors` da pasta do mês pode não trazer os arquivos) e ler cada PDF/planilha com `read_file_content`.
+Nunca escrever que "não há relatório" sem essa listagem. É no relatório que aparece a nota **cancelada**: o XML do padrão
+nacional baixado é o da emissão e não traz o evento de cancelamento (o script lê como normal) - marcar `"situacao": "Cancelada"`
+na nota. Na Declaração de Serviços da prefeitura, situação "Em Digitação"/"Aberto" = competência não encerrada (ALERTA).
+
 Se a pasta `Relatorio` do mês tiver o **relatório da prefeitura** (NFS-e emitidas) e/ou a **planilha do portal nacional**
 (Emitidas - Completa), cruzar número a número e valor a valor com as notas lidas: nota que aparece só de um lado, valor diferente,
 cancelada/substituída, total do mês. A prefeitura de Curitiba lista por competência (inclui nota emitida no mês seguinte com
