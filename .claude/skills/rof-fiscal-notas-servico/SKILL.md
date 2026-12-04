@@ -47,7 +47,7 @@ se continuar a dúvida, dizer que é dúvida.
 - Uma empresa pode ter receitas em anexos diferentes no mesmo mês: o quadro separa por anexo.
 - **Anexo III** direto: contabilidade, academias, ensino, estética/beleza, corretagem, agência de viagem,
   software (§5º-D), manutenção/reparos, transporte municipal, locação de bens móveis etc.
-- **Anexo V (Fator R)** (§5º-I e §5º-J): medicina, odontologia, psicologia, nutrição, fono, **fisioterapia** (padrão do escritório desde 04/12/2026), engenharia, arquitetura,
+- **Anexo V (Fator R)** (§5º-I e §5º-J): medicina, odontologia, psicologia, nutrição, fono, **fisioterapia** (§5º-B XVI + §5º-M I: Anexo III sujeito ao Fator R), engenharia, arquitetura,
   consultoria, auditoria, publicidade, representação comercial, intermediação, despachante, tradução, TI (consultoria/suporte) etc.
 - **Anexo IV** (§5º-C): construção civil, vigilância, limpeza/conservação, paisagismo, advocacia. CPP fora do DAS e
   **sofre retenção de INSS 11%** quando houver cessão de mão de obra/empreitada.
