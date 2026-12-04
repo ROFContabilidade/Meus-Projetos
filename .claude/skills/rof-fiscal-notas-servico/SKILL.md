@@ -45,9 +45,9 @@ se continuar a dúvida, dizer que é dúvida.
   "conferir"/"?", decidir e gravar `"anexo"` na nota (com o porquê em `"apontamentos"`). Quando a analista definir um anexo
   diferente do da tabela, **atualizar `ITENS_LC116`** para valer nas próximas empresas.
 - Uma empresa pode ter receitas em anexos diferentes no mesmo mês: o quadro separa por anexo.
-- **Anexo III** direto: contabilidade, fisioterapia, academias, ensino, estética/beleza, corretagem, agência de viagem,
+- **Anexo III** direto: contabilidade, academias, ensino, estética/beleza, corretagem, agência de viagem,
   software (§5º-D), manutenção/reparos, transporte municipal, locação de bens móveis etc.
-- **Anexo V (Fator R)** (§5º-I e §5º-J): medicina, odontologia, psicologia, nutrição, fono, engenharia, arquitetura,
+- **Anexo V (Fator R)** (§5º-I e §5º-J): medicina, odontologia, psicologia, nutrição, fono, **fisioterapia** (padrão do escritório desde 04/12/2026), engenharia, arquitetura,
   consultoria, auditoria, publicidade, representação comercial, intermediação, despachante, tradução, TI (consultoria/suporte) etc.
 - **Anexo IV** (§5º-C): construção civil, vigilância, limpeza/conservação, paisagismo, advocacia. CPP fora do DAS e
   **sofre retenção de INSS 11%** quando houver cessão de mão de obra/empreitada.
