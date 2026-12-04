@@ -59,6 +59,10 @@ se continuar a dúvida, dizer que é dúvida.
 
 ## 3. Ler as notas
 
+- **Onde estão as notas no Drive**: `Arquivos RENATA Dominio > <NUM - Empresa> > <ANO> > MM_AAAA > Doc's > Prestados` (ou `Tomados`),
+  com XML e PDF de cada nota. A pasta `Relatorio` só tem os relatórios (portal/prefeitura). Buscar com
+  `'<id da pasta MM_AAAA>' in ancestors` e **paginar até o fim** (o Drive devolve poucos arquivos por página).
+  Nunca dizer que faltam XML sem olhar `Doc's`.
 - **XML** (preferir sempre): `python3 -I $S/ler_nfse_xml.py <pasta ou arquivos> --saida notas.json`
   Lê NFS-e **Padrão Nacional** (nfse.gov.br) e **ABRASF/municipais**. Arquivos baixados ficam numa pasta própria; rodar com `-I`.
 - **PDF**: `pdftotext -layout nota.pdf -` (ou a skill `anthropic-skills:pdf`; OCR se for imagem) e preencher o mesmo
