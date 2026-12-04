@@ -19,8 +19,8 @@ O extrato do Santander de outubro foi até 03/11. O lançamento de 03/11 (Aloir 
 |---|---|---|---|
 | PIS 09 | 177,06 | 179 | |
 | COFINS 09 | 817,20 | 180 | |
-| IRPJ 3º tri (2089) | 3.902,40 | 176 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
-| CSLL 3º tri (2372) | 2.496,24 | 177 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
+| IRPJ 3º tri (2089) | 3.902,40 | 577 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
+| CSLL 3º tri (2372) | 2.496,24 | 575 | **DARF pago** no extrato (não é provisão: a provisão vem do fiscal) |
 | ISS 09 | 1.362,01 | 173 | |
 | DCTFWeb INSS 09 | 616,07 | 191 | |
 | GPS 2× 328,47 | 656,94 | 191 | provável, guia não está na pasta |
