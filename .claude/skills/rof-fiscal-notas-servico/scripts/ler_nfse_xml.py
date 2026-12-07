@@ -98,6 +98,11 @@ def nota_nacional(inf, arq):
         'ibs_cbs': (f"CBS {achar(ib, 'vCBS')} / IBS {achar(ib, 'vIBSTot', 'vIBS')}" if ib is not None else ''),
         'substituida': achar(dps, 'chSubstda'),
     }
+    # vPis/vCofins do grupo piscofins são a apuração PRÓPRIA do prestador; só é retenção quando
+    # tpRetPisCofins indica retido (0, 2 ou vazio = não retido). Sem isso o valor próprio virava CSRF retida.
+    if n.get('pis_cofins_retido') in ('', '0', '2', None):
+        n['pis_proprio'], n['cofins_proprio'] = n.get('pis'), n.get('cofins')
+        n['pis'] = n['cofins'] = None
     n['iss_retido'] = {'1': 'Não', '2': 'Sim (tomador)', '3': 'Sim (intermediário)'}.get(n['iss_retido'], n['iss_retido'])
     n['prestador_regime_sn'] = {'1': 'Não optante', '2': 'MEI', '3': 'ME/EPP Simples'}.get(n['prestador_regime_sn'], n['prestador_regime_sn'])
     return n

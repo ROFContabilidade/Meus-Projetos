@@ -332,6 +332,8 @@ def retencoes_esperadas(nota):
     obs = [desc]
     if enq == 'manutencao' and nota.get('cessao_mao_obra'):
         inss = 11
+    if inss and nota.get('cessao_mao_obra') is False and enq != 'locacao_mao_obra':
+        inss = 0; obs.append('Sem cessão de mão de obra nem empreitada: sem INSS 11% (IN RFB 2.110/2022 arts. 110-112)')
     v = float(nota.get('valor_servico') or 0)
     if nota.get('prestador_mei'):
         ir = cs = inss = 0; obs.append('Prestador MEI: sem retenção de IRRF/CSRF/INSS (conferir cessão de mão de obra p/ MEI)')
