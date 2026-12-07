@@ -127,6 +127,10 @@ O script compara o **esperado** com o **destacado**: retenção devida e não de
 município da empresa** (pesquisar quando não souber). Prestador do Simples: reter pela alíquota informada na nota
 (LC 123 art. 21 §4º); sem alíquota informada, apontar. MEI e ISS fixo (sociedade uniprofissional): não reter. Escrever
 o resultado nos `"apontamentos"` da nota (ex.: "ISS 2% deveria ser retido - item 7.02, obra em <município>").
+**Decisão do escritório (Rosangela, 07/12/2026) - recolhimento do ISS no tomado vai pela NOTA:** nota que **destaca ISS retido**
+→ a tomadora recolhe (DAM do município de incidência, mesmo que seja outro, ex.: Ambserv → São José dos Pinhais).
+Nota **sem ISS retido destacado** → **não recolher**, mesmo que o item seja de retenção pela LC 116; registrar só como
+APONTAMENTO (não ERRO) e não somar no "ISS a recolher" do resumo.
 
 Guias que saem das retenções (citar no resumo final): IRRF **1708**, CSRF **5952** (DARF/DCTFWeb conforme a época), INSS na
 EFD-Reinf (R-2010) / DCTFWeb, ISS na guia do município. Prestado com retenção sofrida: conferir informe/R-2020.
