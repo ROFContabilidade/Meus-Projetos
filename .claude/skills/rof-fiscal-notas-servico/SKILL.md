@@ -59,6 +59,8 @@ se continuar a dúvida, dizer que é dúvida.
 
 ## 3. Ler as notas
 
+- **Baixar TODAS as notas da pasta**: a busca do Google Drive (`search_files`) devolve poucas por página - seguir o `nextPageToken` até não vir mais nenhum e conferir a quantidade de arquivos (XML e PDF) antes de ler. Preferir os XML quando houver os dois.
+
 - **XML** (preferir sempre): `python3 -I $S/ler_nfse_xml.py <pasta ou arquivos> --saida notas.json`
   Lê NFS-e **Padrão Nacional** (nfse.gov.br) e **ABRASF/municipais**. Arquivos baixados ficam numa pasta própria; rodar com `-I`.
 - **PDF**: `pdftotext -layout nota.pdf -` (ou a skill `anthropic-skills:pdf`; OCR se for imagem) e preencher o mesmo
