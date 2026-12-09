@@ -1,0 +1,29 @@
+{
+  "razao_social": "UPEC USINAGEM E COMERCIO LTDA",
+  "cnpj": "64.847.331/0001-44",
+  "codigo_dominio": "161",
+  "abertura": "2026-02-02",
+  "regime": "Simples Nacional desde 02/02/2026 (consultado 11/11/2026)",
+  "anexo": "II (industrialização, IPI no DAS)",
+  "regime_receita": "competencia",
+  "perfil_custo": "industria",
+  "endereco": "R. Guilherme Ceolin, 619, Vargem Grande, Pinhais/PR",
+  "inscricao_estadual": "9120142663",
+  "socios": [{"nome": "FABIANE OLIVEIRA DEMO", "cpf_final": "273.149-80", "pro_labore": 1621.00, "desde": "2026-09"}],
+  "grupo": {
+    "FWL IND MEC LTDA": {"cnpj": "42.089.203/0001-46", "codigo": "164", "tratamento": "mútuo sem nota"},
+    "Jogo Rápido Usinagem": {"cnpj": "05.424.870/0001-01"},
+    "DMO Indústria": {"cnpj": "45.879.023/0001-56"}
+  },
+  "bancos": {
+    "8": "Nubank ag. 0001 cc 519420581-3 (proposta)",
+    "9": "Mercado Pago cc 2738472786-8 (proposta)",
+    "11": "Caixinha RDB Nubank (proposta)"
+  },
+  "contas": {"clientes": "504", "fornecedores": "506", "pf_sem_nota": "362", "mutuo_fwl": "A_CRIAR", "lucros": "A_CRIAR", "irrf_folha": "A_CRIAR", "consignado": "A_CRIAR", "rescisao_a_pagar": "A_CRIAR", "vr": "A_CRIAR", "vt": "A_CRIAR"},
+  "contas_vigiadas": ["362"],
+  "clientes_principais": ["PKS Manufaturados (SC, ~50%)", "Original Ind. Eletroeletrônica", "Modelo Ferramentaria", "WER Científica", "Wafer", "2R Elementos de Fixação (SC)", "Azzo Hidráulicos (SC)"],
+  "fornecedores_mp": ["Lastro Ind. Metalúrgica", "Sideraço", "Parinox"],
+  "contabilidade_folha_fiscal": "RBA Contabilidade (Domínio) desde 09/2026",
+  "plano_de_contas_161": "pendente (Rosangela vai passar)"
+}
