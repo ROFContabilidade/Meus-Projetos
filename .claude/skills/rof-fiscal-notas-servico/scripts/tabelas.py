@@ -217,6 +217,7 @@ ITENS_LC116 = {
     '11.01': ('III', 'Guarda e estacionamento de veículos', 'sem_retencao'),
     '11.02': ('IV', 'Vigilância, segurança ou monitoramento (§5º-C)', 'seguranca_vigilancia'),
     '11.03': ('IV', 'Escolta - conferir', 'seguranca_vigilancia'),
+    '11.05': ('III', 'Monitoramento/rastreamento a distância (eletrônico, SEM vigilante no local; com posto = 11.02/IV) - empresa 107, 12/2026', 'sem_retencao'),
     '11.04': ('III', 'Armazenamento, depósito, carga e descarga', 'sem_retencao'),
     '12': ('III', 'Diversões, lazer, entretenimento, shows, eventos', 'sem_retencao'),
     '13.02': ('III', 'Fonografia, gravação de sons', 'sem_retencao'),
