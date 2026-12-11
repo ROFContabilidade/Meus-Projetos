@@ -173,7 +173,7 @@ def tomado(notas, emp, comp):
                 a.append(('ERRO', 'Atividade sem item da LC 116 reconhecido - enquadrar pela discriminação (campo "enquadramento")'))
         if it in ITENS_RETENCAO_ISS and not str(n.get('iss_retido', '')).startswith('Sim') and not n.get('prestador_mei'):
             a.append(('ALERTA', f'Item {it} tem retenção de ISS pelo tomador (LC 116 art. 6º §2º II) e a nota não marca ISS retido - conferir local da prestação e lei do município'))
-        if not n.get('enquadramento'):
+        if not n.get('enquadramento') or cancelada(n):
             esp = None
         else:
             esp = retencoes_esperadas(n)
