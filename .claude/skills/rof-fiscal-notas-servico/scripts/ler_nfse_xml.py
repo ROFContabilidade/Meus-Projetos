@@ -100,6 +100,11 @@ def nota_nacional(inf, arq):
     }
     n['iss_retido'] = {'1': 'Não', '2': 'Sim (tomador)', '3': 'Sim (intermediário)'}.get(n['iss_retido'], n['iss_retido'])
     n['prestador_regime_sn'] = {'1': 'Não optante', '2': 'MEI', '3': 'ME/EPP Simples'}.get(n['prestador_regime_sn'], n['prestador_regime_sn'])
+    # vPis/vCofins do layout nacional são o PIS/COFINS da apuração própria do prestador: só é retenção
+    # quando tpRetPisCofins vem diferente de 0 (0 ou ausente = não retidos). Guardar como destaque.
+    if str(n.get('pis_cofins_retido') or '0').strip() in ('', '0'):
+        n['pis_destacado'], n['cofins_destacado'] = n.pop('pis'), n.pop('cofins')
+        n['pis'] = n['cofins'] = None
     return n
 
 
