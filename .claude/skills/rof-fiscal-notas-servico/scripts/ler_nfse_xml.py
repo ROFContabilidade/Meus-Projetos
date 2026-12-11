@@ -99,6 +99,11 @@ def nota_nacional(inf, arq):
         'substituida': achar(dps, 'chSubstda'),
     }
     n['iss_retido'] = {'1': 'Não', '2': 'Sim (tomador)', '3': 'Sim (intermediário)'}.get(n['iss_retido'], n['iss_retido'])
+    # Layout nacional: vPis/vCofins são "débito de apuração própria" do prestador (DANFSe), NÃO retenção.
+    # A retenção de PIS+COFINS+CSLL vem somada em vRetCSLL (tpRetPisCofins 3 = retidos). Guardar o débito próprio à parte.
+    if n['pis'] is not None or n['cofins'] is not None:
+        n['pis_cofins_proprio'] = f"PIS {n['pis'] or 0:.2f} / COFINS {n['cofins'] or 0:.2f}"
+    n['pis'] = n['cofins'] = None
     n['prestador_regime_sn'] = {'1': 'Não optante', '2': 'MEI', '3': 'ME/EPP Simples'}.get(n['prestador_regime_sn'], n['prestador_regime_sn'])
     return n
 
