@@ -7,6 +7,7 @@
 | 11/11/2026 | Anexo do PGDAS-D | Anexo II com IPI; PA 10 retificado (DAS 1.485,95) | Rosangela |
 | 09/12/2026 | Classificação padrão | Entrada = 504 (exceto FWL/sócia); PJ = 506; PF fora da folha e não sócia = 362 | Rosangela |
 | 09/12/2026 | Usinagem de peça do cliente | Industrialização por encomenda: cobrança 5124/6124 (5125/6125) CSOSN 103 + retorno 5902/6902 (5925/6925) CSOSN 400. Ver industrializacao.md | Rosangela |
+| 11/12/2026 | Respostas do cliente (UPEC_Esclarecimento, 10/2026) | WFM = desconto de duplicatas (borderô no 10.2026 contabilidade.zip); Edenilson = venda de sucata/cavaco SEM nota (emitir NF); VR 150 / VT 252 confirmados; PIX extras a empregados = empréstimos descontados depois; GRDE 775,49 = parcelamento FGTS da Jogo Rápido; carros no nome da Fabiane (IPVA/licenciamento = sócia); cartão MP = compras e manutenção; Milan 943,56 = NF 50 de 30/09; FWL = envios para ajustar contas (mútuo, sem contrato) | Cliente, via Rosangela |
 
 ## Situação por mês (atualizar ao fechar)
 
@@ -16,6 +17,8 @@
 - Gastos pessoais 17.435,96 (QuintoAndar, Santander, Aymoré, Inter, Pefisa, Boticário, mercados) · empregados fora da folha 9.241,73
 - Fabiane: 5.500,00 saídos − 150,00 devolvidos = 1.442,69 pró-labore + 3.907,31 lucros · FWL: saiu 5.100,00, entrou 2.230,00
 - Rescisão José Amarildo: 8.228,91 pagos de 14.158,10, FGTS rescisório zero (confirmar tipo de desligamento)
+
+Conferência com a planilha "caixa 10.2026" do cliente (11/12/2026): Nubank fecha no centavo (176 linhas casadas). A planilha do cliente mistura contas da FWL (Caixa, Cora) e da JR. Reclassificar na prévia: dívidas da JR pagas pela UPEC (6.150,81) para mútuo JR; imóvel residencial e carros da sócia (9.778,43) para lucros; pensão para passivo; DARF e FGTS 09 (contas em branco). Nenhuma NF de Lastro, Sideraço, Nova Era ou Multirol nos XML do CNPJ da UPEC.
 
 **11/2026** — sem extrato bancário ainda. Já conferido: DAS 11 = 1.549,21 (vence 22/12) confere; DCTFWeb 10 4.605,65 e DAS 10 1.485,95 pagos no prazo; folha 11 líquido 18.577,30. Abertos: NF-e 78 rejeitada (inutilizar); NF-e 79 com CSOSN 400 e remessa da PKS como conserto (6915, faltam 10 peças); Parinox 234394 (98,09) lançada como uso e consumo, é MP; C2 NFS-e 19 (1.695,83) a receber/pagar — procurar no extrato.
 
