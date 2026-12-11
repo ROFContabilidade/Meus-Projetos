@@ -173,6 +173,16 @@ Abas:
 4. Commit/push no branch só das mudanças da skill.
 5. Se a empresa tiver skill própria, registrar lá o anexo confirmado e as decisões novas da analista.
 
+## Decisões por empresa (tomado)
+
+- **VR Benefícios / vales (VR, VA, VT)** - a NFS-e de São Paulo traz como "valor do serviço" só a tarifa; o crédito dos
+  benefícios vem à parte. Padrão do escritório (Rosangela, 11/12/2026, Kopp Indústria): **lançar pelo valor total cobrado
+  (crédito + tarifa)**, porque a empresa paga o valor integral. A nota da VR não vai para o portal nacional: ler o PDF.
+- Notas de **outra empresa do grupo** na pasta (tomador com outro CNPJ, ex.: Kopp Comércio na pasta da Kopp Indústria):
+  apontar e tirar da planilha.
+- Antes de concluir que uma nota é de outro mês, abrir a planilha "Serviços Tomados" do mês anterior na pasta `Relatorios`.
+- Drive: a listagem vem paginada (`nextPageToken`) - ler TODAS as páginas da pasta antes de dizer que falta XML.
+
 ## Cuidados
 
 - Nunca afirmar alíquota, anexo ou retenção sem base: citar a norma ou dizer que é dúvida.
