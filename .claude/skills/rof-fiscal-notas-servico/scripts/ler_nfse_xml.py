@@ -100,6 +100,12 @@ def nota_nacional(inf, arq):
     }
     n['iss_retido'] = {'1': 'Não', '2': 'Sim (tomador)', '3': 'Sim (intermediário)'}.get(n['iss_retido'], n['iss_retido'])
     n['prestador_regime_sn'] = {'1': 'Não optante', '2': 'MEI', '3': 'ME/EPP Simples'}.get(n['prestador_regime_sn'], n['prestador_regime_sn'])
+    # tpRetPisCofins 0 (PIS/COFINS/CSLL não retidos) ou 2 (PIS/COFINS não retidos): vPis/vCofins são o tributo
+    # PRÓPRIO do prestador (informativo), não retenção - não podem entrar no líquido nem na CSRF destacada.
+    if n['pis_cofins_retido'] in ('0', '2'):
+        n['pis_proprio'], n['cofins_proprio'] = n.pop('pis'), n.pop('cofins')
+        n['pis'] = n['cofins'] = None
+        n['pis_cofins_retido'] = {'0': 'Não (PIS/COFINS/CSLL)', '2': 'Não (PIS/COFINS)'}[n['pis_cofins_retido']]
     return n
 
 
