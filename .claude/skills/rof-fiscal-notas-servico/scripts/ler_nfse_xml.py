@@ -98,6 +98,12 @@ def nota_nacional(inf, arq):
         'ibs_cbs': (f"CBS {achar(ib, 'vCBS')} / IBS {achar(ib, 'vIBSTot', 'vIBS')}" if ib is not None else ''),
         'substituida': achar(dps, 'chSubstda'),
     }
+    # Padrão Nacional: vPis/vCofins são retenção só quando tpRetPisCofins indica retido
+    # (NT atual: 0 = não retidos, 3..8 = alguma retenção; leiaute antigo: 1 = retido, 2 = não retido).
+    # Sem o campo, ou "não retido", os valores são o PIS/COFINS do próprio prestador: não entram como retenção.
+    if n['pis_cofins_retido'] in ('', '0', '2') and (n['pis'] or n['cofins']):
+        n['pis_proprio_prestador'], n['cofins_proprio_prestador'] = n['pis'], n['cofins']
+        n['pis'] = n['cofins'] = None
     n['iss_retido'] = {'1': 'Não', '2': 'Sim (tomador)', '3': 'Sim (intermediário)'}.get(n['iss_retido'], n['iss_retido'])
     n['prestador_regime_sn'] = {'1': 'Não optante', '2': 'MEI', '3': 'ME/EPP Simples'}.get(n['prestador_regime_sn'], n['prestador_regime_sn'])
     return n
