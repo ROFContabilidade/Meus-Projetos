@@ -12,7 +12,7 @@
 ## Situação por mês (atualizar ao fechar)
 
 **10/2026** — prévia `UPEC_161_10_2026_PREVIA.txt` (229 lanç.), Nubank 6.673,36→10.932,32 e MP 180,10→414,35 fecham; Caixinha 12.039,34 (rend. 139,65). Aguarda plano de contas e respostas de `UPEC_Perguntas_ao_cliente_10_2026.xlsx`:
-- WFM Securitizadora 90.682,28 (cessão de recebíveis: pedir borderô) · Edenilson de Oliveira 16.730,00 sem origem
+- WFM 90.682,28 = 4 borderôs UPEC (contrato 788): 46.943, 46.946, 47.044, 47.403. Face 95.764,68 − deságio 3.582,40 − recuperação de despesas 1.500,00 = 90.682,28 (fecha). Face PKS (NFs UPEC 49/55/59) 16.455,20 = C 504. Face Original Industrial dupl. 1730/1731/1733/1746/1747 = 79.309,48: numeração da FWL, não da UPEC (PROVÁVEL; confirmar). Cruzado: FWL cedeu duplicatas da UPEC (NFs 60, 62, 63, 65; face 13.118,30) nos borderôs FWL 47.304 e 47.568 · Edenilson de Oliveira 16.730,00 sem origem
 - Lastro 4.088,20 e Sideraço 208,00 = compra de MP sem nota (contradiz "não houve compra" de 11/11)
 - Gastos pessoais 17.435,96 (QuintoAndar, Santander, Aymoré, Inter, Pefisa, Boticário, mercados) · empregados fora da folha 9.241,73
 - Fabiane: 5.500,00 saídos − 150,00 devolvidos = 1.442,69 pró-labore + 3.907,31 lucros · FWL: saiu 5.100,00, entrou 2.230,00

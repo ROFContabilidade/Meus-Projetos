@@ -33,7 +33,7 @@ Linha do caixa com "JR", "FWL" ou "Pinhais/Ba/Jd bot" pagando pela UPEC → mút
 10. **Sócia e família:** imóvel residencial (QuintoAndar "Aluguel Ba", Copel/IPTU/segurança do Jardim Botânico), carros Prisma e Duster (no nome da Fabiane: IPVA, licenciamento, Aymoré, Pefisa), Sophia, Elisa, William Demo = retirada da sócia.
 11. **Empregados:** PIX além da folha = empréstimo/vale descontado depois (25); devolução volta para a 25. "Dia de teste" pago por PIX sem registro = alerta trabalhista.
 12. **Sucata/cavaco:** venda sem nota (Edenilson; a FWL também recebe dele) = receita omitida: exigir NF e incluir no PGDAS-D; até lá, adiantamento de cliente.
-13. **Desconto de duplicatas (WFM Securitizadora):** banco recebe o líquido; pelo borderô, C 504 pelo valor das notas e D despesa de deságio.
+13. **Desconto de duplicatas (WFM Securitizadora):** banco recebe o líquido; pelo borderô, C 504 pelo valor das notas e D despesa de deságio. Conferir o nº de cada duplicata: UPEC e FWL cedem títulos uma da outra (UPEC usa nº de NF próprio de 2 dígitos; FWL na faixa 17xx). Título da outra empresa = mútuo FWL, não 504.
 
 ## Riscos abertos (decisão da contadora)
 - Mesma sócia, endereço e atividade da FWL, empregados transferidos para a UPEC no Simples: risco de sucessão/grupo econômico (LC 123, art. 3º §4º e art. 29). Somar a receita do grupo (limite R$ 4,8 mi).
