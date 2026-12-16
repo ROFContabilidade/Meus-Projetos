@@ -29,11 +29,10 @@ Linha do caixa com "JR", "FWL" ou "Pinhais/Ba/Jd bot" pagando pela UPEC → mút
 6. **Folha:** Extrato Mensal da Folha e do Adiantamento (40%), por funcionário. Consignado do Crédito do Trabalhador e pensão = passivo até o repasse. PIX de R$ 150 a todos = VR; R$ 252 = VT. Pagamento a empregado fora da folha = pergunta.
 7. **Guias:** DCTFWeb = 1082 + 1099 + 0561 (IRRF folha) + 1708 (IRRF PJ): dividir no lançamento. CPP está no DAS. C2 Gestão (17.04) retém IRRF 1,5% → DARF 1708 até dia 20.
 8. **Honorário RBA** (R$ 2.450,00 para as 4 do grupo): lançar só a parte da UPEC, com documento.
-
 9. **Jogo Rápido (05.424.870/0001-01):** dívida da JR paga pela UPEC (Santander, Inter, parcelamento FGTS "GRDE") = mútuo a receber JR, como a FWL.
 10. **Sócia e família:** imóvel residencial (QuintoAndar "Aluguel Ba", Copel/IPTU/segurança do Jardim Botânico), carros Prisma e Duster (no nome da Fabiane: IPVA, licenciamento, Aymoré, Pefisa), Sophia, Elisa, William Demo = retirada da sócia.
 11. **Empregados:** PIX além da folha = empréstimo/vale descontado depois (25); devolução volta para a 25. "Dia de teste" pago por PIX sem registro = alerta trabalhista.
-12. **Sucata/cavaco:** venda sem nota (Edenilson, Anieski) = receita omitida: exigir NF e incluir no PGDAS-D; até lá, adiantamento de cliente.
+12. **Sucata/cavaco:** venda sem nota (Edenilson; a FWL também recebe dele) = receita omitida: exigir NF e incluir no PGDAS-D; até lá, adiantamento de cliente.
 13. **Desconto de duplicatas (WFM Securitizadora):** banco recebe o líquido; pelo borderô, C 504 pelo valor das notas e D despesa de deságio.
 
 ## Riscos abertos (decisão da contadora)
