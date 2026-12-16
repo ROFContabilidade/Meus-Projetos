@@ -8,7 +8,7 @@
 1. No Domínio, **excluir os lançamentos de 01/01 a 30/06/2026 que movimentam as contas 8 e 9** (os lotes importados dos extratos). São 1.211 movimentos; os totais estão no razão de 23/10.
 2. **Manter** o lançamento **D 576 / C 551 de 9.867,19 (30/06, "RETIRADA DE SÓCIO")**. Ele já foi informado na EFD-Reinf (R-4010) e não será alterado (decisão Rosangela, 24/11/2026). O TXT de junho reproduz a mesma composição na 551: 9.188,33 (09/06, PagBank) + 678,86 (29/06, Itaú, no lote com 821,14 na 188). O PIX de 10.000,00 de 08/06 fica na 188, como já estava.
 3. **Não excluir** os lançamentos que vêm da integração fiscal (NF de entrada D 55/366/359 C 506), nem os da folha e do Simples. Eles continuam valendo.
-4. Outubro: trocar `APLIC_ITAU` pelo código da conta "Aplicação automática Itaú" que for criada (13 linhas).
+4. Outubro: a aplicação automática do Itaú (13 linhas) está na **conta 11** (1.1.1.03.001), que fica zerada depois do reprocessamento. Renomear a conta 11 no Domínio para "APLICAÇÃO AUTOMÁTICA ITAÚ". Saldo em 31/10: 882,33.
 
 ## Conferência (script `ferramentas/valida.py`)
 - Os extratos de 01 a 06 foram lidos dos PDFs originais. Os 12 meses-banco batem com o razão em quantidade, débitos e créditos.
