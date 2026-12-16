@@ -20,7 +20,7 @@
 
 Conferência com a planilha "caixa 10.2026" do cliente (11/12/2026): Nubank fecha no centavo (176 linhas casadas). A planilha do cliente mistura contas da FWL (Caixa, Cora) e da JR. Reclassificar na prévia: dívidas da JR pagas pela UPEC (6.150,81) para mútuo JR; imóvel residencial e carros da sócia (9.778,43) para lucros; pensão para passivo; DARF e FGTS 09 (contas em branco). Nenhuma NF de Lastro, Sideraço, Nova Era ou Multirol nos XML do CNPJ da UPEC.
 
-**11/2026** — sem extrato bancário ainda. Já conferido: DAS 11 = 1.549,21 (vence 22/12) confere; DCTFWeb 10 4.605,65 e DAS 10 1.485,95 pagos no prazo; folha 11 líquido 18.577,30. Abertos: NF-e 78 rejeitada (inutilizar); NF-e 79 com CSOSN 400 e remessa da PKS como conserto (6915, faltam 10 peças); Parinox 234394 (98,09) lançada como uso e consumo, é MP; C2 NFS-e 19 (1.695,83) a receber/pagar — procurar no extrato.
+**11/2026** — cliente ainda NÃO mandou o mês (16/12: só veio o pacote de 10/2026). Não tem extrato, caixa nem borderô. Já conferido: DAS 11 = 1.549,21 (vence 22/12) confere; DCTFWeb 10 4.605,65 e DAS 10 1.485,95 pagos no prazo; folha 11 líquido 18.577,30. Abertos: NF-e 78 rejeitada (inutilizar); NF-e 79 com CSOSN 400 e remessa da PKS como conserto (6915, faltam 10 peças); Parinox 234394 (98,09) lançada como uso e consumo, é MP; C2 NFS-e 19 (1.695,83) a receber/pagar — procurar no extrato.
 
 ## Pendências gerais
 Plano de contas da 161 · saldo de abertura (balancete 09/2026 ou contabilidade de 02 a 08) · contrato de mútuo com a FWL · guias do FGTS Digital.
