@@ -1,8 +1,8 @@
 # Pérola By Look (49): reprocessamento dos bancos, 01 a 10/2026
 
 ## Arquivos
-- `PEROLA_49_01_JANEIRO_2026.txt` … `PEROLA_49_10_OUTUBRO_2026.txt`: um TXT por mês, PagBank (8) e Itaú (9) juntos, em ordem de data. Layout Domínio, ANSI, CRLF.
-- `PEROLA_49_Reprocessamento_01-10_2026.xlsx`: resumo por conta e mês · todos os movimentos com a classificação · **controle da 506 por NF** · 470 e 362 por favorecido.
+- `PEROLA_49_01_JANEIRO_2026.txt` … `PEROLA_49_11_NOVEMBRO_2026.txt`: um TXT por mês, PagBank (8) e Itaú (9) juntos, em ordem de data. Layout Domínio, ANSI, CRLF.
+- `PEROLA_49_Reprocessamento_01-11_2026.xlsx`: resumo por conta e mês · todos os movimentos com a classificação · **controle da 506 por NF** · 470 e 362 por favorecido.
 
 ## Antes de importar 01 a 06
 1. No Domínio, **excluir os lançamentos de 01/01 a 30/06/2026 que movimentam as contas 8 e 9** (os lotes importados dos extratos). São 1.211 movimentos; os totais estão no razão de 23/10.
@@ -26,3 +26,10 @@
 - DARF → 191 · SEFAZ → 512 · DAS → 479 (o de 08/2025 em lote: 185,12 + multa 37,02 na 352 + juros 8,42 na 372).
 - Senff: a comissão é descontada do repasse → D 506 / C 504.
 - Transferências entre PagBank e Itaú: um único lançamento (D banco que recebe / C banco que paga).
+
+## Novembro/2026
+- Saldos em 30/11: PagBank 621,58 · Itaú 1,00 + aplicação automática (conta 11) 67,07 · CDB PagBank (48) 6.811,28 (rendimento 54,73, conforme print). Todos conferem.
+- DAS 10/2026 (48,58) pago em 18/11. DARF do INSS comp. 10 pago em 16/11. **DAS 09/2026 (56,73) continua em aberto.**
+- Aluguel: 04/11 (vencimento 05/11) e 30/11 (vencimento 05/12, antecipado com desconto, igual a 30/09).
+- Notas de 11 em aberto na 506: Dalant 27331 (1.405,80), Victtoria 22422 (1.385,00), Telefônica 947995 (15,00), Sul América 121585 (1.273,47) e 123323 (90,39). Michael Fashion 336 (1.500,00, vencimento 08/11) **continua sem escrituração e sem pagamento**.
+- ICMS antecipado de 11 (110,80, Victtoria): guia emitida em 15/12; o pagamento entra em dezembro (D 512).

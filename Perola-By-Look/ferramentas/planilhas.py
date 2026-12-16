@@ -12,13 +12,13 @@ def head(ws,cols):
     ws.freeze_panes='A2'
 # 1 resumo
 ws=wb.active; ws.title='Resumo por conta'
-meses=['01','02','03','04','05','06','07','08','09','10']
+meses=['01','02','03','04','05','06','07','08','09','10','11']
 t=collections.defaultdict(lambda:collections.Counter())
 for l in o['L']:
     for c,v,h in l['partes']: t[c][l['d'][5:7]]+=(-v if l['entrada'] else v)
 for e in o['EX']:
     t[e['deb']][e['d'][5:7]]+=e['v']; t[e['cred']][e['d'][5:7]]-=e['v']
-head(ws,['Conta','Descricao']+[f'{m}/2026' for m in meses]+['Total 01-10'])
+head(ws,['Conta','Descricao']+[f'{m}/2026' for m in meses]+['Total 01-11'])
 for c in sorted(t,key=lambda c:-abs(sum(t[c].values()))):
     ws.append([c,NOME.get(c,'')]+[round(t[c][m],2) for m in meses]+[round(sum(t[c].values()),2)])
 ws.append([]); ws.append(['','Sinal: positivo = debito; negativo = credito (contrapartidas dos bancos)'])
@@ -51,4 +51,4 @@ for k,v in sorted(c.items(),key=lambda z:-z[1][1]): ws.append([k,v[0],round(v[1]
 for w in wb.worksheets:
     for col in w.columns:
         w.column_dimensions[col[0].column_letter].width=min(60,max(10,max(len(str(x.value or '')) for x in col[:200])+2))
-wb.save('out/PEROLA_49_Reprocessamento_01-10_2026.xlsx'); print('ok')
+wb.save('out/PEROLA_49_Reprocessamento_01-11_2026.xlsx'); print('ok')

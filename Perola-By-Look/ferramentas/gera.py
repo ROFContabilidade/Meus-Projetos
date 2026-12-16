@@ -29,7 +29,7 @@ for e in o['EX']:
 evs.sort(key=lambda z:(z[0],z[2]))
 por=collections.defaultdict(list)
 for e in evs: por[e[0][:7]].append(e)
-MES=['JANEIRO','FEVEREIRO','MARCO','ABRIL','MAIO','JUNHO','JULHO','AGOSTO','SETEMBRO','OUTUBRO']
+MES=['JANEIRO','FEVEREIRO','MARCO','ABRIL','MAIO','JUNHO','JULHO','AGOSTO','SETEMBRO','OUTUBRO','NOVEMBRO','DEZEMBRO']
 arqs=[]
 for ym,es in sorted(por.items()):
     m=int(ym[5:]); nome=f"out/PEROLA_49_{m:02d}_{MES[m-1]}_2026.txt"

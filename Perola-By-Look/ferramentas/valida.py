@@ -25,7 +25,7 @@ for f in sorted(glob.glob('out/PEROLA_49_*.txt')):
     fecha()
 for b in '89':
     s=saldo[b]
-    for m in ['01','02','03','04','05','06','07','08','09','10']:
+    for m in ['01','02','03','04','05','06','07','08','09','10','11']:
         s+=mes[(m,b)]['m']; print(b,m,round(s,2))
 print('erros',erros)
 for c,v in sorted(contas.items(),key=lambda z:-abs(z[1])): print(f"{c:>10} {v:12.2f}")

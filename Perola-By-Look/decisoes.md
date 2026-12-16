@@ -15,3 +15,4 @@
 | 24/11/2026 | Rosangela | **Pagamento em duplicidade** (Pareschi NF 490380, 548,55, em 25/03 e 26/03): o segundo vai para a **506**, como crédito com o fornecedor. |
 | 24/11/2026 | Analista | Michael Fashion NF 336: emitida em **08/10/2026**, vencimento 08/11/2026, 1.500,00. Fica em aberto na 506; o pagamento deve aparecer no extrato de 11/2026. |
 | 16/12/2026 | Rosangela | **Aplicação automática do Itaú ("Aplic Aut Mais") = conta 11** (1.1.1.03.001), que será renomeada no Domínio para "APLICAÇÃO AUTOMÁTICA ITAÚ". APL: D 11 / C 9. RES: D 9 / C 11. Rendimento: C 432. |
+| 16/12/2026 | Analista | Novembro/2026: Itaú lido do PDF (o OFX de 11 veio com CNPJ truncado). Pela descrição ou CNAE: farmácia, pet shop, salão, utilidades e capitalização → 493; pastelaria, doces, distribuidor de alimentos → 521; facção e vestuário (inclusive "A.M Compra e Venda de Veículos", que é CNAE de vestuário) → 470. |

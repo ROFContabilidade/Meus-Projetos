@@ -18,13 +18,17 @@ addnf(dt.date(2026,10,19),'6393','SINGULAR SOLUCOES EM TECNOLOGIA','271014050001
 addnf(dt.date(2026,10,8),'336','MICHAEL FASHION CONFECCOES (NAO ESCRITURADA)','54111912000160',1500,'NF-e','XML na pasta, falta escriturar')
 addnf(dt.date(2026,7,18),'69877','SUL AMERICA PARANA CLINICAS','02866602000909',187.22,'NFS-e','escriturada pela Rosangela em 24/11/2026')
 addnf(dt.date(2026,7,20),'75109','SUL AMERICA PARANA CLINICAS','02866602000909',1171.09,'NFS-e','escriturada pela Rosangela em 24/11/2026')
+for em,n,f,c,v,t in [((2026,11,10),'27331','CONFECCOES DALANT LTDA','01768920000117',1405.80,'NF-e'),((2026,11,24),'947995','TELEFONICA BRASIL S.A.','02558157018703',15.00,'NF-e'),
+                     ((2026,11,28),'22422','VICTTORIA DESIGN','30910999000177',1385.00,'NF-e'),((2026,11,19),'121585','SUL AMERICA PARANA CLINICAS','02866602000909',1273.47,'NFS-e'),
+                     ((2026,11,23),'123323','SUL AMERICA PARANA CLINICAS','02866602000909',90.39,'NFS-e'),((2026,11,25),'307293','SENFFNET','03877288000175',2.43,'NFS-e')]:
+    addnf(dt.date(*em),n,f,c,v,t)
 # 4º tri 2025 (podem compor o saldo inicial da 506)
 for em,n,f,c,v in [((2025,10,2),'18681','KESSEY COMERCIO E CONFEC','00962735000104',1910.37),((2025,10,8),'3088','FASHION LUZ 21 ATACADO','46289572000133',2500),
                    ((2025,11,11),'17558','VICTTORIA DESIGN','30910999000177',1040),((2025,11,29),'17860','VICTTORIA DESIGN','30910999000177',1500),
                    ((2025,11,29),'1482','TITO WILY QUISPE COLQUE','10273009000120',850),((2025,12,17),'18198','VICTTORIA DESIGN','30910999000177',400)]:
     addnf(dt.date(*em),n,f,c,v,'NF-e','2025')
 # apelidos de pagamento -> raiz CNPJ do fornecedor da NF
-ALIAS=[(r'SUL AMERICA','02866602'),(r'SENFF','03877288'),(r'PAES E BASTOS','29650531'),(r'OLINDA LOPES CALDEIRA','04883162'),
+ALIAS=[(r'SUL AMERICA','02866602'),(r'TELEFONICA BRASIL S\.A\.? NF','02558157'),(r'SENFF','03877288'),(r'PAES E BASTOS','29650531'),(r'OLINDA LOPES CALDEIRA','04883162'),
        (r'CHACHAQUE','37985418'),(r'GENILDA','14417585'),(r'AGUIA FASHION','35748808'),(r'LUDY','11934625'),(r'MERCEDES','24990793'),
        (r'MAURICIO','60785672'),(r'NORTE VEST','26000425'),(r'BIG GIRLS','30782979'),(r'PARESCHI','72457054'),(r'VEST BELLAS','28012259'),
        (r'DALANT','01768920'),(r'HANAN','45520949'),(r'JULIA COMERCIAL','04698649'),(r'LUANY','47066492'),(r'SINGULAR','27101405'),
@@ -61,7 +65,8 @@ def regra_saida(t,ds,v):
     if re.search(r'\bDARF\b',t): return '191','INSS PRO-LABORE (DARF)'
     if re.search(r'SEFAZ',t): return '512','ICMS ANTECIPADO'
     if re.search(r'CONTABILIDADE|\bRBA\b',t): return '361','HONORARIOS CONTABEIS'
-    if re.search(r'IFOOD|CONFEITARIA|PAMONHA',t): return '521','ALIMENTACAO'
+    if re.search(r'IFOOD|CONFEITARIA|PAMONHA|PASTELARIA|LANCHONETE|BOMBONS|TRATO COZINHA|RESTAURANTE|PADARIA',t): return '521','ALIMENTACAO'
+    if re.search(r'FARMACIA|MORIFARMA|DROGARIA|PET MALU|CAPITALIZACAO|COMPRA E VENDA DE VEICULOS|BELEZA ECOVILLE|PONTO DO REAL|CHINA SHOP',t): return '493','DESPESAS DIVERSAS'
     if re.search(r'RICK COSTA',t): return '312','FRETE/EXCURSAO DE COMPRAS'
     if re.search(r'EMBALAGEN',t): return '58','EMBALAGENS'
     if re.search(r'LIMPEZA|PFX UTILIDADES',t): return '360','MATERIAL DE LIMPEZA'
@@ -101,7 +106,7 @@ for (d,r),xs in grp.items():
 # saldo 188 (pro-labore liquido a pagar)
 s188=15707.00
 folha=collections.defaultdict(float)
-for m,d in [(1,30),(2,27),(3,31),(4,30),(5,30),(6,30),(7,31),(8,31),(9,30),(10,31)]: folha[dt.date(2026,m,d)]+=1442.69
+for m,d in [(1,30),(2,27),(3,31),(4,30),(5,30),(6,30),(7,31),(8,31),(9,30),(10,31),(11,30)]: folha[dt.date(2026,m,d)]+=1442.69
 L=[]  # lancamentos: dict(d, lote:'X'|'C'|'D', banco, total, partidas=[(conta,valor,hist)])
 pend=[]
 def lanc(x,partes,h):
@@ -191,7 +196,7 @@ for x in mv:
 EX=[]
 for d,v,h in [((2026,2,28),2023.81,'RENDIMENTO CDB PAGBANK ATE 28/02 (VALOR LIQUIDO INFORMADO PELA CLIENTE)'),((2026,3,31),271.78,'RENDIMENTO CDB PAGBANK 03/2026'),
               ((2026,6,5),522.39,'RENDIMENTO CDB 1 PAGBANK ATE O RESGATE DE 05/06'),((2026,6,30),211.34,'RENDIMENTO CDB 2 PAGBANK 04 A 06/2026'),
-              ((2026,9,30),179.29,'RENDIMENTO CDB PAGBANK 07 A 09/2026'),((2026,10,31),69.72,'RENDIMENTO CDB PAGBANK 10/2026')]:
+              ((2026,9,30),179.29,'RENDIMENTO CDB PAGBANK 07 A 09/2026'),((2026,10,31),69.72,'RENDIMENTO CDB PAGBANK 10/2026'),((2026,11,30),54.73,'RENDIMENTO CDB PAGBANK 11/2026')]:
     EX.append(dict(d=dt.date(*d),deb='48',cred='432',v=v,h=h))
 for n in NF:   # Senff: comissao descontada do repasse de cartao
     if n['root']=='03877288':
