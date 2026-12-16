@@ -8,10 +8,17 @@ description: "UPEC USINAGEM E COMERCIO LTDA, CNPJ 64.847.331/0001-44, código 16
 Em conflito: decisão registrada → cérebro → esta skill.
 - Dados, bancos e contas: `references/empresa.json`
 - Decisões e situação de cada mês: `references/decisoes.md` (buscar pelo favorecido/valor, não ler inteiro)
+- Receita/DAS mês a mês (RBT12), folha, guias, empregados transferidos: `references/historico.md`
 - Notas de industrialização por encomenda (CFOP, CSOSN, Bling): `references/industrializacao.md` (só quando houver 5124/6124/5125/6125/5902/6902)
 
 **Pasta:** `Trabalho ROF/Contabilidade/Arquivos RENATA Dominio/161 - UPEC Usinagem/FISCAL-CONTABIL/<ANO>/<MM_AAAA>/` (Extrato, Relatorios, Guias, Doc's).
 **Scripts:** os do cérebro (`../rof-analista/scripts/`) e, para os relatórios do Domínio (FAT, entradas, folha, impostos, razão, plano), os da FWL (`../rof-contabilidade-fwl-industria/scripts/`). Esta skill não tem scripts próprios.
+
+## Planilha de caixa da cliente ("caixa MM.AAAA.xlsx", pasta Extrato)
+Fonte nº 1 da natureza dos pagamentos (é o "relatório de pagamentos" do cérebro). Ela controla o grupo todo numa planilha só:
+**coluna NuBank = UPEC**; Caixa e Cora = **FWL**; Santander e Inter = **Jogo Rápido**; Mercado Pago = UPEC (conta 9).
+Conferir só as linhas NuBank/MP contra o extrato (dia + valor, ±3 dias); "despesas diversas"/"Bot" agrupam várias compras do cartão de débito.
+Linha do caixa com "JR", "FWL" ou "Pinhais/Ba/Jd bot" pagando pela UPEC → mútuo do grupo ou sócia, nunca despesa da UPEC.
 
 ## Regras da empresa
 1. **Anexo II sempre** ("venda de mercadorias industrializadas pelo contribuinte", com IPI), nunca revenda. ICMS isento no PR até R$ 360 mil. Receita do PGDAS-D = FAT do Domínio **líquido de devoluções**. Refazer o DAS todo mês (RBT12 proporcional nos 12 primeiros meses: RBA ÷ meses × 12).
@@ -22,6 +29,12 @@ Em conflito: decisão registrada → cérebro → esta skill.
 6. **Folha:** Extrato Mensal da Folha e do Adiantamento (40%), por funcionário. Consignado do Crédito do Trabalhador e pensão = passivo até o repasse. PIX de R$ 150 a todos = VR; R$ 252 = VT. Pagamento a empregado fora da folha = pergunta.
 7. **Guias:** DCTFWeb = 1082 + 1099 + 0561 (IRRF folha) + 1708 (IRRF PJ): dividir no lançamento. CPP está no DAS. C2 Gestão (17.04) retém IRRF 1,5% → DARF 1708 até dia 20.
 8. **Honorário RBA** (R$ 2.450,00 para as 4 do grupo): lançar só a parte da UPEC, com documento.
+
+9. **Jogo Rápido (05.424.870/0001-01):** dívida da JR paga pela UPEC (Santander, Inter, parcelamento FGTS "GRDE") = mútuo a receber JR, como a FWL.
+10. **Sócia e família:** imóvel residencial (QuintoAndar "Aluguel Ba", Copel/IPTU/segurança do Jardim Botânico), carros Prisma e Duster (no nome da Fabiane: IPVA, licenciamento, Aymoré, Pefisa), Sophia, Elisa, William Demo = retirada da sócia.
+11. **Empregados:** PIX além da folha = empréstimo/vale descontado depois (25); devolução volta para a 25. "Dia de teste" pago por PIX sem registro = alerta trabalhista.
+12. **Sucata/cavaco:** venda sem nota (Edenilson, Anieski) = receita omitida: exigir NF e incluir no PGDAS-D; até lá, adiantamento de cliente.
+13. **Desconto de duplicatas (WFM Securitizadora):** banco recebe o líquido; pelo borderô, C 504 pelo valor das notas e D despesa de deságio.
 
 ## Riscos abertos (decisão da contadora)
 - Mesma sócia, endereço e atividade da FWL, empregados transferidos para a UPEC no Simples: risco de sucessão/grupo econômico (LC 123, art. 3º §4º e art. 29). Somar a receita do grupo (limite R$ 4,8 mi).
