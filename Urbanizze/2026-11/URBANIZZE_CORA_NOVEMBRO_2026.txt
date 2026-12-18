@@ -1,0 +1,33 @@
+|0000|56236808000127|
+|6000|X||||
+|6100|04/11/2026|8|504|530,74||Pagamento recebido Ediane Fazolo Griss 056.461.539-05||||
+|6000|X||||
+|6100|06/11/2026|8|504|404,04||Pagamento recebido Gilmar Guanabara 482.149.149-49||||
+|6000|X||||
+|6100|09/11/2026|8|504|505,19||Pagamento recebido Ricardo Dos Santos P 928.742.660-00||||
+|6000|X||||
+|6100|10/11/2026|506|8|824,26||Boleto pago Mf Tintas Armacao Ltda 42.835.423/0001-71 parc 1/3 dupl 1049-01||||
+|6000|X||||
+|6100|10/11/2026|510|8|219,00||Boleto pago Rba Contabilidade Ltda 29.650.531/0001-01||||
+|6000|X||||
+|6100|10/11/2026|506|8|510,00||Boleto pago Distribuidora De Gas Vale do Rio Tijucas 83.472.258/0002-07 NF 897||||
+|6000|X||||
+|6100|10/11/2026|8|504|553,80||Pagamento recebido Felipe Eduardo Hide 028.866.409-48||||
+|6000|X||||
+|6100|10/11/2026|8|504|553,80||Pagamento recebido Maria Bernardete Zanin 385.485.180-49||||
+|6000|X||||
+|6100|11/11/2026|8|504|503,42||Pagamento recebido Sabrina Eliane Melloto 028.743.949-63||||
+|6000|X||||
+|6100|13/11/2026|363|8|540,00||Transf Pix enviada Cezar Almir Paludo 733.475.409-30||||
+|6000|X||||
+|6100|19/11/2026|526|8|505,26||Boleto pago Samae Gov Celso Ramos||||
+|6000|X||||
+|6100|19/11/2026|527|8|132,33||Boleto pago Celesc Distribuicao S.a 08.336.783/0001-90||||
+|6000|X||||
+|6100|19/11/2026|535|8|555,07||Boleto pago Tokio Marine Seguradora 33.164.021/0001-00||||
+|6000|X||||
+|6100|26/11/2026|357|8|350,00||Transf Pix enviada Carlos André da Silva 591.670.339-20||||
+|6000|X||||
+|6100|27/11/2026|8|504|516,32||Pagamento recebido Wellen Aparecida Bar 772.469.692-68||||
+|6000|X||||
+|6100|30/11/2026|8|504|1042,03||Transf Pix recebida Wellen Aparecida Bar 772.469.692-68||||
