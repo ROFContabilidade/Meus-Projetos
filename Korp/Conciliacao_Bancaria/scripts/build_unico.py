@@ -188,12 +188,38 @@ r+=1
 for l in ['• A DCK lançou na 3086 (D 3086) os empréstimos de 04/09, 21/09, 06/10, 13/10 e 10/11 (lanç. 148355, 148947, 151766, 151976 e 153642). Batem com a Korp.',
 '• O lanç. 153641 da Korp Matriz (36.000,00) foi feito na conta 3086 da DCK: na Korp ele deve ir para a 3085 (item C12), e a 3086 da DCK volta a 1.178.985,48.',
 '• Faltam na DCK os empréstimos de 50.000,00 (06/11), 30.000,00 (19/11) e 85.000,00 (30/11). Na Korp eles foram lançados com D e C na 2871 da Matriz ("TED do Banco SIC/DCK..."), sem chegar à 3085 nem à 3086.',
-'• Depois das correções fica uma diferença de R$ 14.286,42 entre Korp e DCK. Ela já existia em 31/07/2026 (667.271,90 × 652.985,48), não é do período 08–11. Para achar a origem, precisa do razão da 3085 e da 3086 desde o início do mútuo.',
+'• Depois das correções fica uma diferença de R$ 14.286,42 entre Korp e DCK. Ela já existia em 31/07/2026 (667.271,90 × 652.985,48), não é do período 08–11. A origem está na aba "Origem 14.286,42" (vem de 2024 e de antes).',
 '• As duas empresas usam a mesma conta 3085 (passivo) para o dinheiro emprestado pela DCK. Saldo anterior em 01/08: 667.271,90 (consolidado). Em agosto não houve empréstimo.',
 '• De 09 a 11/2026 a DCK mandou R$ 691.000,00 para os bancos da Korp, mas só R$ 490.000,00 estão na 3085. Faltam R$ 201.000,00: 135.000,00 que entraram na Filial e foram lançados na Matriz, 30.000,00 lançados com D e C na 2871 e 36.000,00 lançados na 3086.',
 '• Hoje o passivo com a DCK aparece MENOR do que é. Depois das correções, a 3085 vai a R$ 1.358.271,90.',
 '• Agosto: as devoluções de pagamento indevido da DCK (289,99 e 343,99 recebidos em 21/08; 240,00 devolvidos em 27/08) batem com o extrato. Não são empréstimo.',]:
     w.cell(r,1,l); r+=1
 wid(w,[30,18,20,46,12,12])
+# ---------- Origem da diferença de 14.286,42 (Korp 3085/3086 × DCK 3085/3086)
+w=wb.create_sheet('Origem 14.286,42')
+w['A1']='Origem da diferença de R$ 14.286,42 entre a Korp (3085/3086) e a DCK (3086/3085)'; w['A1'].font=T
+w['A2']='Fontes: balanços 2023/2024 (Korp consolidado e DCK), SPED ECD 2024 das duas empresas (registros I155/I250), balancetes 12/2025, 01/2026 e 07/2026. Valor positivo = a Korp deve à DCK.'
+r=4
+hdr(w,r,['Data','Posição Korp → DCK','Visão da Korp','Visão da DCK','Diferença (Korp − DCK)','Fonte']); r+=1
+for d,lab,a,b,f in (('31/12/2023','Saldo inicial (antes, era a DCK que devia à Korp)',-90195.15,-81379.87,'Korp 3086 = 90.195,15 D (Matriz 1.467,05 + Filial 88.728,10); DCK 3085 = 81.379,87 C'),
+    ('31/12/2024','Fim de 2024',361271.90,346985.48,'Korp 3085 = 361.271,90 C; DCK 3086 = 346.985,48 D, 3085 zerada'),
+    ('31/12/2025','Fim de 2025',642271.90,627985.48,'Balancete Korp 12/2025 e balancete DCK 2025 (2025: +281.000,00 nas duas)'),
+    ('31/07/2026','Fim de julho de 2026',667271.90,652985.48,'Planilha de conciliação 08–11/2026')):
+    put(w,r,[d,lab,a,b,round(a-b,2),f],None,mc=(3,4,5)); r+=1
+r+=1
+hdr(w,r,['Data','Item','Lançamento','Efeito na diferença','O que aconteceu','O que fazer']); r+=1
+OR=[('31/12/2023','Diferença que já vinha de 2023','—',-8815.28,'A Korp tinha 90.195,15 a receber da DCK (3086) e a DCK tinha 81.379,87 a pagar à Korp (3085). A DCK reconhecia 8.815,28 a menos de dívida.','Não dá para abrir com o que está no Drive: precisa do razão da 3086 da Korp desde 27/04/2023 (criação da conta) e da 3085 da DCK em 2023.'),
+('31/01/2024','Recebimento indevido da LAM Componentes, só na DCK','DCK 111562: D 2871 / C 3086',3014.52,'A DCK recebeu 3.014,52 da LAM e baixou da conta a receber da Korp (3086), como se a Korp tivesse pago. Na Korp não há lançamento correspondente.','Confirmar com a Korp se a LAM é cliente da Korp e se esse dinheiro era dela. Se era, falta na Korp baixar o cliente contra a conta da DCK. Se não era, a DCK deve devolver à LAM e estornar o crédito na 3086.'),
+('09/02 a 08/03/2024','Pagamentos indevidos entre as empresas, só na DCK','DCK 111371 (421,29 Pontomais pago pela Matriz), 117974 (421,29), 117983 (349,00), 117984 (185,70), todos a crédito da 3085',1377.28,'A DCK aumentou a dívida dela com a Korp (3085) em 1.377,28. Na Korp nenhum desses valores passou pela 3085 ou 3086: a Pontomais AD0002424 foi paga como fornecedor da própria Korp (lanç. 111577).','Conferir com a DCK. Os três recebimentos (421,29, 349,00 e 185,70) entraram no banco da DCK e também foram creditados na 3085. Se eram devolução da Korp, deviam baixar a 3085 (débito), não aumentar.'),
+('26/06/2024','Pagamento de 101.467,05 da DCK para a Korp com 18.709,90 lançados como juros','DCK 115989: C 2871 101.467,05 / D 3085 82.757,15 / D 2704 Juros e multas de mora 18.709,90. Korp 115990: D 2871 / C 3086 101.467,05',18709.90,'A DCK quitou o saldo de 82.757,15 da 3085 e mandou 18.709,90 a mais, lançados como despesa de juros. A Korp lançou os 101.467,05 inteiros como empréstimo da DCK, sem receita de juros.','Decidir com as duas empresas o que foram os 18.709,90. Se foram juros: na Korp, D 3085 / C receita de juros 18.709,90. Se foram empréstimo: na DCK, estornar a despesa (D 3086 / C 2704) e reabrir o exercício de 2024.'),]
+for o in OR: put(w,r,list(o),None,mc=(4,)); r+=1
+put(w,r,['','Total','',round(sum(o[3] for o in OR),2),'Confere com a diferença de 14.286,42',''],GR,mc=(4,),bold=True); r+=2
+for l in ['• Em 2025 e em 2026 até 07 as duas empresas lançaram os mesmos valores (2025: +281.000,00 nas duas; 01 a 07/2026: +25.000,00 nas duas). A diferença não é desse período.',
+'• Os empréstimos e devoluções de 01 a 06/2024 (792.000,00 emprestados e 642.000,00 devolvidos) estão iguais nas duas empresas, lançamento por lançamento.',
+'• Em 27/06/2024 a Korp passou o saldo de 161.271,90 da 3086 para a 3085 (lanç. 116040). Isso não muda a diferença.',
+'• O item de 26/06/2024 explica 18.709,90. Os outros três (−8.815,28, +3.014,52 e +1.377,28) somam −4.423,48 e explicam o resto.',]:
+    w.cell(r,1,l); r+=1
+wid(w,[18,40,44,16,60,60])
+
 wb.save(OUT)
 for e in ('Matriz','Filial'): print(e,[SAL[(e,m)] for m in ('08','09','10','11')])

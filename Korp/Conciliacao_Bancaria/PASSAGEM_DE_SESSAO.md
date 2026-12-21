@@ -34,6 +34,7 @@ No razão, débito é entrada e crédito é saída. No balancete, variação = C
 | Corrigir | 25 itens (C1–C25): já lançado, mas com conta, sinal, data ou empresa errada |
 | Conciliação Matriz / Filial | Extrato × razão linha a linha de 08 a 11. Vermelho = item L/C. Amarelo = o razão desdobra o movimento, mas o total do dia confere |
 | Empréstimo DCK | Recebimentos da DCK × 3085, e conferência Korp 3085 × DCK 3086 |
+| Origem 14.286,42 | De onde vem a diferença Korp × DCK (2023–2024), item por item |
 
 Ela é gerada por `scripts/build_unico.py dados saida.xlsx`. Os itens ficam na lista `I` do script, e o script confere que a diferença de 30/11 zera depois das correções.
 
@@ -78,6 +79,12 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
 - De 09 a 11/2026 a DCK mandou 691.000,00 e só 490.000,00 estão na 3085. Depois das correções, a 3085 vai para 1.358.271,90 (Matriz 308.390,72 e Filial 1.049.881,18).
 - Na DCK (3086) faltam os lançamentos de 50.000 (06/11), 30.000 (19/11) e 85.000 (30/11).
 - Depois disso fica **14.286,42** de diferença entre Korp e DCK. Ela já existia em 31/07/2026 (3085 = 667.271,90 × 3086 = 652.985,48).
+- **Origem dos 14.286,42 (investigada em 21/12/2026, aba "Origem 14.286,42"):** vem de 2024 e de antes. Em 2025 e de 01 a 07/2026 as duas empresas lançaram os mesmos valores.
+  - +18.709,90 em 26/06/2024: a DCK pagou 101.467,05 à Korp e lançou 82.757,15 na 3085 e 18.709,90 em Juros e multas de mora (2704). A Korp lançou os 101.467,05 inteiros na 3086 (lanç. DCK 115989 × Korp 115990).
+  - +3.014,52 em 31/01/2024: recebimento indevido da LAM Componentes creditado na 3086 só na DCK (lanç. 111562).
+  - +1.377,28 de 09/02 a 08/03/2024: créditos na 3085 só na DCK (lanç. 111371, 117974, 117983 e 117984).
+  - −8.815,28 já em 31/12/2023: Korp 3086 = 90.195,15 D × DCK 3085 = 81.379,87 C. Para abrir, precisa do razão de 2023 (a 3086 foi criada em 27/04/2023). Não há ECD de 2023 no Drive.
+  - Dados: `dados/mutuo_dck/3085_3086_ECD_2024.txt`, extraído dos SPED ECD 2024 do Drive com `scripts/ecd_contas.py`.
 
 **Informativos:**
 - A Kondustec pagou o boleto 762/1 (1.079,89) duas vezes na Filial, em 04/08 e 21/08. Banco e razão estão de acordo; pode ser pagamento em duplicidade do cliente.
@@ -85,7 +92,7 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
 
 ## 5. Próximos passos sugeridos
 
-1. Investigar os **14.286,42** entre Korp 3085 e DCK 3086. Pedir o razão das duas contas desde o início do mútuo, ou de 01 a 07/2026.
+1. ~~Investigar os 14.286,42~~ (feito; ver 4). Pendente: decidir os 18.709,90 (juros ou empréstimo), confirmar a LAM (3.014,52) e os créditos na 3085 da DCK (1.377,28), e o razão de 2023 para os 8.815,28.
 2. Quando a Korp fizer as correções, conferir de novo o razão 2871 das duas empresas e as contas 2872, 3029 e 3085 (as abas têm a coluna "Feito?").
 3. Outras contas do balancete de 11/2026 (arquivos `Analise_Matriz_11.26.xls` e `Analise_Filial_11.26.xls`; na verdade são xlsx).
 
