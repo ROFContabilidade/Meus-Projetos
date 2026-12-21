@@ -38,7 +38,7 @@ I=[
 ('Matriz','C','10/11/2026','Tarifa de cobrança ITAÚ – 0,89','Lanç. 154573 com crédito na 2871','Trocar a conta de crédito 2871 → 3029 Banco Itaú',0.89,None,[154573]),
 ('Matriz','C','19/11/2026','PAGAMENTO PIX CEF (FGTS 10/2026) – 19.453,69','Lanç. 154018 com crédito na 2872','Trocar a conta de crédito 2872 → 2871',-19453.69,('19/11/2026',-19453.69),[]),
 ('Matriz','C','19/11/2026','RECEBIMENTO PIX DCK SERVICOS – 30.000,00','Lanç. 154041 com débito E crédito na 2871','Manter D 2871 e trocar o crédito → 3085 Empréstimo de Mútuo DCK – CC318',30000.00,('19/11/2026',30000.0),[154041]),
-('Matriz','C','10/11/2026','RECEBIMENTO PIX DCK SERVICOS CX934790 – 36.000,00','Lanç. 153641: D 2871 certo, crédito na 3086 (conta de ATIVO "Intercompany", ficou com saldo credor de -36.000,00)','Trocar a conta de crédito 3086 → 3085 Empréstimo de Mútuo DCK (como os outros empréstimos da DCK)',0.00,None,[]),
+('Matriz','C','10/11/2026','RECEBIMENTO PIX DCK SERVICOS CX934790 – 36.000,00','Lanç. 153641: D 2871 certo, crédito na 3086, que é a conta a receber da DCK (empresa 2), não da Korp','Trocar a conta de crédito 3086 → 3085 Empréstimo de Mútuo DCK (como os outros empréstimos da DCK)',0.00,None,[]),
 ('Matriz','C','06/11/2026','TED DCK → Filial 50.000,00 (entrou no banco da Filial)','Lanç. 153562 na Matriz, com D e C na 2871','Excluir da Matriz (lançar na Filial – ver A Lançar)',0.00,None,[153562]),
 ('Matriz','C','30/11/2026','TED DCK → Filial 85.000,00 (entrou no banco da Filial)','Lanç. 154565 na Matriz, com D e C na 2871','Excluir da Matriz (lançar na Filial – ver A Lançar)',0.00,None,[154565]),
 # ---------------- CORRIGIR – FILIAL
@@ -181,11 +181,18 @@ hdr(w,r,['Saldo da 3085 em 30/11/2026','Matriz','Filial','Consolidado','','']); 
 for lab,a,b in (('Saldo atual (balancete / razão)',242390.72,914881.18),('(+) Recebimentos fora da 3085',66000.00,135000.00),('Saldo depois das correções',308390.72,1049881.18)):
     put(w,r,[lab,a,b,round(a+b,2),'',''],GR if lab.startswith('Saldo depois') else None,mc=(2,3,4),bold=lab.startswith('Saldo depois')); r+=1
 r+=1
-for l in ['• As duas empresas usam a mesma conta 3085 (passivo) para o dinheiro emprestado pela DCK. Saldo anterior em 01/08: 667.271,90 (consolidado). Em agosto não houve empréstimo.',
+hdr(w,r,['Conferência Korp × DCK (empresa 2)','Korp – 3085 (a pagar)','DCK – 3086 (a receber)','Diferença','','']); r+=1
+for lab,a,b in (('Saldo em 31/07/2026',667271.90,652985.48),('(+) Empréstimos 09–11 lançados',490000.00,526000.00),('(−) Lanç. 153641 da Korp Matriz caído na 3086 da DCK',0.0,-36000.00),('Saldo atual em 30/11/2026',1157271.90,1142985.48),('(+) Correções do lado da Korp (C11, C12, L8, L9)',201000.00,36000.00),('(+) Falta lançar na DCK: 50.000 (06/11), 30.000 (19/11), 85.000 (30/11)',0.0,165000.00),('Saldo depois das correções',1358271.90,1343985.48)):
+    put(w,r,[lab,a,b,round(a-b,2),'',''],GR if lab.startswith(('Saldo depois','Saldo atual')) else None,mc=(2,3,4),bold=lab.startswith('Saldo depois')); r+=1
+r+=1
+for l in ['• A DCK lançou na 3086 (D 3086) os empréstimos de 04/09, 21/09, 06/10, 13/10 e 10/11 (lanç. 148355, 148947, 151766, 151976 e 153642). Batem com a Korp.',
+'• O lanç. 153641 da Korp Matriz (36.000,00) foi feito na conta 3086 da DCK: na Korp ele deve ir para a 3085 (item C12), e a 3086 da DCK volta a 1.178.985,48.',
+'• Faltam na DCK os empréstimos de 50.000,00 (06/11), 30.000,00 (19/11) e 85.000,00 (30/11). Na Korp eles foram lançados com D e C na 2871 da Matriz ("TED do Banco SIC/DCK..."), sem chegar à 3085 nem à 3086.',
+'• Depois das correções fica uma diferença de R$ 14.286,42 entre Korp e DCK. Ela já existia em 31/07/2026 (667.271,90 × 652.985,48), não é do período 08–11. Para achar a origem, precisa do razão da 3085 e da 3086 desde o início do mútuo.',
+'• As duas empresas usam a mesma conta 3085 (passivo) para o dinheiro emprestado pela DCK. Saldo anterior em 01/08: 667.271,90 (consolidado). Em agosto não houve empréstimo.',
 '• De 09 a 11/2026 a DCK mandou R$ 691.000,00 para os bancos da Korp, mas só R$ 490.000,00 estão na 3085. Faltam R$ 201.000,00: 135.000,00 que entraram na Filial e foram lançados na Matriz, 30.000,00 lançados com D e C na 2871 e 36.000,00 lançados na 3086.',
-'• Hoje o passivo com a DCK aparece MENOR do que é. Depois das correções, a 3085 vai a R$ 1.358.271,90 e a 3086 volta a zero.',
-'• Agosto: as devoluções de pagamento indevido da DCK (289,99 e 343,99 recebidos em 21/08; 240,00 devolvidos em 27/08) batem com o extrato. Não são empréstimo.',
-'• Vale comparar o saldo de 1.358.271,90 com o controle ou contrato de mútuo da DCK.']:
+'• Hoje o passivo com a DCK aparece MENOR do que é. Depois das correções, a 3085 vai a R$ 1.358.271,90.',
+'• Agosto: as devoluções de pagamento indevido da DCK (289,99 e 343,99 recebidos em 21/08; 240,00 devolvidos em 27/08) batem com o extrato. Não são empréstimo.',]:
     w.cell(r,1,l); r+=1
 wid(w,[30,18,20,46,12,12])
 wb.save(OUT)
