@@ -6,9 +6,9 @@ from openpyxl.utils import get_column_letter
 H=Font(bold=True,color='FFFFFF'); HF=PatternFill('solid',fgColor='1F4E78'); T=Font(bold=True,size=13)
 Y=PatternFill('solid',fgColor='FFF2CC'); R=PatternFill('solid',fgColor='F8CBAD'); G=PatternFill('solid',fgColor='E2EFDA')
 th=Side(style='thin',color='BFBFBF'); BD=Border(left=th,right=th,top=th,bottom=th); M='#,##0.00;[Red]-#,##0.00'
-EXT=[('22/06/2026','PIX RECEBIDO KORP IN21/06',500.00,500.00,'Na 3029 (compõe o saldo de 76,64)',''),
+EXT=[('22/06/2026','PIX RECEBIDO KORP IN21/06',500.00,500.00,'Na 3029 – lanç. 144624 (22/06, TED do Sicredi Matriz) – OK',''),
 ('31/08/2026','RENDIMENTOS REND PAGO APLIC AUT MAIS',0.18,500.18,'NA 2871 – lanç. 154568','Trocar a conta de débito do lanç. 154568: 2871 → 3029'),
-('31/08/2026','PIX ENVIADO GILVANE KAUDINSKI',-423.36,76.82,'Na 3029 (compõe o saldo de 76,64)',''),
+('31/08/2026','PIX ENVIADO GILVANE KAUDINSKI',-423.36,76.82,'Na 3029 – lanç. 148845 em 01/09 (NF AD00118/26 New Life Piracicaba Apart Hotel)','Valor certo, DATA diferente: o banco debitou em 31/08 e o razão está em 01/09. Ajustar a data para 31/08 (só muda o saldo de agosto: 3029 fica 76,82 em 31/08).'),
 ('29/10/2026','BOLETOS RECEBIDOS 29/10S (DCK 53/5)',10.00,86.82,'NA 2871 – lanç. 154569','Trocar a conta de débito do lanç. 154569: 2871 → 3029'),
 ('29/10/2026','TAR/CUSTAS COBRANCA',-6.88,79.94,'NA 2871 – lanç. 154570','Trocar a conta de crédito do lanç. 154570: 2871 → 3029'),
 ('30/10/2026','TAR/CUSTAS COBRANCA 29/10 (estorno)',6.88,86.82,'NA 2871 – lanç. 154572','Trocar a conta de débito do lanç. 154572: 2871 → 3029'),
@@ -26,12 +26,12 @@ for a,b in rows:
     r+=1
 r+=1
 for l in ['CONCLUSÃO',
-'• A conta 3029 está parada em 76,64 = PIX recebido de 500,00 (22/06) − PIX de 423,36 ao Gilvane Kaudinski (31/08). Esses dois estão certos.',
+'• O razão da 3029 (06 a 11/2026) tem só 2 lançamentos: 144624 TED de 500,00 do Sicredi (22/06) e 148845 de 423,36 (New Life Piracicaba Apart Hotel, pago por PIX a Gilvane Kaudinski). Saldo 76,64.',
+'• O 148845 está em 01/09, mas o Itaú debitou em 31/08: ajustar a data para 31/08 (não muda o saldo de novembro).',
 '• Todo o resto do movimento do Itaú de agosto a novembro (6 lançamentos, líquido de R$ 830,58) foi lançado na conta 2871 do Sicredi.',
 '• Não é preciso lançar nada novo: basta trocar a conta 2871 → 3029 nos lanç. 154568, 154569, 154570, 154572, 153999 e 154573.',
 '• Com isso a 3029 fecha com o extrato (907,22) e a 2871 do Sicredi melhora em 830,58 (os mesmos itens já estão na conciliação do Sicredi da Matriz).',
-'• Obs.: o saldo do Itaú inclui 7.718,86 em "Aplic Aut Mais" (posição de 05/12/2026, fora do período). Em 30/11 o extrato mostra saldo de 907,22.',
-'• Obs.: sem o razão da 3029, a composição dos 76,64 foi deduzida pelo saldo (500,00 − 423,36). Se houver o razão, confirmar.']:
+'• Obs.: o saldo do Itaú inclui 7.718,86 em "Aplic Aut Mais" (posição de 05/12/2026, fora do período). Em 30/11 o extrato mostra saldo de 907,22.',]:
     ws.cell(r,1,l).font=Font(bold=(l=='CONCLUSÃO')); r+=1
 ws.column_dimensions['A'].width=62; ws.column_dimensions['B'].width=16
 w=wb.create_sheet('1-Extrato x Razão')
