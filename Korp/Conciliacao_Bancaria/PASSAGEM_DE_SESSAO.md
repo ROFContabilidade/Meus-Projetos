@@ -80,7 +80,7 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
 - Na DCK (3086) faltam os lançamentos de 50.000 (06/11), 30.000 (19/11) e 85.000 (30/11).
 - Depois disso fica **14.286,42** de diferença entre Korp e DCK. Ela já existia em 31/07/2026 (3085 = 667.271,90 × 3086 = 652.985,48).
 - **Origem dos 14.286,42 (investigada em 21/12/2026, aba "Origem 14.286,42"):** vem de 2024 e de antes. Em 2025 e de 01 a 07/2026 as duas empresas lançaram os mesmos valores.
-  - **Decidido em 21/12/2026: os 18.709,90 foram juros.** Lançar na Korp D 3085 / C 2710 Juros Recebidos ou Auferidos, CC318. Falta definir a data (retificar 2024 ou lançar agora). Depois disso a diferença fica em −4.423,48.
+  - **Decisão da Rosangela em 21/12/2026: não ajustar.** Os anos anteriores estão fechados e certos. A diferença de 14.286,42 fica como está, e a conferência considera só o movimento de 2026, que bate (+716.000,00 nas duas empresas depois das correções). Os itens abaixo são só informativos. Os 18.709,90 não são juros de verdade: a DCK pagou o saldo que a Korp cobrava e lançou a sobra como despesa de juros.
   - +18.709,90 em 26/06/2024: a DCK pagou 101.467,05 à Korp e lançou 82.757,15 na 3085 e 18.709,90 em Juros e multas de mora (2704). A Korp lançou os 101.467,05 inteiros na 3086 (lanç. DCK 115989 × Korp 115990).
   - +3.014,52 em 31/01/2024: recebimento indevido da LAM Componentes creditado na 3086 só na DCK (lanç. 111562).
   - +1.377,28 de 09/02 a 08/03/2024: créditos na 3085 só na DCK (lanç. 111371, 117974, 117983 e 117984).
@@ -93,7 +93,7 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
 
 ## 5. Próximos passos sugeridos
 
-1. ~~Investigar os 14.286,42~~ (feito; ver 4). Pendente: decidir os 18.709,90 (juros ou empréstimo), confirmar a LAM (3.014,52) e os créditos na 3085 da DCK (1.377,28), e o razão de 2023 para os 8.815,28.
+1. ~~Investigar os 14.286,42~~ (feito; ver 4). Decisão: sem ajuste, porque é de anos anteriores. Nada pendente nesse item.
 2. Quando a Korp fizer as correções, conferir de novo o razão 2871 das duas empresas e as contas 2872, 3029 e 3085 (as abas têm a coluna "Feito?").
 3. Outras contas do balancete de 11/2026 (arquivos `Analise_Matriz_11.26.xls` e `Analise_Filial_11.26.xls`; na verdade são xlsx).
 
