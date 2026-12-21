@@ -188,7 +188,7 @@ r+=1
 for l in ['• A DCK lançou na 3086 (D 3086) os empréstimos de 04/09, 21/09, 06/10, 13/10 e 10/11 (lanç. 148355, 148947, 151766, 151976 e 153642). Batem com a Korp.',
 '• O lanç. 153641 da Korp Matriz (36.000,00) foi feito na conta 3086 da DCK: na Korp ele deve ir para a 3085 (item C12), e a 3086 da DCK volta a 1.178.985,48.',
 '• Faltam na DCK os empréstimos de 50.000,00 (06/11), 30.000,00 (19/11) e 85.000,00 (30/11). Na Korp eles foram lançados com D e C na 2871 da Matriz ("TED do Banco SIC/DCK..."), sem chegar à 3085 nem à 3086.',
-'• Depois das correções fica uma diferença de R$ 14.286,42 entre Korp e DCK. Ela já existia em 31/07/2026 (667.271,90 × 652.985,48), não é do período 08–11. A origem está na aba "Origem 14.286,42" (vem de 2024 e de antes).',
+'• Depois das correções fica uma diferença de R$ 14.286,42 entre Korp e DCK. Ela já existia em 31/07/2026 (667.271,90 × 652.985,48), não é do período 08–11. A origem está na aba "Origem 14.286,42" (vem de 2024 e de antes). Depois dos juros de 18.709,90, sobram −4.423,48.',
 '• As duas empresas usam a mesma conta 3085 (passivo) para o dinheiro emprestado pela DCK. Saldo anterior em 01/08: 667.271,90 (consolidado). Em agosto não houve empréstimo.',
 '• De 09 a 11/2026 a DCK mandou R$ 691.000,00 para os bancos da Korp, mas só R$ 490.000,00 estão na 3085. Faltam R$ 201.000,00: 135.000,00 que entraram na Filial e foram lançados na Matriz, 30.000,00 lançados com D e C na 2871 e 36.000,00 lançados na 3086.',
 '• Hoje o passivo com a DCK aparece MENOR do que é. Depois das correções do banco, a 3085 vai a R$ 1.358.271,90, e a R$ 1.339.561,99 depois dos juros de 2024.',
