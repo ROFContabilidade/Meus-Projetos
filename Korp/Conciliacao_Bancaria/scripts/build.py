@@ -13,7 +13,7 @@ def br(x): return f'{x:,.2f}'.replace(',','X').replace('.',',').replace('X','.')
 # ---------- correction items: (data, movimento, efeito, razao, oque, status, chave_banco)
 if pre=='MTZ':
     IT=[
- ('31/08/2026','Saldo anterior do razão (95.624,99) × saldo do banco em 31/08 (95.624,81)',-0.18,'Diferença vinda de antes de setembro','Conferir o razão de agosto/2026 (ou anterior): há R$ 0,18 a mais no razão. Não afeta set–nov.','Novo',None),
+ ('31/08/2026','Lanç. 154568 – REND APLIC AUT ITAU UNIBANCO S.A. (D 2871, CC318)',-0.18,'Rendimento do Itaú lançado no banco Sicredi; não existe no extrato Sicredi de 08/2026','Trocar a conta de débito do lanç. 154568: 2871 → 3029 Banco Itaú (mesmo erro dos lanç. 154569/154570/154572 de 10/2026).','Novo',None),
  ('13/10/2026','TARIFA COM R LIQUIDACAO COB000005',-8.25,'Não lançado','Lançar a tarifa: D Despesas Bancárias / C 2871, CC384, como as demais "TARIFA SICREDI".','Pendente desde a conciliação de 09–10',('13/10/2026',-8.25)),
  ('15/10/2026','RECEBIMENTO PIX Korp Filial (03.623.045/0002-91) CX561592',23500.00,'Não lançado (no razão da Filial também falta a saída)','Lançar a transferência recebida da Filial: D 2871 / C 2872 Transferência de recursos, CC318, como os demais "TED TRANSFERENCIA do Banco SIC/FILIAL para o Banco SIC/MATRIZ". No financeiro está como "84 - DF Empréstimos" → corrigir para "136 - Transferência de Valores entre Empresas".','Pendente desde a conciliação de 09–10',('15/10/2026',23500.0)),
  ('19/10/2026','RECEBIMENTO PIX Korp Filial CX725624',105000.00,'Lanç. 152253: C 2872 correto, mas o DÉBITO foi para outra conta (não para a 2871)','Corrigir o lanç. 152253: trocar a conta de débito para 2871 (não é preciso lançar de novo). Na Filial o par (152254) está certo.','Pendente desde a conciliação de 09–10',('19/10/2026',105000.0)),
@@ -79,7 +79,7 @@ row+=2; ws.cell(row,1,'CONCLUSÃO').font=Font(bold=True); row+=1
 tot=round(sum(e for _,_,e,*__ in IT),2)
 if pre=='MTZ':
     L=[f'• Banco em 30/11/2026: R$ {br(bi)}. Razão (2871): R$ {br(zi)}. Diferença: R$ {br(round(zi-bi,2))}.',
-       '• Setembro fecha com o banco. A diferença está toda em outubro (R$ -150.149,75) e novembro (R$ -9.725,91), mais R$ 0,18 vindos de antes de setembro.',
+       '• Setembro fecha com o banco. A diferença está toda em outubro (R$ -150.149,75) e novembro (R$ -9.725,91), mais R$ 0,18 de 31/08 (rendimento do Itaú, lanç. 154568, lançado na 2871).',
        '• Outubro – NADA do que foi apontado na conciliação de 09–10 foi corrigido: continuam fora do razão as 3 transferências recebidas da Filial (23.500 / 105.000 / 25.000 – as duas últimas têm o par na 2872, só falta trocar o débito para 2871),',
        '  as férias do Vinicius (3.332,00, lançadas com a 2872 no lugar da 2871) e a tarifa de 8,25. Entraram 3 lançamentos novos que não são do Sicredi (DCK 10,00 e tarifas do Itaú 6,88).',
        '• Novembro – o FGTS pago à CEF em 19/11 (19.453,69) foi lançado com a 2872 no lugar da 2871; o recebimento de 30.000,00 da DCK (19/11) foi lançado com débito e crédito na própria 2871;',
