@@ -108,3 +108,23 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
 - Os extratos Sicredi de 09–11 são PDF só com imagem e foram lidos com OCR (`scripts/ocr.py`, rapidocr). Os de 08 e os do Itaú têm texto (`pdftotext -layout` + `parse_ext_txt.py`). Os razões têm texto (`parse_raz.py arquivo.txt 2871 saida.pkl`).
 - Para ver uma planilha: `python3 scripts/dump.py arquivo.xlsx`.
 - Mais detalhes em `scripts/LEIAME.md`.
+
+## 7. DCK (empresa 2) – Sicredi 92693-0 × razão 2871 – 02 a 11/2026 (feito em 21/12/2026)
+
+**Entrega:** `DCK/Conciliacao_DCK_Sicredi_02-11_2026.xlsx`, com as abas Resumo, A Lançar (L1–L4), Corrigir (C1–C23), Conciliação DCK (linha a linha) e Envios à Korp. Ela é gerada por `scripts/build_dck.py DCK/dados saida.xlsx`, e o script confere que a diferença zera em todos os meses.
+
+- **Dados:** os extratos 02–09 têm texto (`parse_ext_txt.py`); os de 10 e 11 são imagem e foram lidos por OCR (`parse_ext_dck.py`); o razão foi lido com `parse_raz_dck.py`. Todos fecham a cadeia de saldos, e os `.pkl` estão em `DCK/dados/`.
+- **01/2026:** o arquivo enviado como 01.26 é de **janeiro de 2025**. O razão fecha janeiro igual ao saldo inicial de fevereiro (246.421,40), mas falta o extrato certo para conferir linha a linha.
+- **De 02 a 05/2026 bate.** A diferença em 30/11 é de 1.569.207,64 (razão maior que o banco), explicada assim:
+  - transferências Sicredi → Itaú da DCK lançadas com D e C na 2871: 1.350.500,00 (o débito tem de ir para a conta do Itaú);
+  - rendimento, IRRF e IOF da aplicação Itaú lançados na 2871: 20.815,65;
+  - 10 boletos recebidos no Itaú em 10–11/2026 e as tarifas de 6,88, lançados na 2871: 32.868,03;
+  - 3 empréstimos à Korp sem lançamento (165.000,00) e 1 tarifa de 3,96;
+  - o boleto teste de 10,00 com sinal invertido (20,00);
+  - a Vertrau com a data um dia depois (sem efeito no saldo).
+- **Envios à Korp em 2026:** 716.000,00 líquidos, iguais aos da Korp. Estão no razão da DCK 551.000,00. Faltam 50.000 (06/11, Filial), 30.000 (19/11, Matriz) e 85.000 (30/11, Filial).
+- **A confirmar com a Rosangela** (aba Envios à Korp, em amarelo):
+  - 14/05: 100,00 lançados como limpeza, mas o PIX foi para a Korp Filial;
+  - 20/05: PIS 2.886,03 e COFINS 13.320,14 lançados como DARF, mas o PIX foi para a Korp Filial;
+  - 17/06 (400,00) e 20/07 (1.250,00): lançados como boletos de clientes, mas o dinheiro veio da Korp Matriz.
+- **Falta:** extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026, os códigos dessas contas e o extrato Sicredi de 01/2026.
