@@ -3,7 +3,7 @@
 ## Contexto
 A ROF atua muitas vezes como **terceirizada** de outra contabilidade (ex.: **Renata**), que mantém o cliente. A proposta vai para a parceira, não para o cliente final.
 
-## Valores aprovados (caso Castelo/Royalty, nov/2026) — usar como referência
+## Valores aprovados (cafeteria + atacado de café, nov/2026) — usar como referência
 **Estudo tributário** (duas empresas, com apoio do Claude): **12 h**
 | Etapa | Horas |
 |---|---|
@@ -17,10 +17,10 @@ Nosso valor **R$ 2.000** · sugestão de cobrança ao cliente **R$ 3.000**.
 **Terceirização mensal — fiscal e contábil (sem folha)**
 | Empresa | Horas/mês | Nosso valor |
 |---|---|---|
-| Cafeteria (Castelo) — Simples | ≈ 4 | R$ 450 |
-| Cafeteria (Castelo) — Lucro Presumido | ≈ 6 | R$ 650 |
-| Atacado (Royalty) — Simples | ≈ 3 | R$ 300 |
-| Atacado (Royalty) — Lucro Presumido | ≈ 5 | R$ 550 |
+| Cafeteria — Simples | ≈ 4 | R$ 450 |
+| Cafeteria — Lucro Presumido | ≈ 6 | R$ 650 |
+| Atacado — Simples | ≈ 3 | R$ 300 |
+| Atacado — Lucro Presumido | ≈ 5 | R$ 550 |
 Cenário provável (uma no Simples, outra no Presumido): R$ 950 a R$ 1.000/mês.
 Inclui escrituração fiscal, apuração (DAS ou IRPJ/CSLL/CBS), Reinf, lançamentos, conciliação e balancete.
 

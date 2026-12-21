@@ -1,5 +1,5 @@
-"""Consulta CNPJ na base pública da Receita (BrasilAPI; reserva: publica.cnpj.ws).
-Uso: python3 consulta_cnpj.py 43.666.432/0001-49
+"""Consulta CNPJ na base pública da Receita (minhareceita.org; reservas: BrasilAPI e publica.cnpj.ws).
+Uso: python3 consulta_cnpj.py 00.000.000/0001-00
 """
 import json, re, sys, urllib.request
 
@@ -12,8 +12,15 @@ def _get(url):
 
 def consulta(cnpj):
     c = re.sub(r"\D", "", cnpj)
+    for url in (f"https://minhareceita.org/{c}", f"https://brasilapi.com.br/api/cnpj/v1/{c}"):
+        try:
+            d = _get(url)
+            break
+        except Exception:
+            d = None
     try:
-        d = _get(f"https://brasilapi.com.br/api/cnpj/v1/{c}")
+        if not d:
+            raise ValueError("sem resposta")
         return {
             "razao_social": d.get("razao_social"), "nome_fantasia": d.get("nome_fantasia"),
             "situacao": d.get("descricao_situacao_cadastral"), "abertura": d.get("data_inicio_atividade"),

@@ -1,5 +1,5 @@
 # Reforma tributária — regras que importam para o estudo de 2027
-(Levantamento de 24/11/2026. Itens "a confirmar" dependem de norma ainda não publicada.)
+(Atualizado em 21/12/2026. Itens "a confirmar" dependem de norma ainda não publicada.)
 
 ## Linha do tempo
 - **2026**: CBS 0,9% + IBS 0,1% em teste (informativo). Simples dispensado.
@@ -7,9 +7,11 @@
 - **2029–2032**: ICMS e ISS caem 10% ao ano; IBS sobe. **2033**: modelo completo.
 
 ## Alíquotas 2027
-- **CBS**: TCU calculou referência de **11,3%** (out/2026); em 2027 vale a referência **− 0,1 p.p. ≈ 11,2%**. **Resolução do Senado até 15/12/2026** (sem ela, vale o cálculo do TCU). → atualizar `Parâmetros!B4`.
+- **CBS**: **10,4%** em 2027 (Res. Senado 61/2026: referência 10,5% − 0,1 p.p. do IBS). ADI 8.053 no STF questiona o início em 01/2027.
 - **IBS**: 0,1%.
-- CBS é **por fora** (não integra a própria base). Comparar com PIS/COFINS (por dentro): 6,72% por fora ≈ 6,3% do preço final.
+- CBS é **por fora** (não integra a própria base). Base sem ICMS e IPI no cálculo do crédito (critério conservador do escritório).
+- **Dispositivos médicos/odontológicos** (LC 214, art. 131, Anexo IV): redução de 60% (CBS 4,16%).
+- **Crédito presumido sobre estoque** de 31/12/2026 (art. 381): 9,25%, pedido até 30/06/2027 — usar só matéria-prima e produto acabado; inventário por item.
 
 ## Bares e restaurantes (LC 214/2025, arts. 273–276)
 - **Redução de 40%** das alíquotas (art. 275) → CBS ≈ **6,7%** em 2027.

@@ -1,6 +1,6 @@
 {
- "_sobre": "Base de regras do motor de estudo tributário. Atualizada pela rotina semanal. Valores 'a_confirmar' aparecem como alerta no relatório.",
- "atualizado_em": "2026-12-15",
+ "_sobre": "Base única de alíquotas da skill analise-tributaria (motor, credito_entradas.py e estudos). Itens 'a_confirmar' viram alerta no relatório.",
+ "atualizado_em": "2026-12-21",
  "ano_referencia": 2027,
  "cbs": {
   "aliquota": 0.104,
@@ -143,7 +143,62 @@
    "ibs",
    "ipi",
    "icms"
-  ]
+  ],
+  "IV": {
+   "aliq": [
+    0.045,
+    0.09,
+    0.102,
+    0.14,
+    0.22,
+    0.33
+   ],
+   "deduz": [
+    0,
+    8100,
+    12420,
+    39780,
+    183780,
+    828000
+   ],
+   "icms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "obs": "CPP fora do DAS (patronal 20% + RAT sobre a folha)"
+  },
+  "V": {
+   "aliq": [
+    0.155,
+    0.18,
+    0.195,
+    0.205,
+    0.23,
+    0.305
+   ],
+   "deduz": [
+    0,
+    4500,
+    9900,
+    17100,
+    62100,
+    540000
+   ],
+   "icms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "fator_r_minimo": 0.28,
+  "fator_r_obs": "Folha 12 meses (com pró-labore e encargos) / receita 12 meses >= 28% leva atividades do Anexo V para o III"
  },
  "carga_icms_padrao": {
   "_obs": "Estimativa de carga efetiva no regime normal (débito - crédito)/receita. Confirmar por empresa.",
@@ -249,5 +304,41 @@
   "norma": "LC 214, art. 381",
   "prazo": "2027-06-30",
   "status": "a_confirmar"
+ },
+ "presuncao_servicos": {
+  "irpj": 0.32,
+  "csll": 0.32
+ },
+ "presuncao_revenda_combustivel": {
+  "irpj": 0.016,
+  "csll": 0.12
+ },
+ "presuncao_transporte_carga": {
+  "irpj": 0.08,
+  "csll": 0.12
+ },
+ "limite_presumido": 78000000,
+ "lucro_real": {
+  "irpj": 0.15,
+  "adicional": 0.1,
+  "limite_adicional_anual": 240000,
+  "csll": 0.09,
+  "compensacao_prejuizo_max": 0.3,
+  "obs": "Lei 9.065/1995, art. 15 (trava de 30%). A partir de 2027 CBS/IBS igual ao Presumido; a diferença é só IRPJ/CSLL."
+ },
+ "credito_fornecedor_simples_conservador": 0.01,
+ "iof_mutuo_pj": {
+  "diaria_ate_2025_05_22": 4.1e-05,
+  "diaria_desde_2025_05_23": 8.2e-05,
+  "adicional": 0.0038,
+  "limite_simples_reduzido": 30000,
+  "status": "a_confirmar",
+  "obs": "Lei 9.779/1999 art. 13; Decreto 6.306/2007 arts. 5º e 7º; Decretos 12.466 e 12.499/2025. Conferir a alíquota adicional vigente na data de cada liberação."
+ },
+ "dividendos_lei_15270": {
+  "irrf": 0.1,
+  "limite_mensal_por_socio": 50000,
+  "renda_anual_imposto_minimo": 600000,
+  "vigencia": "2026-01-01"
  }
 }
