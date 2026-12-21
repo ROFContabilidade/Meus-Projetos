@@ -10,7 +10,7 @@ for l in L[start:end]:
     m=pat.match(l.strip())
     if m:
         d,n,obs,emp,deb,cred,cc,sal=m.groups()
-        cur=dict(data=d,lanc=int(n),obs=obs.strip(),deb=v(deb),cred=v(cred),cc=cc or '',saldo=v(sal)); R.append(cur); continue
+        cur=dict(emp=int(emp),data=d,lanc=int(n),obs=obs.strip(),deb=v(deb),cred=v(cred),cc=cc or '',saldo=v(sal)); R.append(cur); continue
     s=l.strip()
     if cur and s and not s.startswith(('Mês','Total','Data','Razão','Período','Conta','Página')) and not re.search(r'KORP INFORM.*CNPJ',s) and not re.match(r'^\d+-',s) and len(l)-len(l.lstrip())>15:
         cur['obs']+=' '+s

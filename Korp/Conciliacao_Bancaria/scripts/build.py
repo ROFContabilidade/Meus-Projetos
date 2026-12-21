@@ -16,15 +16,15 @@ if pre=='MTZ':
  ('31/08/2026','Saldo anterior do razão (95.624,99) × saldo do banco em 31/08 (95.624,81)',-0.18,'Diferença vinda de antes de setembro','Conferir o razão de agosto/2026 (ou anterior): há R$ 0,18 a mais no razão. Não afeta set–nov.','Novo',None),
  ('13/10/2026','TARIFA COM R LIQUIDACAO COB000005',-8.25,'Não lançado','Lançar a tarifa: D Despesas Bancárias / C 2871, CC384, como as demais "TARIFA SICREDI".','Pendente desde a conciliação de 09–10',('13/10/2026',-8.25)),
  ('15/10/2026','RECEBIMENTO PIX Korp Filial (03.623.045/0002-91) CX561592',23500.00,'Não lançado (no razão da Filial também falta a saída)','Lançar a transferência recebida da Filial: D 2871 / C 2872 Transferência de recursos, CC318, como os demais "TED TRANSFERENCIA do Banco SIC/FILIAL para o Banco SIC/MATRIZ". No financeiro está como "84 - DF Empréstimos" → corrigir para "136 - Transferência de Valores entre Empresas".','Pendente desde a conciliação de 09–10',('15/10/2026',23500.0)),
- ('19/10/2026','RECEBIMENTO PIX Korp Filial CX725624',105000.00,'Não lançado (na Filial a saída está lançada, lanç. ver aba 3)','Idem: transferência recebida da Filial (D 2871 / C 2872, CC318).','Pendente desde a conciliação de 09–10',('19/10/2026',105000.0)),
- ('21/10/2026','RECEBIMENTO PIX Korp Filial CX266088',25000.00,'Não lançado (na Filial a saída está lançada)','Idem: transferência recebida da Filial (D 2871 / C 2872, CC318). No financeiro está como "Despesas Bancárias".','Pendente desde a conciliação de 09–10',('21/10/2026',25000.0)),
+ ('19/10/2026','RECEBIMENTO PIX Korp Filial CX725624',105000.00,'Lanç. 152253: C 2872 correto, mas o DÉBITO foi para outra conta (não para a 2871)','Corrigir o lanç. 152253: trocar a conta de débito para 2871 (não é preciso lançar de novo). Na Filial o par (152254) está certo.','Pendente desde a conciliação de 09–10',('19/10/2026',105000.0)),
+ ('21/10/2026','RECEBIMENTO PIX Korp Filial CX266088',25000.00,'Lanç. 153118: C 2872 correto, mas o DÉBITO foi para outra conta (não para a 2871)','Corrigir o lanç. 153118: trocar a conta de débito para 2871 (não é preciso lançar de novo). No financeiro está como "Despesas Bancárias".','Pendente desde a conciliação de 09–10',('21/10/2026',25000.0)),
  ('29/10/2026','Lanç. 154569 – 53/5 DCK SERVICOS DE T.I. LTDA (entrada de 10,00)',-10.00,'Lançado na 2871, mas não existe no extrato do Sicredi','Lançamento recente (série 1545xx) que não é do Sicredi: o boleto de 10,00 da DCK já está no lanç. 153222 (28/10). Verificar se é movimento do Itaú (conta 3029) e retirar da 2871.','Novo',None),
  ('29/10/2026','Lanç. 154570 – TARIFA ITAU UNIBANCO (6,88) e lanç. 154572 – ITAU UNIBANCO (entrada 6,88 em 30/10)',0.00,'Lançados na 2871 (efeito zero entre eles)','Não são do Sicredi. Mover os dois para a conta do Itaú (3029) ou excluir, se já estiverem lá.','Novo',None),
- ('30/10/2026','PAGAMENTO PIX VINICIUS LUIZ BART (férias)',-3332.00,'Não lançado na 2871','Lançar o pagamento: D 2463 Adiantamento de Férias (ou Férias a Pagar) / C 2871. Atenção: no balancete de 11/2026 a 2463 tem CRÉDITO de 3.332,00 – conferir se as férias foram lançadas com outra conta no lugar da 2871.','Pendente desde a conciliação de 09–10',('30/10/2026',-3332.0)),
+ ('30/10/2026','PAGAMENTO PIX VINICIUS LUIZ BART (férias)',-3332.00,'Lanç. 153236 (FERIAS VINICIUS LUIZ BART) lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 153236: trocar a conta de crédito 2872 → 2871. O pagamento saiu do banco da própria Matriz, não há par na Filial.','Pendente desde a conciliação de 09–10',('30/10/2026',-3332.0)),
  ('10/11/2026','Lanç. 153999 – 56/5 RADIADORES COROA LTDA (entrada de 821,29)',-821.29,'Lançado na 2871, mas não existe no extrato do Sicredi de novembro','Verificar onde o cliente pagou (Itaú? outro mês?) e retirar da 2871 / lançar na conta certa.','Novo',None),
  ('10/11/2026','Lanç. 154573 – TARIFA ITAU UNIBANCO (0,89)',0.89,'Lançado na 2871','Não é do Sicredi: mover para a conta do Itaú (3029).','Novo',None),
  ('10/11/2026','PIX MAGALUPAY 1.090,02 + PIX Marketplace 384,80 (banco) = 4 compras no razão (Mixmore 165,00; E C Comércio 219,80; TNTINFO 979,00; Kabum 111,02)',0.00,'Confere no total (1.474,82)','Sem efeito no saldo. Só forma: o razão desdobra as compras dos 2 PIX.','Informativo',None),
- ('19/11/2026','PAGAMENTO PIX CEF MATRIZ (FGTS) 19.453,69',-19453.69,'Não lançado','Lançar o FGTS pago: D 2530 FGTS a Recolher / C 2871 (conferir a guia: FGTS mensal de 10/2026).','Novo',('19/11/2026',-19453.69)),
+ ('19/11/2026','PAGAMENTO PIX CEF MATRIZ (FGTS) 19.453,69',-19453.69,'Lanç. 154018 (FGTS MATRIZ COMP. 10.26) lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 154018: trocar a conta de crédito 2872 → 2871. O FGTS saiu do banco da própria Matriz.','Novo',('19/11/2026',-19453.69)),
  ('19/11/2026','RECEBIMENTO PIX DCK SERVICOS 30.000,00 – lanç. 154041',30000.00,'Lançado com DÉBITO e CRÉDITO na própria 2871 (efeito zero)','Corrigir o lanç. 154041: manter D 2871 e trocar o crédito para a conta do empréstimo da DCK (3086 Empréstimo DCK/KORP Intercompany ou a conta de mútuo usada nos demais recebimentos da DCK), CC318.','Novo',('19/11/2026',30000.0)),
  ('06/11/2026','Lanç. 153562 – TED do Banco SIC/DCK para o Banco SIC/FILIAL 50.000,00',0.00,'Lançado na MATRIZ com D e C na 2871 (efeito zero)','Esse dinheiro entrou no banco da FILIAL. Excluir o lançamento da Matriz e lançar na Filial (ver conciliação da Filial).','Novo',None),
  ('30/11/2026','Lanç. 154565 – TED do Banco SIC/DCK para o Banco SIC/FILIAL 85.000,00',0.00,'Lançado na MATRIZ com D e C na 2871 (efeito zero)','Idem: entrou no banco da FILIAL. Excluir da Matriz e lançar na Filial.','Novo',None),
@@ -34,20 +34,20 @@ else:
  ('28/09/2026','Lanç. 151418 – TED TRANSFERENCIA do Banco SIC/FILIAL para o Banco SIC/MATRIZ (CC320) 70.000,00',70000.00,'Lançado 2 vezes: 151418 (CC320) e 153603 (CC318); no banco saiu 1 vez','Excluir o 151418 (CC320). As transferências usam CC318; na Matriz a entrada está lançada 1 vez (153602).','Pendente desde a conciliação de 09–10',None),
  ('08/10/2026','TARIFA BAIXA DE TITULOS COB000009',-17.55,'Não lançado','Lançar a tarifa: D Despesas Bancárias / C 2871, CC384.','Pendente desde a conciliação de 09–10',('08/10/2026',-17.55)),
  ('08/10/2026','TARIFA COM R LIQUIDACAO COB000005',-9.75,'Não lançado','Lançar a tarifa: D Despesas Bancárias / C 2871, CC384.','Pendente desde a conciliação de 09–10',('08/10/2026',-9.75)),
- ('15/10/2026','PAGAMENTO PIX Korp Matriz (03.623.045/0001-00) CX561593',-23500.00,'Não lançado (na Matriz também falta a entrada)','Lançar a transferência para a Matriz: D 2872 Transferência de recursos / C 2871, CC318. No financeiro está como "84 - DF Empréstimos" → "136 - Transferência de Valores entre Empresas".','Pendente desde a conciliação de 09–10',('15/10/2026',-23500.0)),
+ ('15/10/2026','PAGAMENTO PIX Korp Matriz (03.623.045/0001-00) CX561593',-23500.00,'Não lançado (na Matriz também falta a entrada) – único caso em que é preciso lançar de novo','Lançar a transferência para a Matriz: D 2872 Transferência de recursos / C 2871, CC318. No financeiro está como "84 - DF Empréstimos" → "136 - Transferência de Valores entre Empresas".','Pendente desde a conciliação de 09–10',('15/10/2026',-23500.0)),
  ('15/10/2026','TARIFA COM R LIQUIDACAO COB000001',-1.95,'Não lançado','Lançar a tarifa (CC384). No financeiro está como "DF Empréstimos".','Pendente desde a conciliação de 09–10',('15/10/2026',-1.95)),
  ('15/10/2026','TARIFA COM R LIQUIDACAO COB000004',-7.80,'Não lançado','Lançar a tarifa (CC384). No financeiro está como "DF Empréstimos".','Pendente desde a conciliação de 09–10',('15/10/2026',-7.8)),
- ('22/10/2026','PAGAMENTO PIX FELIPE DALBERT ROGGIA (rescisão)',-7807.85,'Não lançado','Lançar o pagamento da rescisão: D 2523 Indenizações Trabalhistas / C 2871.','Pendente desde a conciliação de 09–10',('22/10/2026',-7807.85)),
+ ('22/10/2026','PAGAMENTO PIX FELIPE DALBERT ROGGIA (rescisão)',-7807.85,'Lanç. 153121 lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 153121: trocar a conta de crédito 2872 → 2871 (a rescisão é da Filial e saiu do banco da Filial; não há par na Matriz).','Pendente desde a conciliação de 09–10',('22/10/2026',-7807.85)),
  ('06/11/2026','RECEBIMENTO PIX DCK SERVICOS 50.000,00 (CX590981)',50000.00,'Não lançado na Filial – foi lançado na MATRIZ (lanç. 153562, D e C na 2871)','Lançar na Filial: D 2871 / C conta do empréstimo da DCK (igual ao "RECEBIMENTO DE EMPRÉSTIMO DA DCK" de 06/10, lanç. 151767), CC318. Excluir o 153562 da Matriz.','Novo',('06/11/2026',50000.0)),
- ('06/11/2026','PAGAMENTO PIX Fernanda Araujo de Mel 607,81',-607.81,'Não lançado','Lançar o pagamento (conferir no financeiro se é férias, reembolso ou rescisão): D conta correspondente / C 2871.','Novo',('06/11/2026',-607.81)),
- ('11/11/2026','Lanç. 153807 – TARIFA COM R LIQUIDACAO COB000001 1,95',-3.90,'Lançada como ENTRADA (débito na 2871); no banco é saída','Inverter: D Despesas Bancárias / C 2871 (CC384).','Novo',None),
- ('19/11/2026','PAGAMENTO PIX ANTONIO SERGIO DE SIQUEIRA (rescisão) 8.270,23',-8270.23,'Não lançado','Lançar o pagamento da rescisão: D 2523 Indenizações Trabalhistas / C 2871 (as guias de FGTS rescisório do mesmo dia estão lançadas).','Novo',('19/11/2026',-8270.23)),
- ('23/11/2026','Lanç. 154054 – TELEFONE VIVO 1.002,47',-2004.94,'Lançado como ENTRADA (débito na 2871); no banco é débito em conta','Inverter: D Telefone / C 2871 (CC320). Efeito no saldo = 2 × 1.002,47.','Novo',None),
- ('25/11/2026','Lanç. 154101 – LIGGA INTERNET 1.350,00',-2700.00,'Lançado como ENTRADA; no banco é débito em conta','Inverter: D Internet / C 2871 (CC320). Efeito = 2 × 1.350,00.','Novo',None),
- ('30/11/2026','Lanç. 154552 – VIVO MONITORA DADOS 22,54 e lanç. 154554 – VIVO IP DEDICADO 493,55',-1032.18,'Lançados como ENTRADA; no banco são débitos em conta','Inverter os dois: D Telefone / C 2871 (CC320). Efeito = 2 × 516,09.','Novo',None),
- ('30/11/2026','Lanç. 154564 – 13° SALÁRIOS 49.629,00 (DEB.FOLHA PAGTO 000205)',-99258.00,'Lançado como ENTRADA (débito na 2871); no banco é SAÍDA','Inverter: C 2871 / D 2462 Adiantamento 13º Salário (CC476). Efeito = 2 × 49.629,00. Atenção: no balancete da MATRIZ a 2462 tem débito de 49.629,00 – conferir se a contrapartida foi para a empresa errada (o pagamento saiu da conta da Filial).','Novo',None),
+ ('06/11/2026','PAGAMENTO PIX Fernanda Araujo de Mel 607,81',-607.81,'Lanç. 153555 (DIF SALÁRIO FERNANDA DE MELLO) lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 153555: trocar a conta de crédito 2872 → 2871.','Novo',('06/11/2026',-607.81)),
+ ('11/11/2026','Lanç. 153807 – TARIFA COM R LIQUIDACAO COB000001 1,95',-3.90,'Lançada como ENTRADA (débito na 2871); no banco é saída','Inverter o lanç. 153807 para D 2872 / C 2871 (a despesa está na Matriz, lanç. 153806 C 2872).','Novo',None),
+ ('19/11/2026','PAGAMENTO PIX ANTONIO SERGIO DE SIQUEIRA (rescisão) 8.270,23',-8270.23,'Lanç. 154025 lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 154025: trocar a conta de crédito 2872 → 2871.','Novo',('19/11/2026',-8270.23)),
+ ('23/11/2026','Lanç. 154054 – TELEFONE VIVO 1.002,47',-2004.94,'Lançado como ENTRADA (débito na 2871); no banco é débito em conta','Inverter o lanç. 154054 para D 2872 / C 2871 (a despesa está na Matriz, lanç. 154053). Efeito = 2 × 1.002,47.','Novo',None),
+ ('25/11/2026','Lanç. 154101 – LIGGA INTERNET 1.350,00',-2700.00,'Lançado como ENTRADA; no banco é débito em conta','Inverter o lanç. 154101 para D 2872 / C 2871 (a despesa está na Matriz, lanç. 154100). Efeito = 2 × 1.350,00.','Novo',None),
+ ('30/11/2026','Lanç. 154552 – VIVO MONITORA DADOS 22,54 e lanç. 154554 – VIVO IP DEDICADO 493,55',-1032.18,'Lançados como ENTRADA; no banco são débitos em conta','Inverter os dois para D 2872 / C 2871 (despesas na Matriz, lanç. 154551 e 154553). Efeito = 2 × 516,09.','Novo',None),
+ ('30/11/2026','Lanç. 154564 – 13° SALÁRIOS 49.629,00 (DEB.FOLHA PAGTO 000205)',-99258.00,'Lançado como ENTRADA (débito na 2871); no banco é SAÍDA','Inverter o lanç. 154564 para D 2872 / C 2871. Efeito = 2 × 49.629,00. O lado da Matriz (lanç. 154563: D 2462 Adiantamento 13º / C 2872) está certo – por isso a 2462 aparece no balancete da Matriz.','Novo',None),
  ('30/11/2026','RECEBIMENTO PIX DCK SERVICOS 85.000,00 (CX913792)',85000.00,'Não lançado na Filial – foi lançado na MATRIZ (lanç. 154565, D e C na 2871)','Lançar na Filial: D 2871 / C conta do empréstimo da DCK, CC318. Excluir o 154565 da Matriz.','Novo',('30/11/2026',85000.0)),
- ('30/11/2026','DEB. FOLHA PAGTO LMX---04 1.049,72',-1049.72,'Não lançado','Lançar o débito de folha (conferir no relatório do banco a qual folha/funcionário se refere): D 2521 Salários a Pagar / C 2871.','Novo',('30/11/2026',-1049.72)),
+ ('30/11/2026','DEB. FOLHA PAGTO LMX---04 1.049,72',-1049.72,'Lanç. 154584 (13º SALÁRIOS) lançado com CRÉDITO na 2872 no lugar da 2871','Corrigir o lanç. 154584: trocar a conta de crédito 2872 → 2871.','Novo',('30/11/2026',-1049.72)),
     ]
 missing={k for *_,k in IT if k}
 # ---------- workbook
@@ -80,20 +80,22 @@ tot=round(sum(e for _,_,e,*__ in IT),2)
 if pre=='MTZ':
     L=[f'• Banco em 30/11/2026: R$ {br(bi)}. Razão (2871): R$ {br(zi)}. Diferença: R$ {br(round(zi-bi,2))}.',
        '• Setembro fecha com o banco. A diferença está toda em outubro (R$ -150.149,75) e novembro (R$ -9.725,91), mais R$ 0,18 vindos de antes de setembro.',
-       '• Outubro – NADA do que foi apontado na conciliação de 09–10 foi corrigido: continuam fora do razão as 3 transferências recebidas da Filial (23.500 / 105.000 / 25.000),',
-       '  as férias do Vinicius (3.332,00) e a tarifa de 8,25. Entraram 3 lançamentos novos que não são do Sicredi (DCK 10,00 e tarifas do Itaú 6,88).',
-       '• Novembro – falta o FGTS pago à CEF em 19/11 (19.453,69); o recebimento de 30.000,00 da DCK (19/11) foi lançado com débito e crédito na própria 2871;',
+       '• Outubro – NADA do que foi apontado na conciliação de 09–10 foi corrigido: continuam fora do razão as 3 transferências recebidas da Filial (23.500 / 105.000 / 25.000 – as duas últimas têm o par na 2872, só falta trocar o débito para 2871),',
+       '  as férias do Vinicius (3.332,00, lançadas com a 2872 no lugar da 2871) e a tarifa de 8,25. Entraram 3 lançamentos novos que não são do Sicredi (DCK 10,00 e tarifas do Itaú 6,88).',
+       '• Novembro – o FGTS pago à CEF em 19/11 (19.453,69) foi lançado com a 2872 no lugar da 2871; o recebimento de 30.000,00 da DCK (19/11) foi lançado com débito e crédito na própria 2871;',
        '  há um recebimento de Radiadores Coroa (821,29) e uma tarifa do Itaú (0,89) lançados na 2871 sem existir no Sicredi.',
        '• Dois recebimentos da DCK que entraram no banco da FILIAL (50.000 em 06/11 e 85.000 em 30/11) foram lançados na MATRIZ (efeito zero aqui, mas faltam na Filial).',
+       '• A conta 2872 (Transferência de recursos) liga Matriz e Filial: ver a análise em Korp/Conciliacao_Bancaria/Analise_2872_Transferencia_Recursos_09-11_2026.xlsx.',
        f'• Corrigindo os itens da aba "1-Corrigir no Razão" (efeito total R$ {br(tot)}), o razão fecha com o banco.']
 else:
     L=[f'• Banco em 30/11/2026: R$ {br(bi)}. Razão (2871): R$ {br(zi)}. Diferença: R$ {br(round(zi-bi,2))}.',
        '• Setembro: continua a transferência de 70.000,00 para a Matriz (28/09) lançada DUAS vezes (151418 CC320 e 153603 CC318).',
-       '• Outubro: continuam fora do razão o PIX de 23.500,00 para a Matriz (15/10), a rescisão do Felipe (7.807,85) e 4 tarifas (37,05). Nada foi corrigido desde a conciliação de 09–10.',
+       '• Outubro: continuam fora da 2871 o PIX de 23.500,00 para a Matriz (15/10), a rescisão do Felipe (7.807,85 – lançada com a 2872 no lugar da 2871) e 4 tarifas (37,05). Nada foi corrigido desde a conciliação de 09–10.',
        '• Novembro (diferença de R$ -20.073,22):',
        '  – 2 recebimentos da DCK (50.000 em 06/11 e 85.000 em 30/11) entraram neste banco, mas foram lançados no razão da MATRIZ;',
-       '  – faltam a rescisão do Antonio Sergio (8.270,23), o PIX da Fernanda (607,81) e um débito de folha de 1.049,72;',
-       '  – 6 saídas lançadas como ENTRADA (débito na 2871): 13º salário 49.629,00, Ligga 1.350,00, Vivo 1.002,47 / 493,55 / 22,54 e uma tarifa de 1,95 – cada uma pesa 2 vezes o valor.',
+       '  – a rescisão do Felipe (outubro), a do Antonio Sergio (8.270,23), a dif. de salário da Fernanda (607,81) e um 13º de 1.049,72 foram lançados com a 2872 no lugar da 2871 (basta trocar a conta);',
+       '  – 6 saídas lançadas como ENTRADA (D 2871 / C 2872 em vez de D 2872 / C 2871): 13º salário 49.629,00, Ligga 1.350,00, Vivo 1.002,47 / 493,55 / 22,54 e uma tarifa de 1,95 – cada uma pesa 2 vezes o valor.',
+       '• A conta 2872 (Transferência de recursos) liga Matriz e Filial: ver a análise em Korp/Conciliacao_Bancaria/Analise_2872_Transferencia_Recursos_09-11_2026.xlsx.',
        f'• Corrigindo os itens da aba "1-Corrigir no Razão" (efeito total R$ {br(tot)}), o razão fecha com o banco.']
 for l in L: ws.cell(row,1,l); row+=1
 widths(ws,[34,18,18,18,18,18,18,22,20])
@@ -115,7 +117,7 @@ widths(w1,[12,48,16,34,70,22,14,30])
 # Aba 2 linha a linha
 w2=wb.create_sheet('2-Linha a Linha')
 w2['A1']=f'Extrato do Sicredi {conta} linha a linha × razão 2871 (09 a 11/2026)'; w2['A1'].font=T
-w2['A2']='Vermelho = falta no razão. Amarelo = valor confere no dia, mas o razão desdobra/agrupa o movimento (cobrança por cliente, fatura do cartão, folha) – não precisa corrigir.'
+w2['A2']='Vermelho = não está na 2871 (falta, ou foi lançado em outra conta). Amarelo = valor confere no dia, mas o razão desdobra/agrupa o movimento (cobrança por cliente, fatura do cartão, folha) – não precisa corrigir.'
 header(w2,4,['Data','Descrição no banco','Documento','Valor (R$)','Saldo banco (R$)','Razão: nº lanç. e valor','Situação'])
 used=set(); byday=defaultdict(list)
 for z in Z['recs']: byday[z['data']].append(z)
@@ -127,7 +129,7 @@ for m in ('09','10','11'):
     for b in B[f'{pre}_{m}']['recs']:
         k=(b['data'],round(b['valor'],2)); cand=[z for z in byday[b['data']] if id(z) not in used and abs((z['deb']-z['cred'])-b['valor'])<0.005]
         if k in missing and not cand:
-            st='FALTA NO RAZÃO – ver aba 1'; ref=''; fill=R
+            st='NÃO ESTÁ NA 2871 – ver aba 1'; ref=''; fill=R
         elif k in missing and cand and b['valor']>0 and pre=='MTZ' and b['data']=='19/11/2026':
             z=cand[0]; used.add(id(z)); st='Lançado com D e C na 2871 (efeito zero) – ver aba 1'; ref=f"{z['lanc']} {br(z['deb']-z['cred'])}"; fill=R
         elif cand:
