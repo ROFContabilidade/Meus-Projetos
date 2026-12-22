@@ -52,7 +52,7 @@ lines = [
     ("COMO USAR", BOLD),
     ("1. Aba 'Dados de Entrada': preencha só as células AMARELAS com texto AZUL (identificação, receita anual por linha, folha).", BLACK),
     ("2. Aba 'Compras e Despesas': valores anuais e o tipo de crédito de CBS/IBS de cada gasto.", BLACK),
-    ("3. Aba 'Parâmetros': alíquotas e tabelas. Atualize a alíquota da CBS após a Resolução do Senado (prazo 15/12/2026).", BLACK),
+    ("3. Aba 'Parâmetros': alíquotas e tabelas. Alíquotas conforme references/regras.json (CBS 2027 = 10,4%).", BLACK),
     ("4. Aba 'Comparativo': resultado, ranking, alertas e gráfico. Aba 'Cálculos' mostra a memória de cálculo.", BLACK),
     ("5. Aba 'Checklist de Dados': o que buscamos sozinhos (certificado/procuração) e o que pedir ao cliente.", BLACK),
     ("Os valores que vêm preenchidos são EXEMPLO (cafeteria fictícia) para mostrar o formato — substitua pelos dados reais.", Font(name=F, bold=True, color="B3261E", size=10)),
@@ -88,7 +88,7 @@ pa.column_dimensions["A"].width = 48; pa.column_dimensions["B"].width = 14; pa.c
 pa["A1"] = "Parâmetros 2027"; pa["A1"].font = TITLE
 hdr(pa, 3, ["Parâmetro", "Valor", "Fonte / observação"])
 params = [
-    ("Alíquota CBS 2027", 0.112, P2, "TCU: referência 11,3% (out/2026) − 0,1 p.p. em 2027. ATUALIZAR com a Resolução do Senado (até 15/12/2026)."),
+    ("Alíquota CBS 2027", 0.104, P2, "Res. Senado 61/2026: referência 10,5% − 0,1 p.p. do IBS em 2027. Conferir com references/regras.json."),
     ("Alíquota IBS 2027 (estadual + municipal)", 0.001, P2, "LC 214/2025: 0,1% em 2027 e 2028."),
     ("Redução bares e restaurantes", 0.40, P, "LC 214/2025, art. 275. Não vale para bebida alcoólica (art. 273, §2º, III)."),
     ("IRPJ", 0.15, P, "Alíquota básica."),

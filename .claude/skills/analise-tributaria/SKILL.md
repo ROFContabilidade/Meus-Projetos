@@ -49,7 +49,7 @@ Postura: **analista experiente, não operacional**. Buscar os dados sozinho nas 
 - **Drive:** `create_file` com `base64Content: "sha256:<hash>:<caminho absoluto>"` e `disableConversionToGoogleType: true` na pasta do estudo; **trash da versão anterior** (só funciona em arquivo criado pelo conector). Mandar os links.
 
 ## 4. Regras atualizadas
-Valores só de `regras.json`; `"status": "a_confirmar"` vira alerta. Ao pedirem "atualizar as regras": pesquisar Senado (CBS), CGSN (PGDAS 2027, partilha, híbrido), MP do Imposto Seletivo, Receita (IOF, dividendos), SEFA-PR; atualizar `regras.json` e `reforma-2027.md`; listar o que mudou e quais estudos refazer.
+Valores só de `regras.json`; `"status": "a_confirmar"` vira alerta. **Antes de cada análise**, olhar `atualizado_em`: com mais de 30 dias, ou havendo norma nova (Senado, CGSN, MP do IS), atualizar primeiro. Ao pedirem "atualizar as regras": pesquisar Senado (CBS), CGSN (PGDAS 2027, partilha, híbrido), MP do Imposto Seletivo, Receita (IOF, dividendos), SEFA-PR; atualizar `regras.json` e `reforma-2027.md`; listar o que mudou e quais estudos refazer.
 
 ## 5. Prazos e proposta
 Opção pelo Simples até o último dia útil de janeiro; Presumido no 1º DARF de IRPJ; Real: estimativa mensal ou trimestral. Pedido do crédito de estoque até 30/06/2027.

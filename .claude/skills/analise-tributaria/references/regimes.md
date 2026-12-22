@@ -51,6 +51,14 @@ Nunca estimar por percentual médio. O crédito é o que mais muda o resultado e
 **Simples híbrido** (CBS/IBS por fora)
 - DAS sem a parcela de CBS/IBS + CBS/IBS do regime regular (débito − crédito das compras). Só compensa quando os clientes são PJ que tomam crédito. Opção semestral — conferir janela no CGSN.
 
+## 3.1 Entradas que mais erram — como apurar
+- **Folha / INSS patronal:** Extrato Mensal da folha do ano. Patronal 2027 = média dos últimos meses estáveis × 12 + 13º (20% + RAT ajustado + terceiros sobre salários; 20% sobre pró-labore). Rescisões e meses atípicos fora da média. No Simples (Anexos I, II, III e V) esse valor some: a CPP vai para o DAS.
+- **ICMS no regime normal:** EFD ICMS/IPI de cada mês, registros E110 (débitos, créditos, saldo credor) e E111 (ajustes). ICMS a recolher = E110 do período, não estimativa.
+- **IPI:** saldo credor do E520; zera em 2027 (exceto ZFM) → ressarcimento do saldo de 31/12/2026.
+- **Partilha do Simples:** `regras.json` traz a 5ª faixa de 2027 (Anexos I e II); em outra faixa, usar a partilha do anexo da LC 123 para a faixa e marcar "a confirmar" até o ato do CGSN de 2027.
+- **Cenário "se repetir o ano anterior":** receita, devoluções, exportação e patronal do ano fechado (balancete/ECD); crédito de CBS/IBS = crédito nota a nota do período atual × (receita do ano anterior ÷ receita atual anualizada). Dizer isso na planilha.
+- **Clientes PF × PJ:** % pela relação de saídas por CPF/CNPJ do destinatário; decide se o híbrido faz sentido.
+
 ## 4. O que fica fora da conta anual, mas pesa na decisão
 - Crédito presumido sobre o estoque de 31/12/2026 (9,25%, LC 214, art. 381) — só fora do Simples; usar **só matéria-prima e produto acabado** (posição aprovada pela Rosangela), valor final pelo inventário.
 - Saldo credor de ICMS e indébito: no Simples a conta gráfica acaba e o crédito para.
@@ -61,4 +69,7 @@ Nunca estimar por percentual médio. O crédito é o que mais muda o resultado e
 - Excel recalculado sem erro (`recalc.py`); 2–3 números refeitos à mão.
 - Total da receita = Domínio; crédito = soma da tabela por fornecedor.
 - Ranking testado nos cenários: base, ano anterior, sem evento atípico.
+- Cada número do PDF existe no Excel com o mesmo valor (arredondado); cada valor do Excel tem fonte na aba "Dados e regras".
+- Alíquotas conferidas com `regras.json` do dia (CBS, IBS, reduções, partilha) e itens "a confirmar" citados em "Bases".
+- Nenhum dado afirmado sem verificação: regime de fornecedor só pela consulta; o que não foi achado é dito como "não localizado".
 - Linha "crédito que empata" e tabela de sensibilidade: **uso interno**. No material do cliente, no máximo uma frase ("o Simples só ficaria mais barato se o crédito caísse abaixo de R$ X").
