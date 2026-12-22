@@ -168,6 +168,10 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **Apuração mensal:** estimativa mensal (validada todo mês); a Korp está no prejuízo há alguns meses. A cada mês, conferir o **balancete de suspensão/redução** acumulado (01/01 até o mês): com prejuízo fiscal acumulado, suspende IRPJ e CSLL, desde que transcrito no Diário e no LALUR até o vencimento da estimativa (último dia útil do mês seguinte). 11/2026: vence 30/12/2026.
 
+**Fontes no Drive:** `Arquivos PRECISION Dominio\2026\KORP\Balancetes` — `DRE Consolidada_KORP_MM.26.xlsx` (mensais) e `Lucro_Real_Suspensao_Reducao.xlsx` (LAIR Jan–Set). Em 05, 06 e 07 há versões sem e com folha: usar a **com folha**. As DREs são foto da data de emissão: para fechar, pedir balancete acumulado 01/01 até o mês tirado agora.
+
+**11/2026 (prévia):** acumulado -62.912,81 (planilha + Out + Nov) ou -186.779,01 (só DREs); nos dois casos suspende. Diferenças a conferir: Jan (163.081,69 × 186.763,64) e Mai (44.315,87 × 144.500,12). O acumulado do balancete de 11 (~-2,26 milhões) não bate com a soma das DREs.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
