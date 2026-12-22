@@ -1,0 +1,55 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><title>Estudo tributário [EMPRESA] [ANO]</title>
+<style>
+@page{size:A4;margin:13mm}body{font-family:Arial,Helvetica,sans-serif;font-size:9.7pt;color:#1a1a1a;line-height:1.33}
+h1{font-size:14.5pt;margin:0;color:#1F4E79}.sub{color:#555;font-size:8.6pt;margin:2px 0 8px}
+h2{font-size:10.8pt;color:#1F4E79;border-bottom:1.5px solid #1F4E79;padding-bottom:2px;margin:11px 0 5px}
+table{border-collapse:collapse;width:100%;margin:3px 0}th,td{border:1px solid #c9c9c9;padding:3px 6px;text-align:right}
+th{background:#1F4E79;color:#fff;text-align:center}td:first-child,th:first-child{text-align:left}
+tr.tot td{font-weight:bold;background:#f2f2f2}.win{background:#E2EFDA!important;font-weight:bold}
+.box{border-left:4px solid #1F4E79;background:#EEF3F9;padding:6px 9px;margin:6px 0}
+.warn{border-left:4px solid #C55A11;background:#FBEEE6;padding:6px 9px;margin:6px 0}
+ul{margin:3px 0 3px 16px;padding:0}li{margin:1.5px 0}.small{font-size:8.2pt;color:#555}
+</style></head><body>
+<!-- MODELO (analise-tributaria). Trocar tudo entre [ ]. Até 2–3 páginas. Sem marca da ROF, sem logística interna, sem tabela de sensibilidade. -->
+<h1>[Empresa] — Estudo tributário [ano]</h1>
+<div class="sub">[RAZÃO SOCIAL] · CNPJ [00.000.000/0001-00] · [regime atual] · [anexo/atividade] · [data] · base: [período da receita]</div>
+
+<div class="box"><b>Resultado.</b> [Uma frase com a fonte da base.] O <b>[regime] é o mais barato</b>: R$ [x] mil/ano, contra R$ [y] mil no [regime 2] (+R$ [d]) e R$ [z] mil no [regime 3] (+R$ [d]). [Se o resultado se repete no ano anterior e no cenário sem evento atípico.] [O que pesa fora da conta anual: estoque, ICMS, IPI.]</div>
+
+<h2>1. Comparativo anual [ano] (R$)</h2>
+<table><tr><th>Tributo</th><th>Lucro Presumido</th><th>Lucro Real</th><th>Simples híbrido</th><th>Simples puro</th></tr>
+<tr><td>CBS + IBS sobre as vendas</td><td></td><td></td><td></td><td>no DAS</td></tr>
+<tr><td>(−) Créditos de CBS/IBS das compras (nota a nota)</td><td></td><td></td><td></td><td>—</td></tr>
+<tr><td>IRPJ + CSLL</td><td></td><td></td><td>no DAS</td><td>no DAS</td></tr>
+<tr><td>INSS patronal da folha</td><td></td><td></td><td>no DAS</td><td>no DAS</td></tr>
+<tr><td>ICMS / ISS a recolher</td><td></td><td></td><td>no DAS</td><td>no DAS</td></tr>
+<tr><td>DAS (anexo, efetiva [x]%)</td><td>—</td><td>—</td><td></td><td></td></tr>
+<tr class="tot"><td>TOTAL</td><td class="win"></td><td></td><td></td><td></td></tr>
+<tr><td>% da receita</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Diferença × mais barato</td><td>—</td><td></td><td></td><td></td></tr></table>
+<div class="small">[Uma linha: o que decide (CPP no DAS × patronal; margem no Real). Cenário do ano anterior em uma frase.] Lucro Real só com balanço confiável; se não houver, tirar a coluna e dizer "analisado em outro momento".</div>
+
+<h2>2. Base: receita</h2>
+<table><tr><th>R$</th><th>[período 1]</th><th>[período 2]</th><th>Total</th><th>Anual</th></tr>
+<tr><td>Venda bruta (sem IPI)</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>(−) Devoluções de venda</td><td></td><td></td><td></td><td></td></tr>
+<tr class="tot"><td>Receita líquida (= Domínio)</td><td></td><td></td><td></td><td></td></tr></table>
+<div class="small">Mix: [fatias]. </div>
+<div class="warn">[Só se houver evento atípico: o que foi e o ranking sem ele.]</div>
+
+<h2>3. Crédito de CBS/IBS das compras: nota a nota</h2>
+<table><tr><th>Regime do fornecedor</th><th>Compras</th><th>Crédito</th><th>Crédito R$</th></tr>
+<tr><td>Regime normal</td><td></td><td>10,5%</td><td></td></tr>
+<tr><td>Regime normal, produto com redução</td><td></td><td>[x]%</td><td></td></tr>
+<tr><td>Simples Nacional</td><td></td><td>≈ 1%</td><td></td></tr>
+<tr><td>MEI</td><td></td><td>—</td><td>0</td></tr>
+<tr><td>CNPJ não localizado no relatório (sem crédito, por prudência)</td><td></td><td>—</td><td>0</td></tr>
+<tr class="tot"><td>Crédito no ano</td><td></td><td></td><td></td></tr></table>
+<ul class="small"><li>Base sem ICMS e IPI. [Maior fornecedor e regime.]</li><li>Fora da conta: [plano de saúde, congresso, veículos, alimentação, despesas de ligadas].</li><li>[Uma frase: abaixo de quanto de crédito o ranking mudaria.]</li></ul>
+
+<h2>4. [Créditos que pesam na decisão: ICMS, IPI, estoque]</h2>
+<h2>5. Outros pontos</h2>
+<ul><li><b>Clientes:</b> [PF × PJ; crédito a cada R$ 100].</li><li><b>Limite do Simples / grupo:</b> [ ]</li><li><b>Prazos:</b> opção pelo Simples até o último dia útil de janeiro; Presumido no 1º DARF; Real: estimativa ou trimestral.</li></ul>
+<h2>6. Bases</h2>
+<ul class="small"><li><b>Receita</b> [fonte]. <b>Compras</b>: relatório de entradas nota a nota, regime de cada fornecedor pelo CNPJ ([data]). <b>Folha</b>: [fonte].</li><li><b>Regras</b> (regras.json, [data]): [alíquotas]. <b>A confirmar</b>: [itens].</li></ul>
+</body></html>

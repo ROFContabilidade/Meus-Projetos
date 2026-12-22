@@ -1,0 +1,30 @@
+{
+ "_sobre": "Exemplo (indústria no Domínio). Copiar para o scratchpad e ajustar aos acumuladores da empresa: ver a descrição de cada um na aba 'Empresa NN' do FAT (Resumo por Acumulador).",
+ "acumuladores": {
+  "113": "Insumos da produção e industrialização por terceiros",
+  "116": "Insumos da produção e industrialização por terceiros",
+  "213": "Insumos da produção e industrialização por terceiros",
+  "257": "Insumos da produção e industrialização por terceiros",
+  "161": "Insumos da produção e industrialização por terceiros",
+  "162": "Insumos da produção e industrialização por terceiros",
+  "155": "Insumos da produção e industrialização por terceiros",
+  "302": "Fretes, energia e comunicação",
+  "304": "Fretes, energia e comunicação",
+  "152": "Fretes, energia e comunicação",
+  "153": "Fretes, energia e comunicação",
+  "1002": "Fretes, energia e comunicação",
+  "107": "Material de uso e consumo da fábrica",
+  "108": "Material de uso e consumo da fábrica",
+  "207": "Material de uso e consumo da fábrica",
+  "119": "Material de uso e consumo da fábrica"
+ },
+ "faixas": [
+  {"de": 800, "ate": 899, "exceto": ["803"], "grupo": "Serviços tomados (sem plano de saúde)"}
+ ],
+ "excluir_acumuladores": {"803": "Plano de saúde dos empregados"},
+ "excluir_fornecedores": {
+  "NOME DO FORNECEDOR EM MAIÚSCULAS": "Congresso (evento anual, não recorrente)"
+ },
+ "cnae_com_reducao": ["3250", "4645", "4773"],
+ "reducao": 0.6
+}
