@@ -149,10 +149,12 @@ Pedir o **Diário Contábil** do mês (mostra débito e crédito de cada lançam
 | 3139 Desenvolvedor | K B Robetti, Rafael Maffud, Gabriel Di Domenico, LNBXYZ, 3G, R M T Tyszka, Fernando Porto, Amos |
 | 3138 Qualidade | Ribeiro e Sbardelotto |
 | 2859 Softwares | Advant, ACBR, Simeão, Iandev, DG Technology |
-| 2637 Terceiros Adm | Alex Sandro (a confirmar) |
+| 2637 Terceiros Adm | Alex Sandro (PJ, gestor administrativo: confirmado) |
 | 3003 / 2634 / 2628 / 2629 | Unimed / Gupy, Mapa HDS / Precision / Sufiatti |
 | 2647 Viagens | Modena, Centro Cívico Apart-Hotel |
 | 2649 Pequeno valor | compras de material e informática |
+
+Confirmado pela Rosangela (22/12/2026), não perguntar de novo: Alex Sandro fica em 2637; VR Benefícios fica em 2634; NF de 1,39 da Renata Favretto está certa.
 
 Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 (deve ser 2649).
 
