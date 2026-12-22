@@ -30,7 +30,7 @@ A=[
 ('Corrigir','Balancete da Matriz não fecha','—',1.95,'Em novembro, créditos maiores que débitos em 1,95. No saldo, ativo × passivo + resultado difere 232,56 (230,61 já vinham de antes). A Filial fecha.','Rodar o botão "Diferenças" do sistema na empresa 1.'),
 ('Corrigir','Empréstimo DCK lançado na 3086 (lanç. 153641)','3086 / 3085',36000.0,'O balancete ainda mostra o crédito na 3086 da Matriz.','Trocar o crédito para 3085 (ou gerar o balancete de novo, se já trocou).'),
 ('Verificar','IRRF da aplicação Sicredi muito alto','3114 / 2858',2687.07,f'Rendimento do mês 2.720,05 e IRRF 2.687,07 (99%). A 2858 acumula {s(F,2858):,.2f}.'.replace(',','X').replace('.',',').replace('X','.'),'Extrato da aplicação Sicredi (Filial).'),
-('Verificar','Receita acumulada parece incompleta','3.1.1',524369.19,'Receita de novembro 524.369,19; todo o acumulado anterior é de cerca de 1,1 milhão, enquanto as despesas acumuladas são bem maiores.','Balancete de 01/01 a 30/11 e faturamento mês a mês.'),
+('Verificar','Receita acumulada parece pequena (novembro confere)','3.1.1',524369.19,'Novembro confere com o relatório de serviços (524.369,19). O acumulado anterior é de cerca de 1,1 milhão, enquanto as despesas acumuladas são bem maiores.','Balancete de 01/01 a 30/11 e faturamento de janeiro a outubro.'),
 ('Verificar','Fornecedores com saldo devedor','2230',T(2230),'Pagamentos sem a nota lançada, ou adiantamentos na conta errada.','Razão 2230 das duas empresas.'),
 ('Verificar','Clientes a receber da Filial','2436',s(F,2436),'Confirmar com o contas a receber em 30/11.','Relatório de títulos em aberto.'),
 ('Verificar','13º e férias a pagar com saldo devedor (Filial)','2525 / 2524',round(s(F,2525)+s(F,2524),2),'Pagamento sem a provisão, ou adiantamento lançado na conta a pagar.','Razão 2525 e 2524; provisão da folha.'),
@@ -51,7 +51,7 @@ for nome,B in (('Matriz',M),('Filial',F)):
     rec=sum(v[4]-v[3] for v in B.values() if v[0].startswith('3.1.1.1.'))
     for imposto,conta in (('PIS',2567),('COFINS',2568),('ISS',2569)):
         v=round(s(B,conta,3)-s(B,conta,4),2); imp.append([nome,imposto,round(rec,2),v,f'{v/rec*100:.2f}%'.replace('.',',')])
-aba(wb,'Impostos s receita','Novembro/2026 – imposto contabilizado sobre a receita contabilizada (não conferido com as notas)',['Empresa','Imposto','Receita do mês','Imposto contabilizado','% sobre a receita'],imp,[12,10,18,22,18])
+aba(wb,'Impostos s receita','Novembro/2026 – receita e ISS conferidos com o relatório de serviços (Matriz 5 notas, Filial 91 notas)',['Empresa','Imposto','Receita do mês','Imposto contabilizado','% sobre a receita'],imp,[12,10,18,22,18])
 rows=[]
 for c in sorted(set(M)|set(F),key=lambda c:(M.get(c) or F.get(c))[0]):
     b=M.get(c) or F.get(c)
