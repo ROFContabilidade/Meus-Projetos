@@ -64,7 +64,7 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
   - Filial: 153121 Felipe 7.807,85; 153555 Fernanda 607,81; 154025 Antonio 8.270,23; 154584 13º 1.049,72.
 - **Saídas da Filial lançadas invertidas** (D 2871 / C 2872 em vez de D 2872 / C 2871): 153807 (1,95), 154054 Vivo (1.002,47), 154101 Ligga (1.350,00), 154552 (22,54), 154554 (493,55), 154564 13º (49.629,00). O lado da Matriz desses pares está certo.
 - **Movimento do Itaú lançado na 2871 da Matriz**, que deve ir para a 3029: 154568 (0,18), 154569 (10,00), 154570/154572 (6,88 e estorno), 153999 Radiadores (821,29), 154573 (0,89). O 148845 (423,36) está na 3029, mas com data 01/09; o banco debitou em 31/08.
-- **Débito em outra conta em vez da 2871 (Matriz):** 152253 (105.000,00, 19/10) e 153118 (25.000,00, 21/10). O par na 2872 está certo.
+- **Lançamento sem contrapartida (Matriz):** 152253 (105.000,00, 19/10) e 153118 (25.000,00, 21/10) só têm o crédito na 2872. Falta o débito na 2871 (confirmado pela Rosangela em 22/12/2026).
 - **Duplicidade na Filial:** a TED de 70.000,00 de 28/09 está lançada duas vezes (151418 CC320 e 153603). Excluir o 151418.
 - **DCK:**
   - 154041 (30.000,00, 19/11) está com D e C na 2871. O crédito deve ir para a 3085.
