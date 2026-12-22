@@ -164,6 +164,8 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **Filial (9) em 11/2026:** só uma nota de fornecedor (154606, 74,00 → 3039, certa). Receita 500.475,76; lucro contábil 285.902,54 (sem IRPJ/CSLL). Fornecedores pagos pela Filial para a Matriz passam pela 2872. O Diário pode vir consolidado (empresas 1, 2 e 9): separar pela linha "Empresa:" antes de analisar.
 
+**Regime (Rosangela, 22/12/2026):** Korp Matriz e Filial = **Lucro Real**; DCK = **Lucro Presumido**. Na Korp, IRPJ/CSLL saem do lucro ajustado (LALUR), não de presunção sobre a receita.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
