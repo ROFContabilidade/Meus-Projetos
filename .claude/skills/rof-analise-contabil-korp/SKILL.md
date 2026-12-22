@@ -141,7 +141,7 @@ Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar 
 
 ## 7-E. Classificação das notas de fornecedores (pelo Diário do mês)
 
-Pedir o **Diário Contábil** do mês (mostra débito e crédito de cada lançamento). Toda nota credita a 2230; conferir o débito. Depois procurar pagamentos na 2230 sem nota (nota não lançada = 2230 devedora).
+Pedir o **Diário Contábil** do mês (mostra débito e crédito de cada lançamento). Toda nota credita a 2230; conferir o débito. Depois listar pagamentos na 2230 sem nota (ver a regra de adiantamento abaixo).
 
 | Conta | Fornecedores vistos em 11/2026 |
 |---|---|
@@ -155,6 +155,10 @@ Pedir o **Diário Contábil** do mês (mostra débito e crédito de cada lançam
 | 2649 Pequeno valor | compras de material e informática |
 
 Confirmado pela Rosangela (22/12/2026), não perguntar de novo: Alex Sandro fica em 2637; VR Benefícios fica em 2634; NF de 1,39 da Renata Favretto está certa.
+
+**A Korp não lança nota no fechamento (Rosangela, 22/12/2026):** pagamento na 2230 sem nota pode ser adiantamento, com a nota vindo no mês seguinte. Não mandar lançar; listar e conferir no mês seguinte se a nota chegou.
+
+Em 11/2026 ficaram 87.722,29 pagos sem nota (conferir em 12/2026). O saldo anterior de -80.072,74 não foi baixado por notas de novembro: conferir de que mês vem.
 
 Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 (deve ser 2649).
 
