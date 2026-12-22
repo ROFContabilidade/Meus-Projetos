@@ -120,6 +120,20 @@ Convenções:
 - Em 11/2026, sobre a receita contabilizada: PIS 0,65% e COFINS 3% nas duas; ISS 5% na Matriz e 2% na Filial.
 - Regime tributário ainda não confirmado. Faltam: balancete 01/01–30/11, faturamento, apurações e extrato da aplicação Sicredi.
 
+## 7-C. FECHAMENTO MENSAL (padrão: cirúrgico, um mês por vez)
+
+Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar se guia foi paga (salvo se ela pedir). Fechar o mês pedido, sem abrir assunto de outro mês. Resposta curta: o que impede fechar, com nº do lançamento e D/C, e mais nada.
+
+**Pedir de uma vez só:** balancete Matriz e Filial do mês; relatório "Acompanhamento de Serviços" das duas; saldo final dos extratos Sicredi (Matriz, Filial) e Itaú; guias (ISS, PIS, COFINS, DARF 1708/5952).
+
+**Rodar:** `scripts/fechamento.py` (uso no cabeçalho). Ordem: balancete fecha → bancos → 2872 zero → 3086 zerada na Korp → receita × serviços → ISS/PIS/COFINS → retidos → saldos invertidos.
+
+**Regras:**
+- PIS 0,65% e COFINS 3% sobre Matriz + Filial somadas (uma guia só, pela Matriz). ISS 5% Matriz e 2% Filial.
+- Retidos de fornecedor: DARF 1708 = crédito do mês na 2498; 5952 = crédito na 2822.
+- Nota com valor zero no relatório de serviços = cancelada.
+- Impede fechar: balancete não bate, banco ≠ extrato, 2872 ≠ 0, receita ≠ relatório, imposto ≠ guia. Saldo antigo invertido é só observação.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
