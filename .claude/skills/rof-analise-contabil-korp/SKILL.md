@@ -170,7 +170,9 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **Fontes no Drive:** `Arquivos PRECISION Dominio\2026\KORP\Balancetes` — `DRE Consolidada_KORP_MM.26.xlsx` (mensais) e `Lucro_Real_Suspensao_Reducao.xlsx` (LAIR Jan–Set). Em 05, 06 e 07 há versões sem e com folha: usar a **com folha**. As DREs são foto da data de emissão: para fechar, pedir balancete acumulado 01/01 até o mês tirado agora.
 
-**11/2026 (prévia):** acumulado -62.912,81 (planilha + Out + Nov) ou -186.779,01 (só DREs); nos dois casos suspende. Diferenças a conferir: Jan (163.081,69 × 186.763,64) e Mai (44.315,87 × 144.500,12). O acumulado do balancete de 11 (~-2,26 milhões) não bate com a soma das DREs.
+**Acumulado pelo balancete (método):** no balancete 01/01 até o mês, mesmo com `Desconsiderar Zeramento: Não`, acumulado = movimento do período na conta **2810** (meses já zerados; crédito = lucro, débito = prejuízo), somando Matriz e Filial, **mais** o saldo da 3122 (mês em aberto). Não precisa reemitir.
+
+**11/2026:** Matriz 01–10 -5.412.781,41 + Filial 01–10 4.979.273,62 + Nov -73.291,90 = **-506.799,69**; suspende, salvo adições líquidas acima desse valor. As DREs somam -186.779,01 (diferença -320.020,68: foram emitidas antes de ajustes; para achar o mês, reemitir as DREs 01 a 10).
 
 ## 8. Scripts (`scripts/`)
 
