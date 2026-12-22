@@ -27,8 +27,6 @@ def aba(wb,nome,titulo,cols,linhas,larg):
     w.freeze_panes='A4'; w.page_setup.orientation='landscape'; w.sheet_properties.pageSetUpPr.fitToPage=True; w.page_setup.fitToHeight=0
 wb=Workbook(); wb.remove(wb.active)
 A=[
-('Corrigir','Balancete da Matriz não fecha','—',1.95,'Em novembro, créditos maiores que débitos em 1,95. No saldo, ativo × passivo + resultado difere 232,56 (230,61 já vinham de antes). A Filial fecha.','Rodar o botão "Diferenças" do sistema na empresa 1.'),
-('Corrigir','Empréstimo DCK lançado na 3086 (lanç. 153641)','3086 / 3085',36000.0,'O balancete ainda mostra o crédito na 3086 da Matriz.','Trocar o crédito para 3085 (ou gerar o balancete de novo, se já trocou).'),
 ('Verificar','IRRF da aplicação Sicredi muito alto','3114 / 2858',2687.07,f'Rendimento do mês 2.720,05 e IRRF 2.687,07 (99%). A 2858 acumula {s(F,2858):,.2f}.'.replace(',','X').replace('.',',').replace('X','.'),'Extrato da aplicação Sicredi (Filial).'),
 ('Verificar','Receita acumulada parece pequena (novembro confere)','3.1.1',524369.19,'Novembro confere com o relatório de serviços (524.369,19). O acumulado anterior é de cerca de 1,1 milhão, enquanto as despesas acumuladas são bem maiores.','Balancete de 01/01 a 30/11 e faturamento de janeiro a outubro.'),
 ('Verificar','Fornecedores com saldo devedor','2230',T(2230),'Pagamentos sem a nota lançada, ou adiantamentos na conta errada.','Razão 2230 das duas empresas.'),

@@ -134,6 +134,11 @@ Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar 
 - Nota com valor zero no relatório de serviços = cancelada.
 - Impede fechar: balancete não bate, banco ≠ extrato, 2872 ≠ 0, receita ≠ relatório, imposto ≠ guia. Saldo antigo invertido é só observação.
 
+## 7-D. Meses fechados
+
+- **11/2026: PODE FECHAR** (22/12/2026). Todas as conferências do `fechamento.py` OK. 3085 = 1.358.271,90 (Matriz 308.390,72).
+- Próximo: 12/2026. Observações antigas que não impedem: fornecedores devedor, 13º/férias devedor, 2822 com 33,49, IRRF da aplicação Sicredi, acumulado de receita (ver balancete desde 01/01).
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
