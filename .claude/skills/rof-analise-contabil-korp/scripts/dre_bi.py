@@ -86,7 +86,7 @@ for k,(cl,nm) in sorted(acc.items(),key=lambda x:[int(v) for v in x[1][0].split(
     c=line(k,cl,nm)
     if c=='FORA': continue
     o=obs.get(k,'')
-    if c=='FC': o='Grupo "Consultor/CS Interno": confirmar se é Consultores ou Suporte'
+    if c=='FC': o=''
     mv=lambda R: round(R.get(k,{}).get('sal',0),2)
     p.append([k,cl,nm,c,parent.get(c,''),labels[c],mv(M),mv(F),mv(C),o])
 last=p.max_row

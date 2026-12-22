@@ -194,4 +194,4 @@ Os scripts usam os caminhos do repositório (`Korp/Conciliacao_Bancaria/...`). O
 
 `scripts/dre_bi.py` monta a DRE que o cliente quer (Matriz, Filial, Consolidado) e o De-Para conta → linha; é o vínculo a cadastrar no sistema. Ajustar no script os caminhos dos 3 balancetes do mês e os valores do "DRE (BI)" atual (dicionário `BI`). Saída: `Korp/Analise_Balancete/DRE_BI_Korp_MM-AAAA.xlsx`. Conferir: lucro líquido = linha 3122 do balancete consolidado.
 
-11/2026: correto -73.291,90; o "DRE (BI)" do sistema dá -122.434,95 (folhas por área não seguem as contas contábeis e Consultor Interno sai zerado). A confirmar com a Rosangela: grupo CS/Consultor Interno = Consultores ou Suporte; contas 2647/2680 (viagem adm.) na linha Comercial; 2648/2649/2651 sem linha no modelo.
+11/2026: correto -73.291,90; o "DRE (BI)" do sistema dá -122.434,95 (folhas por área não seguem as contas contábeis e Consultor Interno sai zerado). Grupo CS/Consultor Interno = Consultores (Rosangela, 22/12/2026). A confirmar: contas 2647/2680 (viagem adm.) na linha Comercial; 2648/2649/2651 sem linha no modelo.
