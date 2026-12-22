@@ -128,3 +128,15 @@ As planilhas mais antigas (Sicredi Matriz/Filial 09–11, Itaú 3029, Análise 2
   - 20/05: PIS 2.886,03 e COFINS 13.320,14 lançados como DARF, mas o PIX foi para a Korp Filial;
   - 17/06 (400,00) e 20/07 (1.250,00): lançados como boletos de clientes, mas o dinheiro veio da Korp Matriz.
 - **Falta:** extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026, os códigos dessas contas e o extrato Sicredi de 01/2026.
+
+## Reconferência com os razões 2871 de 22/12/2026 (Drive, 2871_Matriz.pdf e 2871_Filial.pdf)
+
+Dados em `dados/raz_mtz_2212.pkl` e `raz_fil_2212.pkl` (08 a 11/2026, cadeia de saldos sem quebras).
+
+- **Matriz:** razão = extrato no fim de 08, 09, 10 e 11 (30/11: 2.503,27).
+- **Filial:** 08 bate; 09 −0,01; 10 +46.999,99; 11 +55.270,22. Três acertos zeram:
+  1. 151418 (28/09): sobrou 0,01 no crédito → excluir.
+  2. 155644 (15/10, 23.500,00, PIX para a Matriz): lançado como débito na 2871 → D 2872 / C 2871.
+  3. 154025 (19/11, 8.270,23, rescisão Antonio Sergio, item C19): ainda não está na 2871 → crédito na 2871.
+- Matriz: 153562 e 154565 ficaram com D e C de 0,01 (efeito zero) → excluir.
+- Não verificável só com a 2871: 2872, 3029, 3085, C2 (data do 148845) e C12 (153641, 3086 → 3085).
