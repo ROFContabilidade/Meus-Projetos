@@ -245,7 +245,7 @@ def auditar(dados, cfg):
                 add(APONT, n, ni, f"Nota SEM base de ICMS destacada (vBC 0,00 - fornecedor do Simples/sem destaque): base do DIFAL = "
                                    f"valor da operação R$ {V_oper:,.2f}" + (f", com o frete de R$ {it['vFrete']:,.2f} cobrado na nota "
                                    f"(LC 87/96 art. 13 §1º II 'b'); sem o frete seria R$ {V_oper - it['vFrete']:,.2f}" if it['vFrete'] else '')
-                                   + ' - confirmar com a analista')
+                                   + ' - política do escritório (22/12/2026): com o frete')
             difal = 0.0; bc_dest = 0.0; icms_orig = 0.0; regra = ''
             if not interestadual:
                 regra = 'Interna - sem DIFAL'

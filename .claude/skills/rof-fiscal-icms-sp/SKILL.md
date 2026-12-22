@@ -52,7 +52,8 @@ A analista é que pegou - isso não pode se repetir.
 ## 0.1 Política do escritório (definida pela Rosangela em 19/11/2026 - não questionar a cada nota)
 
 - **Base do DIFAL = base de cálculo do ICMS destacada na nota (vBC)**. Ex.: vBC 5.100,00 × (18% - 4%) = 714,00, mesmo que
-  a nota tenha frete fora da base. Sem vBC (fornecedor do Simples sem destaque, CST 40/41), usa o valor da operação.
+  a nota tenha frete fora da base. Sem vBC (fornecedor do Simples sem destaque, CST 40/41), usa o valor da operação
+  **com o frete cobrado na nota** (Rosangela, 22/12/2026, NF 54509: 7.000 + 200 de frete = 7.200 × 14% = 1.008,00).
   O agente só registra, como APONTAMENTO, a diferença entre vBC e valor da operação - não recalcula.
 - **NCM, origem (4% × 12%) e CST valem como estão na nota.** Quem vendeu responde pela classificação. Divergências
   (origem 1 com CFOP 6.102, falta de FCI) saem só como APONTAMENTO informativo, nunca mudam o cálculo.
