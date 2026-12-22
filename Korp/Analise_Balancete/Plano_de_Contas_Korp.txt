@@ -1,0 +1,568 @@
+Código|Classificação|Número|D/C|Nome da Conta|Nome Resumido|Cód. Conta Ref.|Conta Referencial|Natureza|Descrição Natureza
+-|2128|1|1|D|ATIVO|ATIVO|1|ATIVO|1|CONTAS DE ATIVO
+-|2129|1.1|1|D|ATIVO CIRCULANTE|ATIVO CIRCULANTE|1.01|ATIVO CIRCULANTE|1|CONTAS DE ATIVO
+-|2130|1.1.1|1|D|DISPONIBILIDADES|CAIXA E EQUIVALENTES DE CAIXA|1.01.01|DISPONIBILIDADES|1|CONTAS DE ATIVO
+-|2131|1.1.1.1|1|D|CAIXA GERAL|CAIXA|1.01.01.01|CAIXA GERAL|1|CONTAS DE ATIVO
+2132|1.1.1.1.1|1|D|Caixa|Caixa Matriz|1.01.01.01.01|Caixa Matriz|1|CONTAS DE ATIVO
+3130|1.1.1.1.2|2|D|Caixa W2A|Caixa W2a|1.01.01.01.01|Caixa Matriz|1|CONTAS DE ATIVO
+-|2133|1.1.1.2|2|D|BANCO C/MOVIMENTO|BANCO C/MOVIMENTO|1.01.01.02|DEPÓSITOS BANCÁRIOS|1|CONTAS DE ATIVO
+2134|1.1.1.2.1|1|D|Banco do Brasil S.A.|Banco do Brasil S.A.|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+2426|1.1.1.2.2|2|D|BANCO DIVERSOS (VIRTUAL)|BANCO DIVERSOS|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+2837|1.1.1.2.3|3|D|Banco Bradesco|Banco Bradesco|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+2871|1.1.1.2.4|4|D|Banco Sicredi|Banco Sicredi|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+2872|1.1.1.2.5|5|D|Transferência de recursos|Transferência de recursos|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+3029|1.1.1.2.6|6|D|Banco Itau|Banco Itau|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+3132|1.1.1.2.7|7|D|Mercado Pago|1.01.01.02.01|Bancos Conta Movimen|1|CONTAS DE ATIVO
+-|2431|1.1.1.3|3|D|BANCO APLICAÇÃO FINANCEIRA|BANCO APLICAÇÃO FINANCEIRA|1.01.01.99|OUTRAS DISPONIBILIDA|1|CONTAS DE ATIVO
+2433|1.1.1.3.1|1|D|Aplicação Banco do Brasil|Aplicação Banco do Brasil|1.01.01.99.01|Outras Disponibilida|1|CONTAS DE ATIVO
+2876|1.1.1.3.2|2|D|Aplicação Sicredi (Dck)|Aplicação Sicredi (Dck)|1.01.01.99.01|Outras Disponibilida|1|CONTAS DE ATIVO
+3032|1.1.1.3.3|3|D|Aplicação Itaú|Aplicação Itaú|1.01.01.99.01|Outras Disponibilida|1|CONTAS DE ATIVO
+3114|1.1.1.3.4|4|D|Aplicação Sicredi (Filial)|Aplicação Sicredi (Filial)|1.01.01.99.01|Outras Disponibilida|1|CONTAS DE ATIVO
+-|2434|1.1.2|2|D|CRÉDITOS|CLIENTES|1.01.02|CRÉDITOS|1|CONTAS DE ATIVO
+-|2435|1.1.2.1|1|D|DUPLICATAS A RECEBER|DUPLICATAS A RECEBER|1.01.02.02|DUPLICATAS A RECEBER|1|CONTAS DE ATIVO
+2436|1.1.2.1.1|1|D|Clientes a Receber|Clientes a Receber|1.01.02.02.01|Duplicatas a Receber|1|CONTAS DE ATIVO
+-|2437|1.1.2.2|2|D|DUPLICATAS DESCONTADAS|DUPLICATAS DESCONTADAS|1.01.01.99|OUTRAS DISPONIBILIDA|1|CONTAS DE ATIVO
+2438|1.1.2.2.1|1|D|Duplicatas Descontadas|Duplicatas Descontadas|1.01.01.99.01|Outras Disponibilida|1|CONTAS DE ATIVO
+-|2444|1.1.2.3|3|D|TRIBUTOS A RECUPERAR|TRIBUTOS A RECUPERAR|1.01.02.03|TRIBUTOS A RECUPERAR|1|CONTAS DE ATIVO
+2445|1.1.2.3.1|1|D|IRRF s/ Pretação Serviços|IRRF s/ Serviços|1.01.02.03.40|Outros Impostos e Co|1|CONTAS DE ATIVO
+2446|1.1.2.3.2|2|D|CSLL a Recuperar|CSLL a Recuperar|1.01.02.03.40|Outros Impostos e Co|1|CONTAS DE ATIVO
+2447|1.1.2.3.3|3|D|PIS a Recuperar|PIS a Recuperar|1.01.02.03.03|PIS a Recuperar - Cr|1|CONTAS DE ATIVO
+2448|1.1.2.3.4|4|D|COFINS a Recuperar|COFINS a Recuperar|1.01.02.03.05|COFINS a Recuperar -|1|CONTAS DE ATIVO
+2459|1.1.2.3.5|5|D|ICMS a Recuperar|ICMS a Recuperar|1.01.02.03.02|ICMS a Recuperar|1|CONTAS DE ATIVO
+2834|1.1.2.3.6|6|D|INSS a Recuperar|INSS a Recuperar|1.01.02.03.40|Outros Impostos e Co|1|CONTAS DE ATIVO
+2858|1.1.2.3.7|7|D|IRRF s/ Aplicações Financeiras|IRRF s/ Aplicações Financeiras|1.01.02.03.40|Outros Impostos e Co|1|CONTAS DE ATIVO
+-|3123|1.1.2.4|4|D|ADIANTAMENTOS|ADIANTAMENTOS|1.01.02.01|ADIANTAMENTOS|1|CONTAS DE ATIVO
+2450|1.1.2.4.1|1|D|Adiantamento Alexandre F. Henzen|Adiantamento Alexandre F. Henzen|1.01.02.01.98|Outros Adiantamentos|1|CONTAS DE ATIVO
+2456|1.1.2.4.2|2|D|Adiantamento Debora Cristina M. Henzen|Adiantamento Debora Cristina Massuqueto Henzen|1.01.02.01.98|Outros Adiantamentos|1|CONTAS DE ATIVO
+2457|1.1.2.4.3|3|D|Adiantamento Katia Aparecida Simões Czaczkes|Adiantamento Katia Aparecida Simões Czaczkes|1.01.02.01.98|Outros Adiantamentos|1|CONTAS DE ATIVO
+2458|1.1.2.4.4|4|D|Adiantamento Rui Assumpção|Adiantamento Rui Assumpção|1.01.02.01.98|Outros Adiantamentos|1|CONTAS DE ATIVO
+3061|1.1.2.4.5|5|D|Adiantamento a Sócios|Adiantamento a Sócios|1.01.02.01.98|Outros Adiantamentos|1|CONTAS DE ATIVO
+2464|1.1.2.4.6|6|D|Adiantamento a Empregados|Adiantamento a Empregados|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+2462|1.1.2.4.7|7|D|Adiantamento 13º Salário|Adiantamento 13º Salário|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+2463|1.1.2.4.8|8|D|Adiantamento de Férias|Adiantamento de Férias|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+2465|1.1.2.4.9|9|D|Adiantamento a Fornecedores|Adiantamento a Fornecedores|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+2466|1.1.2.4.10|10|D|Adiantamento de Estagiário|Adiantamento de Estagiário|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+2818|1.1.2.4.11|11|D|Adiantamento de Rescisões|Adiantamento de Rescisões|1.01.02.01.03|Adiantamentos a Func|1|CONTAS DE ATIVO
+-|2439|1.1.2.6|6|D|OUTROS CREDITOS|OUTROS CREDITOS|1.01.02|CRÉDITOS|1|CONTAS DE ATIVO
+2443|1.1.2.6.1|1|D|Empréstimo Kabel Com. Ind. Chicotes Elétricos|Emprest. Kabel Com. Ind. Chicotes Elétricos|1.01.02.09.10|Demais Créditos a Re|1|CONTAS DE ATIVO
+2862|1.1.2.6.2|2|D|Empréstimo Entre Empresas|DCK Serviços Ltda/KORP(Intercompany)|1.01.02.09.10|Demais Créditos a Re|1|CONTAS DE ATIVO
+3086|1.1.2.6.3|3|D|Empréstimo DCK Serviços Ltda/KORP(Intercompany)|Empréstimo de Mútuo Korp Filial|1.01.02.09.10|Demais Créditos a Re|1|CONTAS DE ATIVO
+-|2784|1.1.3|3|D|ESTOQUES|ESTOQUES|1.01.03|ESTOQUES|1|CONTAS DE ATIVO
+-|2785|1.1.3.1|1|D|MERCADORIAS|MERCADORIAS|1.01.03.01|ESTOQUES DE MERCADOR|1|CONTAS DE ATIVO
+2786|1.1.3.1.1|1|D|Mercadorias p/ Revenda|Mercadorias p/ Revenda|1.01.03.01.01|Mercadorias para Rev|1|CONTAS DE ATIVO
+2828|1.1.3.1.2|2|D|Estoque Amostra Grátis|Estoque Amostra Grátis|1.01.03.01.01|Mercadorias para Rev|1|CONTAS DE ATIVO
+2875|1.1.3.1.3|3|D|Estoque/Receita/Despesas Virtual|Estoque/Despesas Virtual|1.01.03.01.01|Mercadorias para Rev|1|CONTAS DE ATIVO
+-|2192|1.1.4|4|D|DESPESAS DO EXERCICIO SEGUINTE|DESPESAS DO EXERCICIO SEGUINTE|1.01.05|DESPESAS DO EXERCÍCI|1|CONTAS DE ATIVO
+-|3124|1.1.4.7|7|D|DESPESAS DO EXERCÍCIO SEGUINTE|DESPESAS DO EXERCÍCIO SEGUINTE|1.01.05.01|DESPESAS DO EXERCÍCI|1|CONTAS DE ATIVO
+2766|1.1.4.7.1|1|D|Aluguel a apropriar|Aluguel a apropriar|1.01.05.01.01|Alugueis Pagos Antec|1|CONTAS DE ATIVO
+2769|1.1.4.7.2|2|D|Seguros a Apropriar|Seguros a Apropriar|1.01.05.01.02|Prêmios de Seguros a|1|CONTAS DE ATIVO
+2451|1.1.4.7.3|3|D|Premios de Seguro a Apropriar|Premios de Seguro a Apropriar|1.01.05.01.02|Prêmios de Seguros a|1|CONTAS DE ATIVO
+2760|1.1.4.7.4|4|D|Assintaruas e Anuidades a Apropriar|Assintaruas e Anuidades a Apropriar|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+2762|1.1.4.7.5|5|D|Comissões e Prêmios Pagos Antecipadamente|Comissões e Prêmios Pagos Antecipadamente|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+2842|1.1.4.7.6|6|D|Vale Transporte Institucional|Vale Transporte Institucional|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+2768|1.1.4.7.7|7|D|IPTU a Apropriar|IPTU a Apropriar|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+2770|1.1.4.7.8|8|D|Icms s/ Imobilizado a apropriar|Icms s/ Imobilizado a apropriar|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+2764|1.1.4.7.9|9|D|Outros Custos e Despesas Pagos Antecipadamente|Outros Custos e Despesas Pagos Antecipadamente|1.01.05.01.09|Outros Custos e Desp|1|CONTAS DE ATIVO
+-|2452|1.2|2|D|ATIVO NÃO CIRCULANTE|ATIVO NÃO CIRCULANTE|1.02|ATIVO NÃO CIRCULANTE|1|CONTAS DE ATIVO
+-|2453|1.2.1|1|D|ATIVO REALIZÁVEL A LONGO PRAZO|ATIVO REALIZAVEL A LONGO PRAZO|1.02.01|REALIZÁVEL A LONGO P|1|CONTAS DE ATIVO
+-|2779|1.2.1.2|2|D|DEPÓSITOS JUDICIAIS|DEPOSITOS JUDICIAIS|1.02.01.07|CRÉDITOS EM CONTENCI|1|CONTAS DE ATIVO
+2780|1.2.1.2.1|1|D|Depositos Recl. Tributaria|Depositos Recl. Tributaria|1.02.01.07.01|Depósitos em Contenc|1|CONTAS DE ATIVO
+2781|1.2.1.2.2|2|D|Deposito Recl. Trabalhista|Deposito Recl. Trabalhista|1.02.01.07.01|Depósitos em Contenc|1|CONTAS DE ATIVO
+-|2782|1.2.1.4|4|D|PERDAS DE CRÉDITOS|PERDAS DE CREDITOS|1.02.01.01|CRÉDITOS E VALORES -|1|CONTAS DE ATIVO
+2783|1.2.1.4.1|1|D|Perdas de Creditos|Perdas de Creditos|1.02.01.01.52|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+-|2454|1.2.2|2|D|INVESTIMENTOS|INVESTIMENTOS|1.02.02|INVESTIMENTOS|1|CONTAS DE ATIVO
+-|2774|1.2.2.2|2|D|OUTROS INVESTIMENTOS PERMANENTES|OUTROS INVESTIMENTOS PERMANENTES|1.02.02.10|OUTROS INVESTIMENTOS|1|CONTAS DE ATIVO
+2775|1.2.2.2.1|1|D|Outros investimentos permanentes|Outros investimentos permanentes|1.02.02.10.10|Outros Investimentos|1|CONTAS DE ATIVO
+-|2455|1.2.3|3|D|IMOBILIZADO|IMOBILIZADO|1.02.03|IMOBILIZADO|1|CONTAS DE ATIVO
+-|2805|1.2.3.1|1|D|IMOBILIZADO|IMOBILIZADO|1.02.03.01|IMOBILIZADO - AQUISI|1|CONTAS DE ATIVO
+2470|1.2.3.1.1|1|D|Terrenos|Terrenos|1.02.03.01.01|Terrenos|1|CONTAS DE ATIVO
+2819|1.2.3.1.3|3|D|Leasing Banco Safra (Frontier)|Leasing Banco Safra (Frontier)|1.02.03.01.04|Outras Imobilizações|1|CONTAS DE ATIVO
+2827|1.2.3.1.5|5|D|Leasing Banco Safra (Gol Power)|Leasing Banco Safra (Gol Power)|1.02.03.01.04|Outras Imobilizações|1|CONTAS DE ATIVO
+2473|1.2.3.1.6|6|D|Móveis e Utensilios|Móveis e Utensilios|1.02.03.01.07|Móveis, Utensílios e|1|CONTAS DE ATIVO
+2474|1.2.3.1.7|7|D|Veículos|veículos|1.02.03.01.08|Veículos|1|CONTAS DE ATIVO
+2475|1.2.3.1.8|8|D|Instalações|Instalações|1.02.03.01.28|Outras Imobilizações|1|CONTAS DE ATIVO
+2476|1.2.3.1.9|9|D|Máquinas e Equipamentos|Máquinas e Equipamentos|1.02.03.01.06|Máquinas, Equipament|1|CONTAS DE ATIVO
+2477|1.2.3.1.10|10|D|Equipamentos de Informática|Equipamentos de Informática|1.02.03.01.28|Outras Imobilizações|1|CONTAS DE ATIVO
+2481|1.2.3.1.14|14|C|Deprec. Instalações|Deprec. Instalações|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2482|1.2.3.1.15|15|C|Deprec. Veículos|Deprec. Veículos|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2483|1.2.3.1.16|16|C|Deprec. Móveis e Utensilios|Deprec. Móveis e Utensilios|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2484|1.2.3.1.17|17|C|Deprec. Máquinas e Equipamentos|Deprec. Máquinas e Equipamentos|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2485|1.2.3.1.18|18|C|Deprec. Equipamentos de Informática|Deprec. Equipamentos de Informática|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2486|1.2.3.1.19|19|C|Deprec. Ferramentas e Acessórios|Deprec. Ferramentas e Acessórios|1.02.03.01.30|(-) Depreciação Acum|1|CONTAS DE ATIVO
+2823|1.2.3.1.20|20|D|Ativo Imobilizado Diversos|Ativo Imobilizado Diversos|1.02.03.01.28|Outras Imobilizações|1|CONTAS DE ATIVO
+2843|1.2.3.1.21|21|C|(-) Impairment Móveis e Utensilios|(-) Impairment Móveis e Utensilios|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+2844|1.2.3.1.22|22|C|(-) Impairment Veículos|(-) Impairment Veículos|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+2845|1.2.3.1.23|23|C|(-) Impairment Instalações|(-) Impairment Instalações|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+2846|1.2.3.1.24|24|C|(-) Impairment Máquinas e Equipamentos|(-) Impairment Máquinas e Equipamentos|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+2847|1.2.3.1.25|25|C|(-) Impairment  Equipamentos de Informátcia|(-) Impairment  Equipamentos de Informátcia|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+2848|1.2.3.1.26|26|C|(-) Impairment  Ferramentas e Acessórios|(-) Impairment  Ferramentas e Acessórios|1.02.03.01.55|(-) Perdas Estimadas|1|CONTAS DE ATIVO
+-|2487|1.2.4|4|D|INTANGÍVEL|INTANGÍVEL|1.02.05|INTANGÍVEL|1|CONTAS DE ATIVO
+-|2806|1.2.4.1|1|D|INTANGÍVEL|INTANGÍVEL|1.02.05.01|ATIVOS INTANGÍVEIS|1|CONTAS DE ATIVO
+2488|1.2.4.1.1|1|D|Marcas e Patentes|Marcas e Patentes|1.02.05.01.01|Marcas|1|CONTAS DE ATIVO
+2489|1.2.4.1.2|2|D|Softwares/Licenças|Softwares|1.02.05.01.10|Software ou Programa|1|CONTAS DE ATIVO
+2490|1.2.4.1.3|3|C|Amortização Marcas e Patentes|Amortização Marcas e Patentes|1.02.05.01.20|(-) Amortização Acum|1|CONTAS DE ATIVO
+2491|1.2.4.1.4|4|C|Amortização Softwares|Amortização Softwares|1.02.05.01.20|(-) Amortização Acum|1|CONTAS DE ATIVO
+2820|1.2.4.1.5|5|D|Linhas Telefônicas|Linhas Telefônicas|1.02.05.01.20|(-) Amortização Acum|1|CONTAS DE ATIVO
+2821|1.2.4.1.6|6|C|Amortização Linhas Telefônicas|Amortização Linhas Telefônicas|1.02.05.01.20|(-) Amortização Acum|1|CONTAS DE ATIVO
+-|2226|2|2|C|PASSIVO|PASSIVO|2|PASSIVO|2|CONTAS DE PASSIVO
+-|2227|2.1|1|C|PASSIVO CIRCULANTE|PASSIVO CIRCULANTE|2.01|PASSIVO CIRCULANTE|2|CONTAS DE PASSIVO
+-|3121|2.1.1|1|C|OBRIGAÇÕES DO CIRCULANTE|OBRIGAÇÕES DO CIRCULANTE|2.01.01|OBRIGAÇÕES DO CIRCUL|2|CONTAS DE PASSIVO
+-|2519|2.1.1.1|1|C|BENEFÍCIOS E ENCARGOS SOCIAIS|OBRIGAÇÕES SOCIAIS E TRABALHISTAS|2.01.01.01|BENEFÍCIOS E ENCARGO|2|CONTAS DE PASSIVO
+-|2520|2.1.1.1.1|1|C|SALÁRIOS, ORDENADOS E PRÓ-LABORE A PAGAR|SALÁRIOS, ORDENADOS E PRÓ-LABORE A PAGAR|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2521|2.1.1.1.1.1|1|C|Salarios a Pagar|Salarios a Pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2522|2.1.1.1.1.2|2|C|Pensao Alimenticia a Pagar|Pensao Alimenticia a Pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2523|2.1.1.1.1.3|3|C|Indenizacoes Trabalhistas|Indenizacoes Trabalhistas|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2524|2.1.1.1.1.4|4|C|Ferias a Pagar|Ferias a Pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2525|2.1.1.1.1.5|5|C|13º a Pagar|13º a Pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2526|2.1.1.1.1.6|6|C|Estagios a pagar|Estagios a pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+2527|2.1.1.1.1.7|7|C|Serviços de Terceiros a Pagar|Serviços de Terceiros a Pagar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+3074|2.1.1.1.1.8|8|C|Despesas Trabalhistas a Trabalhar|Despesas Trabalhistas a Trabalhar|2.01.01.01.01|Salários e Remuneraç|2|CONTAS DE PASSIVO
+-|2528|2.1.1.1.2|2|C|ENCARGOS SOCIAIS  E TRABALHISTAS A PAGAR|ENCARGOS SOCIAIS  E TRABALHISTAS A PAGAR|2.01.01.01|BENEFÍCIOS E ENCARGO|2|CONTAS DE PASSIVO
+2529|2.1.1.1.2.1|1|C|Contrib. Sindical a Recolher|Contrib. Sindical a Recolher|2.01.01.01.09|Demais Encargos a Re|2|CONTAS DE PASSIVO
+2530|2.1.1.1.2.2|2|C|FGTS a Recolher|FGTS a Recolher|2.01.01.01.04|FGTS a Recolher|2|CONTAS DE PASSIVO
+2531|2.1.1.1.2.3|3|C|INSS a Recolher|INSS a Recolher|2.01.01.01.03|INSS a Recolher|2|CONTAS DE PASSIVO
+2533|2.1.1.1.2.5|5|C|IRRF a Recolher s/ Folha Pgto|IRRF a Recolher s/ Folha Pgto|2.01.01.01.09|Demais Encargos a Re|2|CONTAS DE PASSIVO
+3137|2.1.1.1.2.6|6|C|Emprestimo a Funcionario|Emprestimo a Funcionario|2.01.01.01.09|Demais Encargos a Re|2|CONTAS DE PASSIVO
+-|2534|2.1.1.1.3|3|C|FOLHA DE PAGAMENTO DE DIRIGENTES|FOLHA DE PAGAMENTO DE DIRIGENTES|2.01.01.01|BENEFÍCIOS E ENCARGO|2|CONTAS DE PASSIVO
+2535|2.1.1.1.3.1|1|C|Ronny Amir Czaczkes|Ronny Amir Czaczkes|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+2811|2.1.1.1.3.2|2|C|Rui Assumpção|Rui Assumpção|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+2812|2.1.1.1.3.3|3|C|Ronaldo Assumpção|Ronaldo Assumpção|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+2813|2.1.1.1.3.4|4|C|Alexandre F. Henzen|Alexandre F. Henzen|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+2868|2.1.1.1.3.5|5|C|Débora Cristina Massuqueto Henzen|Débora Cristina Massuqueto Henzen Folha|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+3111|2.1.1.1.3.6|6|C|Itamir Viola|Itamir Viola|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+3136|2.1.1.1.3.7|7|C|José de Arimateia|José de Arimateia|2.01.01.01.02|Participações no Res|2|CONTAS DE PASSIVO
+-|2536|2.1.1.1.4|4|C|PROVISÕES|PROVISÕES|2.01.01.15|PROVISÕES - CIRCULAN|2|CONTAS DE PASSIVO
+2537|2.1.1.1.4.1|1|C|Provisão de 13º Salario|Provisão de 13º Salario|2.01.01.15.04|Provisão para 13º Sa|2|CONTAS DE PASSIVO
+2538|2.1.1.1.4.2|2|C|Provisão de Ferias|Provisão de Ferias|2.01.01.15.03|Provisão para Férias|2|CONTAS DE PASSIVO
+2539|2.1.1.1.4.3|3|C|Provisão de FGTS s/Ferias/13º Salario|Provisão de FGTS s/Ferias/13º Salario|2.01.01.15.04|Provisão para 13º Sa|2|CONTAS DE PASSIVO
+2540|2.1.1.1.4.4|4|C|Provisão de INSS s/Ferias/13º Salario|Provisão de INSS s/Ferias/13º Salario|2.01.01.15.04|Provisão para 13º Sa|2|CONTAS DE PASSIVO
+-|3040|2.1.1.1.5|5|C|BENEFÍCIOS|BENEFÍCIOS|2.01.01.01|BENEFÍCIOS E ENCARGO|2|CONTAS DE PASSIVO
+3041|2.1.1.1.5.1|1|C|Bolsa Auxílio Educação|Bolsa Auxílio Educação|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3042|2.1.1.1.5.2|2|C|Gratificações|Gratificações|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3043|2.1.1.1.5.3|3|C|PAT - Prog Alim Trab|PAT - Prog Alim Trab|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3044|2.1.1.1.5.4|4|C|Plano de Saúde Colaboradores|Plano de Saúde Colaboradores|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3046|2.1.1.1.5.6|6|C|Refeições|Refeições|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3047|2.1.1.1.5.7|7|C|Seguro de Vida em Grupo|Seguro de Vida em Grupo|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3048|2.1.1.1.5.8|8|C|Treinamento|Treinamento|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3049|2.1.1.1.5.9|9|C|Uniformes e Acessórios|Uniformes e Acessórios|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+3050|2.1.1.1.5.10|10|C|Vale Transporte Funcionários|Vale Transporte Funcionários|2.01.01.01.55|Outros Benefícios de|2|CONTAS DE PASSIVO
+-|2228|2.1.1.2|2|C|FORNECEDORES|FORNECEDORES|2.01.01.03|FORNECEDORES - CIRCU|2|CONTAS DE PASSIVO
+2230|2.1.1.2.1|1|C|Fornecedores Nacionais|Fornecedores Nacionais|2.01.01.03.01|Fornecedores - Opera|2|CONTAS DE PASSIVO
+2771|2.1.1.2.2|2|C|Fornecedores Estrangeiros|Fornecedores Estrangeiros|2.01.01.03.02|Fornecedores - Opera|2|CONTAS DE PASSIVO
+2772|2.1.1.2.3|3|C|Fornecedores Diversos|Fornecedores Diversos|2.01.01.03.01|Fornecedores - Opera|2|CONTAS DE PASSIVO
+-|2493|2.1.1.3|3|C|EMPRÉSTIMOS OU FINANCIAMENTOS|EMPRÉSTIMOS E FINANCIAMENTOS|2.01.01.07|EMPRÉSTIMOS OU FINAN|2|CONTAS DE PASSIVO
+2495|2.1.1.3.1|1|C|Emprest. Banco do Brasil S.A|Emprest. Banco do Brasil S.A|2.01.01.07.02|Empréstimos ou Finan|2|CONTAS DE PASSIVO
+3085|2.1.1.3.4|4|C|Empréstimo de Mútuo DCK|Empréstimo de Mútuo DCK|2.01.01.07.02|Empréstimos ou Finan|2|CONTAS DE PASSIVO
+2815|2.1.1.3.5|5|C|Leasing a pagar - CP|Leasing a pagar - CP|2.01.01.07.02|Empréstimos ou Finan|2|CONTAS DE PASSIVO
+-|2496|2.1.1.4|4|C|OBRIGAÇÕES FISCAIS|OBRIGAÇÕES FISCAIS|2.01.01.09|OBRIGAÇÕES FISCAIS -|2|CONTAS DE PASSIVO
+-|2507|2.1.1.4.1|1|C|IMPOSTOS E CONTRIBUICOES SOBRE O LUCRO|IMPOSTOS E CONTRIBUICOES SOBRE O LUCRO|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2508|2.1.1.4.1.1|1|C|CSLL a Recolher - s/ lucro|CSLL a Recolher - s/ lucro|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2509|2.1.1.4.1.2|2|C|IRPJ a  Recolher- s/ lucro|IRPJ a  Recolher- s/ lucro|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+-|2510|2.1.1.4.2|2|C|IMPOSTOS E CONTRIBUICOES SOBRE RECEITAS|IMPOSTOS E CONTRIBUICOES SOBRE RECEITAS|2.01.01.09|OBRIGAÇÕES FISCAIS -|2|CONTAS DE PASSIVO
+2511|2.1.1.4.2.1|1|C|ICMS a Recolher|ICMS a Recolher|2.01.01.09.03|ICMS a Recolher|2|CONTAS DE PASSIVO
+2512|2.1.1.4.2.2|2|C|PIS a Recolher|PIS a Recolher|2.01.01.09.04|PIS a Recolher|2|CONTAS DE PASSIVO
+2513|2.1.1.4.2.3|3|C|COFINS a Recolher|COFINS a Recolher|2.01.01.09.05|COFINS a Recolher|2|CONTAS DE PASSIVO
+2514|2.1.1.4.2.4|4|C|CSLL a Recolher s/ Receita|CSLL a Recolher s/ Receita|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2515|2.1.1.4.2.5|5|C|IRPJ a Recolher s/ Receita|IRPJ a Recolher s/ Receita|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2516|2.1.1.4.2.6|6|C|ISS a Recolher|ISS a Recolher|2.01.01.09.08|Tributos Municipais|2|CONTAS DE PASSIVO
+2833|2.1.1.4.2.7|7|C|DAS a Recolher|DAS a Recolher|2.01.01.09.08|Tributos Municipais|2|CONTAS DE PASSIVO
+2865|2.1.1.4.2.8|8|C|CPRB a Recolher|CPRB a Recolher|2.01.01.09.08|Tributos Municipais|2|CONTAS DE PASSIVO
+2807|2.1.1.4.2.9|9|C|Refis|Refis|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2498|2.1.1.4.3|3|C|IRRF a Recolher|IRRF a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2499|2.1.1.4.4|4|C|ISS Retido a Recolher|ISS Retido a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2500|2.1.1.4.5|5|C|PIS - Fornecedores a Recolher|PIS - Fornecedores a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2501|2.1.1.4.6|6|C|COFINS - Forncedores a Recolher|COFINS - Forncedores a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2502|2.1.1.4.7|7|C|INSS Retido a Recolher|INSS Retido a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2503|2.1.1.4.8|8|C|PIS - Servicos a Recolher|PIS - Servicos a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2504|2.1.1.4.9|9|C|COFINS - Serviços a Recolher|COFINS - Serviços a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2505|2.1.1.4.10|10|C|CSLL- Serviços a Recolher|CSLL- Serviços a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2506|2.1.1.4.11|11|C|IRRF - Pessoa Fisica|IRRF - Pessoa Fisica|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+2822|2.1.1.4.12|12|C|PIS/COFINS/CSLL a recolher|PIS/COFINS/CSLL a recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+3068|2.1.1.4.13|13|C|IRPJ retido a recolher|IRPJ retido a recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+3131|2.1.1.4.14|14|D|PIS/COFINS - Servicos a Recolher|PIS/COFINS - Servicos a Recolher|2.01.01.09.28|Outros Tributos a Re|2|CONTAS DE PASSIVO
+-|2541|2.1.1.5|5|C|OUTRAS OBRIGAÇÕES - CIRCULANTE|OUTRAS OBRIGAÇÕES|2.01.01|OBRIGAÇÕES DO CIRCUL|2|CONTAS DE PASSIVO
+-|2543|2.1.1.5.2|2|C|OUTRAS CONTAS A PAGAR|OUTRAS CONTAS A PAGAR|2.01.01.17|OUTRAS OBRIGAÇÕES -|2|CONTAS DE PASSIVO
+2544|2.1.1.5.2.1|1|C|Água e Esgoto a Pagar|Água e Esgoto a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2545|2.1.1.5.2.2|2|C|Energia Elétrica a pagar|Energia Elétrica a pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2546|2.1.1.5.2.3|3|C|Telefone a pagar|Telefone a pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2547|2.1.1.5.2.4|4|C|Aluguel a Pagar|Aluguel a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2548|2.1.1.5.2.5|5|C|Fretes e Carretos Pagar|Fretes e Carretos Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2549|2.1.1.5.2.6|6|C|Seguros a Pagar|Seguros a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2550|2.1.1.5.2.7|7|C|Comissões a Pagar|Comissões a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2551|2.1.1.5.2.8|8|C|Outras Contas a Pagar|Outras Contas a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2836|2.1.1.5.2.9|9|C|Vale Transporte a Pagar|Vale Transporte a Pagar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+2861|2.1.1.5.2.11|11|C|DCK Serviços Ltda/KORP(Intercompany)|DCK Serviços Ltda|2.01.01.17.03|Mútuos - Partes Rela|2|CONTAS DE PASSIVO
+-|2552|2.1.1.5.3|3|C|ADIANTAMENTO DE CLIENTES|ADIANTAMENTO DE CLIENTES|2.01.01.17|OUTRAS OBRIGAÇÕES -|2|CONTAS DE PASSIVO
+2553|2.1.1.5.3.1|1|C|Adiantamento de Clientes|Adiantamento de Clientes|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+-|2554|2.1.1.5.4|4|C|CHEQUES A COMPENSAR|CHEQUES A COMPENSAR|2.01.01.17|OUTRAS OBRIGAÇÕES -|2|CONTAS DE PASSIVO
+2555|2.1.1.5.4.1|1|C|Cheques a Compensar|Cheques a Compensar|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+-|3153|2.1.1.5.6|6|C|LUCROS A DISTRIBUIR|LUCROS A DISTRIBUIR|2.01.01.17|OUTRAS OBRIGAÇÕES -|2|CONTAS DE PASSIVO
+3154|2.1.1.5.6.1|1|C|Lucros a Distribuir|Lucros a Distribuir|2.01.01.17.28|Outras Obrigações -|2|CONTAS DE PASSIVO
+-|2260|2.2|2|C|PASSIVO NÃO CIRCULANTE|PASSIVO NÃO CIRCULANTE|2.02|PASSIVO NÃO-CIRCULAN|2|CONTAS DE PASSIVO
+-|2261|2.2.1|1|C|OBRIGAÇÕES A LONGO PRAZO|PASSIVO EXIGIVEL A LONGO PRAZO|2.02.01|OBRIGAÇÕES A LONGO P|2|CONTAS DE PASSIVO
+-|2262|2.2.1.1|1|C|EMPRESTIMOS E FINANCIAMENTOS|EMPRESTIMOS E FINANCIAMENTOS|2.02.01.01|EMPRÉSTIMOS E FINANC|2|CONTAS DE PASSIVO
+2263|2.2.1.1.1|1|C|Empréstimos a pagar Longo Prazo|BANCO DO BRASIL S.A.|2.02.01.01.06|Empréstimos ou Finan|2|CONTAS DE PASSIVO
+2817|2.2.1.1.2|2|C|Leasing a pagar - LP|Leasing a pagar - LP|2.02.01.01.09|Arrendamento Mercant|2|CONTAS DE PASSIVO
+-|2266|2.3|3|C|PATRIMÔNIO LÍQUIDO|PATRIMONIO LIQUIDO|2.03|PATRIMÔNIO LÍQUIDO|3|PATRIMÔNIO LÍQUIDO
+-|2267|2.3.1|1|C|CAPITAL SOCIAL|CAPITAL SOCIAL|2.03.01|CAPITAL SOCIAL|3|PATRIMÔNIO LÍQUIDO
+2269|2.3.1.1|1|C|Capital Social Subscrito|Capital Social Subscrito|2.03.01.01.01|Capital Subscrito de|3|PATRIMÔNIO LÍQUIDO
+2841|2.3.1.3|3|D|(-) Capital Social a Integralizar|(-)Capital Social a Integralizar|2.03.01.01.21|(-) Capital a Integr|3|PATRIMÔNIO LÍQUIDO
+-|2556|2.3.2|2|C|RESERVAS|RESERVAS|2.03.02|RESERVAS|3|PATRIMÔNIO LÍQUIDO
+-|2557|2.3.2.1|1|C|RESERVAS DE CAPITAL|RESERVAS DE CAPITAL|2.03.02.01|RESERVAS DE CAPITAL|3|PATRIMÔNIO LÍQUIDO
+2558|2.3.2.1.1|1|C|Reserva de Capital|Reserva de Capital|2.03.02.01.99|Outras Reservas de C|3|PATRIMÔNIO LÍQUIDO
+-|2559|2.3.2.2|2|C|RESERVAS DE LUCROS|RESERVAS DE LUCROS|2.03.02.03|RESERVAS DE LUCROS|3|PATRIMÔNIO LÍQUIDO
+2561|2.3.2.2.2|2|C|Reserva de Lucros|Reserva de Lucros|2.03.02.03.06|Reserva de Lucros a|3|PATRIMÔNIO LÍQUIDO
+-|2562|2.3.3|3|C|LUCROS OU PREJUIZOS|LUCROS OU PREJUIZOS|2.03.04|OUTRAS CONTAS DO PAT|3|PATRIMÔNIO LÍQUIDO
+-|2563|2.3.3.1|1|C|LUCROS OU PREJUIZOS ACUMULADOS|UCROS OU PREJUIZOS ACUMULADOS|2.03.04.01|OUTRAS CONTAS DO PAT|3|PATRIMÔNIO LÍQUIDO
+2808|2.3.3.1.1|1|C|Lucros ou Prejuizos Acumulados|Lucros ou Prejuizos Acumulados|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+2832|2.3.3.1.2|2|C|Ajuste de Exercicios Anteriores|Ajuste de Exercicios Anteriores|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+3062|2.3.3.1.3|3|C|Distribuição de Lucros Alexandre|Distribuição de Lucros Alexandre|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+3063|2.3.3.1.4|4|C|Distribuição de Lucros Debora|Distribuição de Lucros Debora|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+3109|2.3.3.1.5|5|C|Distribuição de Lucros Viola|Distribuição de Lucros Viola|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+3110|2.3.3.1.6|6|C|Distribuição de Lucros Roberto|Distribuição de Lucros Roberto|2.03.04.01.10|Ajustes de Exercício|3|PATRIMÔNIO LÍQUIDO
+-|2809|2.3.3.2|2|C|LUCROS OU PREJUIZOS DO EXERCICIO|LUCROS OU PREJUIZOS DO EXERCICIO|2.03.04.01|OUTRAS CONTAS DO PAT|3|PATRIMÔNIO LÍQUIDO
+2810|2.3.3.2.1|1|C|Lucro acumulado|Lucro acumulado|2.03.04.01.90|Contas do Patrimônio|3|PATRIMÔNIO LÍQUIDO
+-|2849|2.3.4|4|C|AJUSTES DE AVALIAÇÃO PATRIMONIAL|AJUSTES DE AVALIAÇÃO PATRIMONIAL|2.03.03|AJUSTES DE AVALIAÇÃO|3|PATRIMÔNIO LÍQUIDO
+-|2850|2.3.4.1|1|C|AJUSTES DE AVALIAÇÃO PATRIMONIAL|AJUSTES DE AVALIAÇÃO PATRIMONIAL|2.03.03.01|AJUSTES DE AVALIAÇÃO|3|PATRIMÔNIO LÍQUIDO
+2855|2.3.4.1.1|1|C|Avaliação de Ativos|Avaliação de Ativos|2.03.03.01.05|Contrapartida de Aju|3|PATRIMÔNIO LÍQUIDO
+2856|2.3.4.1.2|2|D|(-) Avaliação de passivos|(-) Avaliação de passivos|2.03.03.01.30|(-) Ajustes de Avali|3|PATRIMÔNIO LÍQUIDO
+-|3122|3|3|D|RESULTADO LÍQUIDO DO PERÍODO|RESULTADO LÍQUIDO DO PERÍODO|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+-|3125|3.1|1|D|RESULTADO LÍQUIDO DO PERÍODO ANTES DO IRPJ E DA CSLL|RESULTADO LÍQUIDO DO PERÍODO ANTES DO IRPJ E DA CS|3.01|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+-|2275|3.1.1|1|C|RECEITAS|RECEITAS|3.01.01.01|RECEITA LIQUIDA|4|CONTAS DE RESULTADO
+-|2276|3.1.1.1|1|C|RECEITA BRUTA OPERACIONAL|RECEITA BRUTA OPERACIONAL|3.01.01.01.01|RECEITA BRUTA|4|CONTAS DE RESULTADO
+-|2278|3.1.1.1.1|1|C|RECEITA BRUTA DE VENDAS|RECEITA BRUTA DE VENDAS|3.01.01.01.01|RECEITA BRUTA|4|CONTAS DE RESULTADO
+2279|3.1.1.1.1.1|1|C|Receita Prestação Serviço Implantação|Implantação Sistema|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+2284|3.1.1.1.1.2|2|C|Receita Prestação de Serviços Desenvolvimento|serviço desenvolvimento|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+2281|3.1.1.1.1.3|3|C|Receita Prestação Serviço Consultoria|serviço consultoria|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+2283|3.1.1.1.1.4|4|C|Receita Prestação de Serviços Mensalidade|mensalidade|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+2280|3.1.1.1.1.5|5|C|Receita Venda de LDU|LDU|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+3115|3.1.1.1.1.6|6|C|Receita Prestação pela Area Serviços|Receita area serviço|3.01.01.01.01.06|Receita da Prestação|4|CONTAS DE RESULTADO
+-|2309|3.1.1.2|2|D|DEDUCOES DAS RECEITAS COM VENDAS/SERVICOS|DEDUCOES DAS RECEITAS COM VENDAS/SERVICOS|3.01.01.01.02|DEDUÇÕES DA RECEITA|4|CONTAS DE RESULTADO
+-|2311|3.1.1.2.1|1|D|DEVOLUCOES E ABATIMENTOS|DEVOLUCOES E ABATIMENTOS|3.01.01.01.02|DEDUÇÕES DA RECEITA|4|CONTAS DE RESULTADO
+2314|3.1.1.2.1.2|2|D|(-) Devolucoes de Vendas de Mercadorias|(-) Devolucoes de Vendas de Mercadorias|3.01.01.01.02.02|(-) Descontos Incond|4|CONTAS DE RESULTADO
+2315|3.1.1.2.1.3|3|D|(-) Abatimentos|(-) Abatimentos|3.01.01.01.02.02|(-) Descontos Incond|4|CONTAS DE RESULTADO
+3076|3.1.1.2.1.4|4|D|(-) Anulamento de Prestação de Serviço|(-) Anulamento de Prestação de Serviço|3.01.01.01.02.02|(-) Descontos Incond|4|CONTAS DE RESULTADO
+-|2564|3.1.1.2.2|2|D|TRIBUTOS E CONTRIBUICOES S/ VENDAS|TRIBUTOS E CONTRIBUICOES S/ VENDAS|3.01.01.01.01|RECEITA BRUTA|4|CONTAS DE RESULTADO
+2566|3.1.1.2.2.1|1|D|Icms s/ Vendas|Icms s/ Vendas|3.01.01.01.02.03|(-) ICMS|4|CONTAS DE RESULTADO
+2567|3.1.1.2.2.2|2|D|Pis s/ Vendas|Pis s/ Vendas|3.01.01.01.02.05|(-) PIS/PASEP Sobre|4|CONTAS DE RESULTADO
+2568|3.1.1.2.2.3|3|D|Cofins s/ Vendas|Cofins s/ Vendas|3.01.01.01.02.04|(-) COFINS Sobre Rec|4|CONTAS DE RESULTADO
+2569|3.1.1.2.2.4|4|D|Iss s/ Servicos|Iss s/ Servicos|3.01.01.01.02.06|(-) ISS|4|CONTAS DE RESULTADO
+2874|3.1.1.2.2.5|5|D|DAS Simples Nacional|DAS Simples Nacional|3.01.01.01.02.09|(-) Demais Impostos|4|CONTAS DE RESULTADO
+-|2419|3.1.2|2|D|CUSTO DAS MERCADORIAS, PRODUTOS E SERV.  VENDIDOS|CUSTO DAS MERCADORIAS, PRODUTOS E SERV.  VENDIDOS|3.01.01.03|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2420|3.1.2.1|1|D|CUSTO DAS MERCADORIAS E PRODUTOS|CUSTO DAS MERCADORIAS E PRODUTOS|3.01.01.03|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2424|3.1.2.1.2|2|D|Compra de Mercadorias P/ Revenda|Compra de Mercadorias P/ Revenda|3.01.01.03.01.02|(-) Custo das Mercad|4|CONTAS DE RESULTADO
+2570|3.1.2.1.3|3|C|(-) ICMS s/ Compras|(-) ICMS s/ Compras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2571|3.1.2.1.4|4|C|(-) PIS s/ Compras|(-) PIS s/ Compras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2572|3.1.2.1.5|5|C|(-) COFINS s/ Compras|(-) COFINS s/ Compras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2573|3.1.2.1.6|6|C|(-) Devolucoes de Compras|(-) Devolucoes de Compras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2574|3.1.2.1.7|7|D|Fretes s/ Compras|Fretes s/ Compras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2829|3.1.2.1.8|8|C|(-) Icms s/ Fretes|(-) Icms s/ Fretes s/ Compras e Vendas|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2873|3.1.2.1.9|9|D|Custo Produção de Serviços Terceiro (Custo Produção)|Custo Serviços Terceiro (Custo Produção)|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2839|3.1.2.1.10|10|D|Manutenção de Sistemas|Manutenção de Sistemas|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+3022|3.1.2.1.11|11|D|Custo Serviços Tomados p/ manut. sistema|Custo Serviços Tomados p/ manut. sistema|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|2877|3.1.2.2|2|D|CUSTO DOS SERVIÇOS VENDIDOS|CUSTO DOS SERVIÇOS VENDIDOS|3.01.01.03|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2878|3.1.2.2.1|1|D|RECURSOS HUMANOS|RECURSOS HUMANOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2879|3.1.2.2.1.1|1|D|Recursos Humanos Desenvolvedores em geral|Desenvolvedores em geral|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2882|3.1.2.2.1.1.1|1|D|Desenvolvedores|DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2884|3.1.2.2.1.1.1.2|2|D|Folha|Estagiários|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2885|3.1.2.2.1.1.1.3|3|D|Encargos INSS|Encargos INSS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2886|3.1.2.2.1.1.1.4|4|D|Encargos FGTS|Encargos FGTS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3009|3.1.2.2.1.1.1.5|5|D|13º Salario|13º Salario|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3019|3.1.2.2.1.1.1.6|6|D|Plano de Saude|Plano de Saude|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2887|3.1.2.2.1.1.1.7|7|D|Benefícios Desenvolvedores|Benefícios DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2888|3.1.2.2.1.1.1.7.1|1|D|Ajuda de Custo|Ajuda de Custo|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2904|3.1.2.2.1.1.1.7.2|2|D|Horas Extras|Horas Extras|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2905|3.1.2.2.1.1.1.7.3|3|D|Contribuição Assistencial|Contribuição Assistencial|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2906|3.1.2.2.1.1.1.7.4|4|D|Gratificação|Gratificação|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2907|3.1.2.2.1.1.1.7.5|5|D|Ferias|Ferias|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2908|3.1.2.2.1.1.1.7.6|6|D|Uniformes DES Geral e outros|Uniformes DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2909|3.1.2.2.1.1.1.7.7|7|D|Seguro Vida DES Geral e outros|Seguro Vida DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2910|3.1.2.2.1.1.1.7.8|8|D|Aux.Educação DES Geral e outros|Aux.Educação DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3077|3.1.2.2.1.1.1.7.10|10|D|Plano Odontológico DES Geral e outros|Plano Odontológico DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3093|3.1.2.2.1.1.1.7.11|11|D|Pensão Alimentícia DES Geral e outros|Pensão Alimentícia DES Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3134|3.1.2.2.1.1.1.7.12|12|D|Reembolsos de Viagem|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2880|3.1.2.2.1.2|2|D|Folha Suporte|Folha Suporte|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2890|3.1.2.2.1.2.1|1|D|Folha Suporte|Folha Suporte|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2891|3.1.2.2.1.2.1.1|1|D|Folha Pgto|Folha Pgto|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2913|3.1.2.2.1.2.1.4|4|D|Encargos FGTS|Encargos FGTS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3010|3.1.2.2.1.2.1.5|5|D|13º Salario|13º Salario|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2914|3.1.2.2.1.2.1.7|7|D|Folha Suporte|Folha Suporte|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2917|3.1.2.2.1.2.1.7.3|3|D|Horas Extras|Horas Extras|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2918|3.1.2.2.1.2.1.7.4|4|D|Plano de Saude / Dental|Plano de Saude / Dental|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2923|3.1.2.2.1.2.1.7.9|9|D|Contribuição Assistentencial|Contribuição Assistentencial|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3078|3.1.2.2.1.2.1.7.10|10|D|INSS|INSS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3146|3.1.2.2.1.2.1.11|11|D|Ajuda de Custo|Ajuda de Custo|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3147|3.1.2.2.1.2.1.12|12|D|Comissão|Comissão|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3149|3.1.2.2.1.2.1.13|13|D|Vale transporte|Vale transporte|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3150|3.1.2.2.1.2.14|14|D|Gratificação|Gratificação|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3152|3.1.2.2.1.2.15|15|D|Ferias|Ferias|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2881|3.1.2.2.1.3|3|D|NAO USAR Análise|Análise|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2893|3.1.2.2.1.3.1|1|D|AS Análise Sistema|AS Análise Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2894|3.1.2.2.1.3.1.1|1|D|Folha Pgto AS Sistema|Folha Pgto AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2897|3.1.2.2.1.3.1.4|4|D|Encargos FGTS AS Sistema|Encargos FGTS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3011|3.1.2.2.1.3.1.5|5|D|Provisões Férias, 13º AS Sistema|Provisões Férias, 13º AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2898|3.1.2.2.1.3.1.6|6|D|NAO USAR Benefícios AS Sistema|Benefícios  AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2938|3.1.2.2.1.3.1.6.4|4|D|Assist.Médica AS Sistema|Assist.Médica AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2943|3.1.2.2.1.3.1.6.9|9|D|Refeições AS Sistema|Refeições AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3079|3.1.2.2.1.3.1.6.10|10|D|Plano Odontológico AS Sistema|Plano Odontológico AS Sistema|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2899|3.1.2.2.1.3.2|2|D|AQ Análise Qualidade|AQ Análise Qualidade|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2900|3.1.2.2.1.3.2.1|1|D|Folha Pgto AQ Qualidade|Folha Pgto AQ Qualidade|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2924|3.1.2.2.1.3.2.4|4|D|Encargos FGTS AQ Qualidade|Encargos FGTS AQ Qualidade|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3012|3.1.2.2.1.3.2.5|5|D|Provisões Férias, 13º AQ Qualidade|Provisões Férias, 13º AQ Qualidade|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2925|3.1.2.2.1.3.2.7|7|D|Benefícios AQ Qualidade|Benefícios AQ Qualidade|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2928|3.1.2.2.1.3.2.7.3|3|D|Horas extras|Horas extras|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2929|3.1.2.2.1.3.2.7.4|4|D|Plano Saude|Plano Saude|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2934|3.1.2.2.1.3.2.7.9|9|D|Ajuda de Custo|Ajuda de Custo|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3080|3.1.2.2.1.3.2.7.10|10|D|Contribuição Assistencial|Contribuição Assistencial|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3142|3.1.2.2.1.3.2.11|11|D|INSS|INSS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|3052|3.1.2.2.1.4|4|D|ADM Geral|ADM Geral|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+3053|3.1.2.2.1.4.1|1|D|Folha Pgto ADM Geral|Folha Pgto ADM Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3055|3.1.2.2.1.4.3|3|D|Encargos INSS ADM Geral|Encargos INSS ADM Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3056|3.1.2.2.1.4.4|4|D|Encargos FGTS ADM Geral|Encargos FGTS ADM Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3058|3.1.2.2.1.4.6|6|D|Encargos IRRF ADM Geral|Encargos IRRF ADM Geral|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|3088|3.1.2.2.1.5|5|D|Consultor Interno|Consultor Interno|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|3094|3.1.2.2.1.5.2|2|D|CS Interno|CS Interno|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3095|3.1.2.2.1.5.2.1|1|D|Folha Pgto CS Interno|Folha Pgto CS Interno|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3097|3.1.2.2.1.5.2.3|3|D|Encargos FGTS CS Interno|Encargos FGTS CS Interno|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3098|3.1.2.2.1.5.2.4|4|D|Provisão Férias Interno|Provisão Férias Interno|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3089|3.1.2.2.1.5.2.5|5|D|Ajuda de Custo|Ajuda de Custo|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2883|3.1.2.2.1.5.2.6|6|D|Plano de Saude / Dental|Plano de Saude / Dental|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2911|3.1.2.2.1.5.2.9|9|D|Contribuição Assistencial|Contribuição Assistencial|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3143|3.1.2.2.1.5.2.10|10|D|INSS|INSS|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3151|3.1.2.2.1.5.11|11|D|Horas Exrtras|Horas Exrtras|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|3064|3.1.2.2.2|2|D|CUSTO DOS SERVIÇOS VENDIDOS|CUSTO DOS SERVIÇOS VENDIDOS|3.01.01.03|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+3065|3.1.2.2.2.1|1|D|Custo Serviço Terceiro (Consultores)|Custo Serviço Terceiro (Consultores)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3066|3.1.2.2.2.2|2|D|Custo Serviço Terceiro (Franquias)|Custo Serviço Terceiro (Franquias)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3067|3.1.2.2.2.3|3|D|Custo Serviço Terceiros (PJ)|Custo Serviço Terceiros|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+2859|3.1.2.2.2.4|4|D|Licenciamento, Manutenção e Assinaturas Softwares Terceiros|Licenciamento, Manutenção e Assinaturas Softwares|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3138|3.1.2.2.2.5|5|D|Custo Serviço Terceiro (Qualidade)|Custo Serviço Terceiro (Qualidade)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3139|3.1.2.2.2.6|6|D|Custo Serviço Terceiro (Desenvolvedor)|Custo Serviço Terceiro (Desenvolvedor)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3140|3.1.2.2.2.7|7|D|Custo Serviço Terceiro (Suporte)|Custo Serviço Terceiro (Suporte)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+3141|3.1.2.2.2.8|8|D|Custo Serviços Terceiros (PJ Comercial)|Custo Serviços Terceiros (Comercial)|3.01.01.03.01.03|(-) Custo dos Serviç|4|CONTAS DE RESULTADO
+-|2575|3.1.3|3|D|DESPESAS|DESPESAS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2320|3.1.3.1|1|D|DESPESAS COMERCIAIS|DESPESAS COMERCIAIS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2321|3.1.3.1.1|1|D|RECURSOS HUMANOS|RECURSOS HUMANOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2944|3.1.3.1.1.1|1|D|FOLHA DE PAGAMENTO COMERCIAL|FOLHA DE PAGAMENTO COMERCIAL|3.01.01.03|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+-|2322|3.1.3.1.1.1.1|1|D|FOLHA DE PAGAMENTO COMERCIAL|FOLHA DE PAGAMENTO COMERCIAL|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2323|3.1.3.1.1.1.1.1|1|D|Salarios (comercial)|Salarios|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+2324|3.1.3.1.1.1.1.2|2|D|13º Salario (comercial)|13º Salario|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2576|3.1.3.1.1.1.1.3|3|D|Ferias (comercial)|Ferias|3.01.01.07.01.26|(-) Provisões para F|4|CONTAS DE RESULTADO
+2577|3.1.3.1.1.1.1.4|4|D|Horas Extras (comercial)|Horas Extras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2578|3.1.3.1.1.1.1.5|5|D|Ajuda de Custo|Ajuda de Custo|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2580|3.1.3.1.1.1.1.7|7|D|Estagiarios (comercial)|Estagiarios|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2867|3.1.3.1.1.1.1.8|8|D|Comissão|Comissão|3.01.01.11.01.07|Receitas de Operaçõe|4|CONTAS DE RESULTADO
+3148|3.1.3.1.1.1.1.9|9|D|Contribuição Assistencial|Contribuição Assistencial|3.01.01.11.01.07|Receitas de Operaçõe|4|CONTAS DE RESULTADO
+-|2331|3.1.3.1.1.1.2|2|D|ENCARGOS|ENCARGOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2332|3.1.3.1.1.1.2.1|1|D|INSS (comercial)|Inss|3.11.01.07.01.05|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+2334|3.1.3.1.1.1.2.2|2|D|FGTS (comercial)|fgts|3.01.01.07.01.06|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+2335|3.1.3.1.1.1.2.3|3|D|FGTS s/ rescisões trabalhistas (comercial)|Fgts s/ rescisões trabalhistas|3.01.01.07.01.06|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+-|2337|3.1.3.1.1.1.3|3|D|BENEFICIOS|BENEFICIOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2340|3.1.3.1.1.1.3.3|3|D|Vale Transporte (comercial)|Vale Transporte|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2341|3.1.3.1.1.1.3.4|4|D|Plano de Saude (comercial)|Plano de Saude (comercial)|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2345|3.1.3.1.1.1.3.8|8|D|Seguros de Vida em Grupo (comercial)|Seguros de Vida em Grupo|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2427|3.1.3.1.1.1.3.9|9|D|Refeições (comercial)|Refeições|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|2945|3.1.3.1.1.2|2|D|COM Gestão|COM Gestão|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2946|3.1.3.1.1.2.1|1|D|Folha Pgto COM Gestão|Folha Pgto COM Gestão|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+2949|3.1.3.1.1.2.4|4|D|Encargos FGTS COM Gestão|Encargos COM Gestão|3.01.01.07.01.06|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+3013|3.1.3.1.1.2.6|6|D|Provisão Férias, 13º COM Gestão|Provisão Férias, 13º COM Gestão|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2951|3.1.3.1.1.2.7|7|D|NAO USAR Beneficios COM Gestão|Benefícios COM Gestão|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2954|3.1.3.1.1.2.7.3|3|D|NÃO USAR VT COM Gestão|VT COM Gestão|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2955|3.1.3.1.1.2.7.4|4|D|NAO USAR Assist.Médica COM Gestão|Assist.Médica COM Gestão|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2957|3.1.3.1.1.2.7.6|6|D|NÃO USAR Uniformes COM Gestão|Uniformes COM Gestão|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3082|3.1.3.1.1.2.7.10|10|D|NÃO USAR Plano Odontológico COM Gestão|Plano Odontológico COM Gestão|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2961|3.1.3.1.1.3|3|D|COM Viasoft|COM Viasoft|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2966|3.1.3.1.1.3.5|5|D|Viagens COM Viasoft|Viagens COM Viasoft|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3014|3.1.3.1.1.3.6|6|D|Provisão Férias, 13º COM Viasoft|Provisão Férias, 13º COM Viasoft|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2967|3.1.3.1.1.3.7|7|D|Beneficios COM Viasoft|Beneficios COM Viasoft|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2971|3.1.3.1.1.3.7.4|4|D|Assist.Médica COM Viasoft|Assist.Médica COM Viasoft|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2977|3.1.3.1.1.4|4|D|COM Sistema|COM Sistema|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2978|3.1.3.1.1.4.1|1|D|Folha Pgto COM Sistema|Folha Pgto COM Sistema|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+2981|3.1.3.1.1.4.4|4|D|Encargos FGTS COM Sistema|Encargos COM Sistema|3.01.01.07.01.06|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+3015|3.1.3.1.1.4.6|6|D|Provisão Férias, 13º COM Sistema|Provisão Férias, 13º COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2983|3.1.3.1.1.4.7|7|D|Benefícios COM Sistema|Benefícios COM Sistema|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+2986|3.1.3.1.1.4.7.3|3|D|VT COM Sistema|VT COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2987|3.1.3.1.1.4.7.4|4|D|Assis.Médica COM Sistema|Assist.Médica COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2990|3.1.3.1.1.4.7.7|7|D|Seguro Vida COM Sistema|Seguro Vida COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2992|3.1.3.1.1.4.7.9|9|D|Refeições COM Sistema|Refeições COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3083|3.1.3.1.1.4.7.10|10|D|Plano Odontológico COM Sistema|Plano Odontológico COM Sistema|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2582|3.1.3.1.2|2|D|DESPESAS GERAIS COMERCIAIS|DESPESAS GERAIS COMERCIAIS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+-|2583|3.1.3.1.2.1|1|D|DESPESAS GERAIS COMERCIAIS|DESPESAS GERAIS COMERCIAIS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+2584|3.1.3.1.2.1.1|1|D|Despesas com Material de Expediente|Despesas com Material de Expediente|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2587|3.1.3.1.2.1.4|4|D|Despesas com Viagens/Hospedagem|Despesas com Viagens|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2589|3.1.3.1.2.1.6|6|D|Feiras e Congressos|Feiras e Congressos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2592|3.1.3.1.2.1.9|9|D|Comunicacao / Telefone (comercial)|Comunicacao / Telefone|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2595|3.1.3.1.2.1.12|12|D|Manutencao das Instalacoes|Manutencao das Instalacoes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2596|3.1.3.1.2.1.13|13|D|Comissoes s/ Vendas|Comissoes s/ Vendas|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2598|3.1.3.1.2.1.15|15|D|Serviços Comerciais Prestados por Terceiros|Serviços Prestados por Terceiros|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2599|3.1.3.1.2.1.16|16|D|Despesas com Alimentação|Despesas com Alimentação|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2600|3.1.3.1.2.1.17|17|D|Combustível e Lubrificantes|Combustível e Lubrificantes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2604|3.1.3.1.2.1.21|21|D|Impressos / Periódicos e Cartões|Impressos e Periodicos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2870|3.1.3.1.2.1.23|23|D|Despesas Internet|Despesas Internet|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3033|3.1.3.1.2.1.24|24|D|Despesas de Estacionamento / Pedágio|Despesas de Estacionamento / Pedágio|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3034|3.1.3.1.2.1.25|25|D|Despesas com Deslocamento - Viagens|Despesas com Deslocamento - Viagens|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3060|3.1.3.1.2.1.27|27|D|Publicidade e Propaganda|Publicidade e Propaganda|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3133|3.1.3.1.2.1.28|28|D|Brindes/Presentes para Clientes|Brindes/Presentes para Clientes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2605|3.1.3.2|2|D|DESPESAS ADMINISTRATIVAS|DESPESAS ADMINISTRATIVAS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2402|3.1.3.2.1|1|D|RECURSOS HUMANOS|RECURSOS HUMANOS|3.01.01.07.01|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2993|3.1.3.2.1.1|1|D|Korp até 2016|DESCONTINUADO - Korp até 2016|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+-|2403|3.1.3.2.1.1.2|2|D|NAO USAR FOLHA DE PAGAMENTO|FOLHA DE PAGAMENTO|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2903|3.1.3.2.1.1.2.1|1|D|NAO USAR Salarios (adm)|Salarios (adm)|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2404|3.1.3.2.1.1.2.3|3|D|NAO USAR Ferias (adm)|Ferias|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2607|3.1.3.2.1.1.2.4|4|D|NAO USAR Horas Extras (adm)|Horas Extras|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2609|3.1.3.2.1.1.2.6|6|D|NAO USAR Aviso Previo (adm)|Aviso Previo|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2610|3.1.3.2.1.1.2.7|7|D|NAO USAR Estagiarios (adm)|Estagiarios|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|2611|3.1.3.2.1.1.3|3|D|NAO USAR ENCARGOS|ENCARGOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2612|3.1.3.2.1.1.3.1|1|D|NAO USAR Fgts (adm)|Fgts|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2613|3.1.3.2.1.1.3.2|2|D|NAO USAR Inss (adm)|Inss|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|2615|3.1.3.2.1.1.4|4|D|NAO USAR BENEFICIOS|BENEFICIOS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2618|3.1.3.2.1.1.4.3|3|D|NAO USAR PAT- Programa de Aliment. Trabalhador|PAT- Programa de Aliment. Trabalhador|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2619|3.1.3.2.1.1.4.4|4|D|NAO USAR Vale Transporte|Vale Transporte|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2620|3.1.3.2.1.1.4.5|5|D|NAO USAR Assistencia Medica|Assistencia Medica|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2623|3.1.3.2.1.1.4.8|8|D|NAO USAR Bolsa Auxilio Educacao|Bolsa Auxilio Educacao|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|3127|3.1.3.2.1.17|17|D|FOLHA DE PAGAMENTO|FOLHA DE PAGAMENTO|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+2994|3.1.3.2.1.17.2|2|D|Folha Pgto ADM Geral|Folha Pgto ADM Geral|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+2995|3.1.3.2.1.17.3|3|D|Estagiários Geral|Estagiários ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+2996|3.1.3.2.1.17.4|4|D|Encargos INSS ADM Geral|Encargos INSS ADM Geral|3.01.01.07.01.05|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+2997|3.1.3.2.1.17.5|5|D|Encargos FGTS Geral|Encargos FGTS Geral|3.01.01.07.01.06|(-) Encargos Sociais|4|CONTAS DE RESULTADO
+2998|3.1.3.2.1.17.6|6|D|Verbas Rescisórias|Rescisões ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3017|3.1.3.2.1.17.7|7|D|Provisão Férias, 13º ADM Geral|Provisão Férias, 13º ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+-|2999|3.1.3.2.1.17.8|8|D|Benefícios ADM Geral|Benefícios ADM Geral|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+3001|3.1.3.2.1.17.8.2|2|D|PAT Geral|PAT ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3002|3.1.3.2.1.17.8.3|3|D|VT ADM Geral e Estagiários Geral|VT ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3003|3.1.3.2.1.17.8.4|4|D|Assist.Médica ADM Geral|Assist.Médica ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3005|3.1.3.2.1.17.8.6|6|D|Uniformes ADM Geral|Uniformes ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3006|3.1.3.2.1.17.8.7|7|D|Seguro Vida Geral|Seguro Vida ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3008|3.1.3.2.1.17.8.9|9|D|Refeições|Refeições|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3081|3.1.3.2.1.17.8.10|10|D|Plano Odontológico ADM Geral|Plano Odontológico ADM Geral|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3038|3.1.3.2.1.17.8.11|11|D|Exames Admissionais|Exames Admissionais|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3039|3.1.3.2.1.17.8.12|12|D|Exames Demissionais|Exames Demissionais|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3069|3.1.3.2.1.17.8.13|13|D|Exames Periódicos|Exames Periódicos|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3107|3.1.3.2.1.17.8.14|14|D|Saúde Ocupacional|Saúde Ocupacional|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3108|3.1.3.2.1.17.8.15|15|D|Exames Extras|Exames Extras|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3112|3.1.3.2.1.17.8.16|16|D|Benefícios|Benefícios|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3113|3.1.3.2.1.17.8.17|17|D|Recrutamento e Seleção|Recrutamento e Seleção|3.01.01.07.01.03|(-) Outros Gastos co|4|CONTAS DE RESULTADO
+3004|3.1.3.2.1.17.9|9|D|Horas Extras|Horas Extras|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+3144|3.1.3.2.1.17.10|10|D|Vale Tranporte|Vale Tranporte|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+3145|3.1.3.2.1.17.11|11|D|Contribuiçao Assitencial|Contribuiçao Assitencial|3.01.01.07.01.02|(-) Ordenados, Salár|4|CONTAS DE RESULTADO
+-|2626|3.1.3.2.2|2|D|SERVICOS ADMINISTRATIVOS|SERVICOS ADMINISTRATIVOS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2627|3.1.3.2.2.1|1|D|SERVICOS DE TERCEIROS|SERVICOS DE TERCEIROS|3.01.01.03.01|CUSTO DOS BENS E SER|4|CONTAS DE RESULTADO
+2628|3.1.3.2.2.1.1|1|D|Honorarios Contabeis|Honorarios Contabeis|3.01.01.07.01.04|(-) Outros Serviços|4|CONTAS DE RESULTADO
+2629|3.1.3.2.2.1.2|2|D|Honorarios Advocaticios|Honorarios Advocaticios|3.01.01.07.01.04|(-) Outros Serviços|4|CONTAS DE RESULTADO
+2630|3.1.3.2.2.1.3|3|D|Honorarios de Auditoria|Honararios de Auditoria|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2634|3.1.3.2.2.1.7|7|D|Honorarios de Recursos Humanos|Honorarios de Recursos Humanos|3.01.01.07.01.04|(-) Outros Serviços|4|CONTAS DE RESULTADO
+2635|3.1.3.2.2.1.8|8|D|Conservação e Limpeza|Conservação e Limpeza|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+2637|3.1.3.2.2.1.10|10|D|Serviços Prestados por Terceiros (Adm)|Serviços Prestados por Terceiros (Adm)|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|3051|3.1.3.2.2.1.11|11|D|Serviço de Cobrança|Serviço de Cobrança|3.01.01.07.01.04|(-) Outros Serviços|4|CONTAS DE RESULTADO
+3117|3.1.3.2.2.1.11.12|12|D|SERVIÇO TESTE|SERVIÇO TESTE|3.01.01.07.01.04|(-) Outros Serviços|4|CONTAS DE RESULTADO
+-|2638|3.1.3.2.3|3|D|DESPESAS GERAIS ADMINISTRATIVAS|DESPESAS GERAIS ADMINISTRATIVAS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+-|2639|3.1.3.2.3.1|1|D|DESPESAS GERAIS ADMINISTRATIVAS|DESPESAS GERAIS ADMINISTRATIVAS|3.01.01.07|DESPESAS OPERACIONAI|4|CONTAS DE RESULTADO
+2646|3.1.3.2.3.1.7|7|D|Correios e Malotes|Correios e Malotes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2647|3.1.3.2.3.1.8|8|D|Viagens|Viagens|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2648|3.1.3.2.3.1.9|9|D|Sindicato Patronal/Associacoes|Sindicato Patronal/Associacoes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2649|3.1.3.2.3.1.10|10|D|Bens de Pequeno Valor|Bens de Pequeno Valor|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2651|3.1.3.2.3.1.12|12|D|Taxas e Contribuicoes|Taxas e Contribuicoes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2652|3.1.3.2.3.1.13|13|D|Pro-Labore|Pro-Labore|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2656|3.1.3.2.3.1.17|17|D|Confraternizações, Eventos e Presentes|Confraternizacoes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2657|3.1.3.2.3.1.18|18|D|Comunicacao / Telefone (adm.)|Comunicacao / Telefone|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2658|3.1.3.2.3.1.19|19|D|Fretes, Carretos e Motoboy|Fretes e Carretos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2659|3.1.3.2.3.1.20|20|D|Depreciacoes/Amortizações|Depreciacoes/Amortizações|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2661|3.1.3.2.3.1.22|22|D|Informatica (Consertos e Pecas) Adm|Informat.(Consertos e Pecas)|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2663|3.1.3.2.3.1.24|24|D|Manutenção e Reparos Predial|Manutencao e Reparos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2664|3.1.3.2.3.1.25|25|D|Material de Expediente|Material de Expediente|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2665|3.1.3.2.3.1.26|26|D|Material de Limpeza|Material de Limpeza|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2667|3.1.3.2.3.1.28|28|D|Seguros de Automoveis|Seguros de Automoveis|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2670|3.1.3.2.3.1.31|31|D|Peças e Serv.  Veiculos da Empresa|Peças e Serv.  Veiculos da Empresa|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2673|3.1.3.2.3.1.34|34|D|Combustíveis e Lubrificantes (Adm.)|Combustíveis e Lubrificantes (Adm.)|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2674|3.1.3.2.3.1.35|35|D|Lanches e Refeicoes|Lanches e Refeicoes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2678|3.1.3.2.3.1.39|39|D|Despesas com Cartórios|Despesas com Cartórios|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2680|3.1.3.2.3.1.41|41|D|Taxi|Taxi|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2681|3.1.3.2.3.1.42|42|D|Previdência Privada|Previdência Privada|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2682|3.1.3.2.3.1.43|43|D|Cursos e Treinamentos|Cursos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2685|3.1.3.2.3.1.46|46|D|Propaganda e Publicidade|Propaganda e Publicidade|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2687|3.1.3.2.3.1.48|48|D|Despesas Diversas|Despesas Diversas|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2688|3.1.3.2.3.1.49|49|D|Energia Eletrica|Energia Eletrica|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2689|3.1.3.2.3.1.50|50|D|Manutencao Telefonia|Manutencao Telefonia|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2690|3.1.3.2.3.1.51|51|D|Aluguel Predial (adm)|Aluguel Predial (adm)|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2788|3.1.3.2.3.1.53|53|D|Material de Uso e Consumo|Material de Uso e Consumo|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2838|3.1.3.2.3.1.54|54|D|Copa e Cozinha|Copa e Cozinha|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2864|3.1.3.2.3.1.57|57|D|Juros e Multas Fiscais|Juros e Multas Fiscais|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2866|3.1.3.2.3.1.58|58|D|Despesas com Estacionamento|Despesas com Estacionamento|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2869|3.1.3.2.3.1.59|59|D|Despesas com Condomínio|Despesas com Condomínio|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3037|3.1.3.2.3.1.60|60|C|(-) Recuperação de Despesas - Adm|(-) Recuperação de Despesas - Adm|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3059|3.1.3.2.3.1.61|61|D|Internet|Internet|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3073|3.1.3.2.3.1.62|62|D|Ação Trabalhista|Ação Trabalhista|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3135|3.1.3.2.3.1.63|63|D|Perdas na alienacao de moveis e utens.|Perdas na alienacao de moveis e utens.|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2695|3.1.3.3|3|D|RESULTADO FINANCEIRO LIQUIDO|RESULTADO FINANCEIRO LIQUIDO|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+-|2696|3.1.3.3.1|1|D|DESPESAS FINANCEIRAS|DESPESAS FINANCEIRAS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+2698|3.1.3.3.1.1|1|D|Despesas Bancarias|Despesas Bancarias|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2700|3.1.3.3.1.3|3|D|Juros e Multa de Impostos|Juros de Impostos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2703|3.1.3.3.1.6|6|D|Juros Passivos|Juros Passivos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2704|3.1.3.3.1.7|7|D|Juros e Multas de mora|Juros e Multas de mora|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2705|3.1.3.3.1.8|8|D|Descontos Concedidos|Descontos Concedidos|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2792|3.1.3.3.1.9|9|D|Variacao Cambial Passiva|Variacao Cambial passiva|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2860|3.1.3.3.1.10|10|D|IR s/Resgate Aplicação Financeira|IR s/Resgate Aplicação Financeira|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3090|3.1.3.3.1.11|11|D|IOF S/ Aplicação Financeira|IOF S/ Aplicação Financeira|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3129|3.1.3.3.1.12|12|D|Despesas com BNDES|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2706|3.1.3.3.2|2|C|RECEITAS FINANCEIRAS|RECEITAS FINANCEIRAS|3.01.01.05|OUTRAS RECEITAS OPER|4|CONTAS DE RESULTADO
+-|2707|3.1.3.3.2.1|1|C|GANHOS COM APLICACOES FINANCEIRAS|GANHOS COM APLICACOES FINANCEIRAS|3.01.01.05|OUTRAS RECEITAS OPER|4|CONTAS DE RESULTADO
+2708|3.1.3.3.2.1.1|1|C|Rendimentos com Aplicações Financeiras|Rendimentos com Aplicações Financeiras|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+-|2709|3.1.3.3.2.2|2|C|JUROS E DESCONTOS OBTIDOS|JUROS E DESCONTOS OBTIDOS|3.01.01.05.01|OUTRAS RECEITAS OPER|4|CONTAS DE RESULTADO
+2710|3.1.3.3.2.2.1|1|C|Juros Recebidos ou Auferidos|Juros Recebidos ou Auferidos|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+2711|3.1.3.3.2.2.2|2|C|Descontos Obtidos|Descontos Obtidos|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+3072|3.1.3.3.2.2.3|3|C|Descontos Devolvidos|Descontos Devolvidos|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+-|2712|3.1.3.3.2.3|3|C|OUTRAS RECEITAS OPERACIONAIS|OUTRAS RECEITAS OPERACIONAIS|3.01.01.05.01|OUTRAS RECEITAS OPER|4|CONTAS DE RESULTADO
+2713|3.1.3.3.2.3.1|1|C|Recuperação de Impostos|Recuperacao de Impostos|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+-|2790|3.1.3.3.2.4|4|C|RECEITAS COM ATUALIZACOES|RECEITAS COM ATUALIZACOES|3.01.01.05.01|OUTRAS RECEITAS OPER|4|CONTAS DE RESULTADO
+2791|3.1.3.3.2.4.1|1|C|Variacao Cambial Ativa|Variacao Cambial Ativa|3.01.01.05.01.01|Variações Cambiais A|4|CONTAS DE RESULTADO
+-|2697|3.1.3.3.3|3|D|Não excluir|Não excluir|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+3126|3.1.3.3.3.1|1|D|Não excluir|Não excluir|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2715|3.1.3.4|4|D|DESPESAS TRIBUTARIAS|DESPESAS TRIBUTARIAS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+-|2716|3.1.3.4.1|1|D|IMPOSTOS, TAXAS E CONTRIBUICOES|IMPOSTOS, TAXAS E CONTRIBUICOES|3.01.01.09.01|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+-|2717|3.1.3.4.1.1|1|D|IMPOSTOS, TAXAS E CONTRIBUICOES|IMPOSTOS, TAXAS E CONTRIBUICOES|3.01.01.09.01|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+2720|3.1.3.4.1.1.3|3|D|IPTU|IPTU|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2721|3.1.3.4.1.1.4|4|D|ICMS|ICMS|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2725|3.1.3.4.1.1.8|8|D|IPVA / LICENCIAMENTO|IPVA / LICENCIAMENTO|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2728|3.1.3.4.2|2|D|MULTAS|MULTAS|3.01.01|RESULTADO OPERACIONA|4|CONTAS DE RESULTADO
+2730|3.1.3.4.2.1|1|D|Multas|Multas|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2731|3.1.4|4|C|OUTRAS RECEITAS / DESPESAS|OUTRAS RECEITAS / DESPESAS|3.01.01.11|OUTRAS RECEITAS, OUT|4|CONTAS DE RESULTADO
+-|2732|3.1.4.1|1|C|OUTRAS RECEITAS|OUTRAS RECEITAS|3.01.01.11|OUTRAS RECEITAS, OUT|4|CONTAS DE RESULTADO
+-|2733|3.1.4.1.1|1|C|RECEITAS NÃO OPERACIONAIS|RECEITAS NÃO OPERACIONAIS|3.01.01.11|OUTRAS RECEITAS, OUT|4|CONTAS DE RESULTADO
+-|2734|3.1.4.1.1.1|1|C|RECEITA C/ VENDA ATIVO IMOBILIZADO|RECEITA C/ VENDA ATIVO IMOBILIZADO|3.01.01.11|OUTRAS RECEITAS, OUT|4|CONTAS DE RESULTADO
+2735|3.1.4.1.1.1.1|1|C|Receita c/ Venda de Ativo Imobilizado|Receita c/ Venda de Ativo Imobilizado|3.01.01.11.01.02|Receitas de Alienaçõ|4|CONTAS DE RESULTADO
+-|2736|3.1.4.1.1.2|2|C|OUTRAS RECEITAS|OUTRAS RECEITAS|3.01.01.11|OUTRAS RECEITAS, OUT|4|CONTAS DE RESULTADO
+2741|3.1.4.1.1.2.5|5|C|Outras Receitas|Outras Receitas|3.01.01.11.01.07|Receitas de Operaçõe|4|CONTAS DE RESULTADO
+3087|3.1.4.1.1.2.8|8|C|Distribuição de Lucros/Sobras de Bancos|Distribuição de Lucros/Sobras de Bancos|3.01.01.05.01.05|Outras Receitas Fina|4|CONTAS DE RESULTADO
+-|2742|3.1.4.2|2|D|OUTRAS DESPESAS|OUTRAS DESPESAS|3.01.01.03.01.01|(-) Custo dos Produt|4|CONTAS DE RESULTADO
+-|2743|3.1.4.2.1|1|D|DESPESAS NAO OPERACIONAIS|DESPESAS NAO OPERACIONAIS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+-|2744|3.1.4.2.1.1|1|D|DESPESAS NAO OPERACIONAIS|DESPESAS NAO OPERACIONAIS|3.01.01.09|OUTRAS DESPESAS OPER|4|CONTAS DE RESULTADO
+2747|3.1.4.2.1.1.3|3|D|Despesas com Sorteios e Brindes|Despesas com Soteios e Brindes|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2830|3.1.4.2.1.1.5|5|D|Outras Despesas|Outras Despesas|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+2853|3.1.4.2.1.1.6|6|D|Perdas estimadas por redução ao valor recuperável|Perdas estimadas por redução ao valor recuperável|3.01.01.11.01.08|(-) Despesas de Oper|4|CONTAS DE RESULTADO
+3120|3.1.4.2.1.1.7|7|D|Despesas pagas erradas KORP X DCK|Despesas pagas erradas KORP X DCK|3.01.01.11.01.08|(-) Despesas de Oper|4|CONTAS DE RESULTADO
+3128|3.1.4.2.1.1.8|8|D|Despesas Indevidas|Despesas Indevidas|3.01.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|3118|3.7|7|D|DISTRIBUIÇÂO DE LUCROS/ PROVISÂO CSLL IRPJ|DISTRIBUIÇÂO DE LUCROS/ PROVISÂO CSLL IRPJ|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+-|3024|3.7.1|1|D|Distribuição Antecipada Lucros|Distribuição Antecipada Lucros|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+-|3025|3.7.1.1|1|D|Distribuição Antecipada Lucros|Distribuição Antecipada Lucros|3|RESULTADO LÍQUIDO DO|4|CONTAS DE RESULTADO
+3026|3.7.1.1.1|1|D|Distrib.Antec.Lucros-Alexandre Henzen|Distrib.Antec.Lucros-Alexandre Henzen|3.11.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+3027|3.7.1.1.2|2|D|Distrib.Antec.Lucros-Débora Henzen|Distrib.Antec.Lucros-Débora Henzen|3.11.01.09.01.99|(-) Outras Despesas|4|CONTAS DE RESULTADO
+-|2748|3.7.2|2|D|PROVISÃO PARA O IRPJ E CSLL|PROVISÃO PARA O IRPJ E CSLL|3.02|PROVISÃO PARA CSLL E|4|CONTAS DE RESULTADO
+-|2749|3.7.2.1|1|D|PROVISÃO PARA O IRPJ E CSLL|PROVISÃO PARA O IRPJ E CSLL|3.02|PROVISÃO PARA CSLL E|4|CONTAS DE RESULTADO
+-|2750|3.7.2.1.1|1|D|PROVISÃO PARA O IRPJ E CSLL|PROVISÃO PARA O IRPJ E CSLL|3.02|PROVISÃO PARA CSLL E|4|CONTAS DE RESULTADO
+-|2751|3.7.2.1.1.1|1|D|PROVISÃO PARA O IRPJ E CSLL|PROVISÃO PARA O IRPJ E CSLL|3.02|PROVISÃO PARA CSLL E|4|CONTAS DE RESULTADO
+2752|3.7.2.1.1.1.1|1|D|Provisão para a IRPJ|Provisão para a IRPJ|3.02.01.01.01.02|(-) Provisão para Im|4|CONTAS DE RESULTADO
+2753|3.7.2.1.1.1.2|2|D|Provisão para a CSLL|Provisão para a CSLL|3.02.01.01.01.01|(-) Provisão para Co|4|CONTAS DE RESULTADO
+-|2754|4|4|D|CONTAS DE FECHAMENTO DE BALANCO|CONTAS DE FECHAMENTO DE BALANCO|9|OUTRAS
+-|2755|4.1|1|D|CONTAS DE FECHAMENTO DE BALANCO|CONTAS DE FECHAMENTO DE BALANCO|9|OUTRAS
+-|2756|4.1.1|1|D|LUCRO/PREJUIZO DO EXERCICIO|LUCRO/PREJUIZO DO EXERCICIO|9|OUTRAS
+-|2757|4.1.1.1|1|D|LUCRO/PREJUIZO DO EXERCICIO|LUCRO/PREJUIZO DO EXERCICIO|9|OUTRAS
+2758|4.1.1.1.1|1|D|Resultado do Exercicio|Resultado do Exercicio|9|OUTRAS
+-|2795|5|5|D|CONTAS DE COMPENSAÇÃO ATIVA|CONTAS DE COMPENSAÇÃO ATIVA|5|CONTAS COMPENSAÇÃO
+-|2796|5.1|1|D|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+-|2797|5.1.1|1|D|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+-|2798|5.1.1.1|1|D|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+2799|5.1.1.1.1|1|D|Remessa p/ Conserto|Remessa p/ Conserto|5|CONTAS COMPENSAÇÃO
+-|2800|6|6|C|CONTAS DE COMPENSAÇÃO PASSIVA|CONTAS DE COMPENSAÇÃO PASSIVA|5|CONTAS COMPENSAÇÃO
+-|2801|6.1|1|C|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+-|2802|6.1.1|1|C|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+-|2803|6.1.1.1|1|C|VALORES EM TRANSITO|VALORES EM TRANSITO|5|CONTAS COMPENSAÇÃO
+2804|6.1.1.1.1|1|C|Remessa p/ Conserto|Remessa p/ Conserto|5|CONTAS COMPENSAÇÃO

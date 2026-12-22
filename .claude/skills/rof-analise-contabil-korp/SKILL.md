@@ -113,6 +113,13 @@ Convenções:
    - extrato Sicredi da DCK de 01/2026;
    - extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026 e os códigos dessas contas.
 
+## 7-B. Análise do balancete (começou em 22/12/2026)
+
+- Arquivos em `Korp/Analise_Balancete/`: balancetes 11/2026 (xlsx com nome .xls), plano de contas (`.txt` para consulta) e `scripts/analise.py`, que gera a planilha de achados e o consolidado.
+- Balancete Korp: ativo positivo = devedor; passivo e resultado positivos = credor. Analisar sempre Matriz + Filial somadas (impostos são pagos na Matriz e provisionados em cada uma).
+- Em 11/2026, sobre a receita contabilizada: PIS 0,65% e COFINS 3% nas duas; ISS 5% na Matriz e 2% na Filial.
+- Regime tributário ainda não confirmado. Faltam: balancete 01/01–30/11, faturamento, apurações e extrato da aplicação Sicredi.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |

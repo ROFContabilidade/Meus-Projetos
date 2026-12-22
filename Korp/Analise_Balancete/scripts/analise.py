@@ -41,7 +41,8 @@ A=[
 ('Arrumar','PIS, COFINS, INSS e FGTS não são transferidos entre Matriz e Filial','2512 / 2513',s(F,2513),'No consolidado sobra só novembro; separado, a Matriz fica devedora e a Filial credora e o valor cresce todo mês.','Definir o lançamento de transferência pela 2872.'),
 ('Verificar','Sem provisão de IRPJ e CSLL','2752 / 2753',0.0,'Nada provisionado em novembro; IRPJ a recolher da Matriz e da Filial se anulam (17.905,70).','Informar o regime (Lucro Real ou Presumido) e a apuração.'),
 ('Verificar','Contas paradas','3132 / 2131',s(M,3132),'Mercado Pago 5.013,43 e Caixa 138,80 sem movimento no mês.','Extrato Mercado Pago de 11/2026.'),
-('Plano de contas','Aviso prévio (comercial) fora do grupo de resultado','2579',s(F,2579),'Está na classificação 5.1.1.1.1.6; os demais comerciais estão em 3.1.3.','Conferir o cadastro da conta.'),
+('Plano de contas','Aviso prévio (comercial) fora do grupo de resultado','2579',s(F,2579),'Aparece na classificação 5.1.1.1.1.6 e não consta no plano de contas enviado.','Conferir o cadastro da conta.'),
+('Verificar','Impostos retidos por clientes','1.1.2.3',0.0,'Os balancetes não têm saldo de PIS, COFINS, CSLL ou IRRF retidos a recuperar sobre faturamento.','Faturamento com as retenções destacadas nas notas.'),
 ('Plano de contas','Encargos INSS ADM Geral com saldo credor (Matriz)','2996',s(M,2996),'Despesa com saldo de receita.','Razão 2996.'),
 ]
 aba(wb,'Achados','Korp – análise do balancete de 11/2026 (Matriz e Filial)',['Tipo','Ponto','Conta','Valor','O que vi','O que fazer / o que preciso'],[list(x) for x in A],[16,48,14,16,70,50])
