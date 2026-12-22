@@ -1,0 +1,137 @@
+---
+name: "rof-analise-contabil-korp"
+description: "Análise contábil Korp. KORP INFORMÁTICA (Matriz CNPJ 03.623.045/0001-00 e Filial 03.623.045/0002-91) e DCK SERVIÇOS DE T.I. (CNPJ 13.645.287/0001-59), que estão no mesmo sistema Korp (empresas 1, 9 e 2): conciliação bancária Sicredi/Itaú × razão 2871/3029, conta de ligação 2872 Matriz↔Filial, mútuo DCK (3085 na Korp × 3086 na DCK) e a planilha do que lançar e corrigir, com nº do lançamento e débito/crédito separados. Usar quando mencionarem análise contábil Korp, conciliação da Korp, DCK, conta 2871, 2872, 3085, 3086, empréstimo da DCK ou 'o que lançar e corrigir' da Korp. A folha da Korp fica na skill rof-contabilidade-folha-korp."
+---
+
+# ROF Contabilidade: análise contábil Korp (Matriz, Filial e DCK)
+
+Atenção: esta **DCK** é a DCK SERVIÇOS DE T.I. LTDA (empresa 2 no sistema Korp). Não confundir com a D C GRUP DUNK'S (empresa 7 no Domínio, skill rof-contabilidade-dck).
+
+## 1. Empresas, bancos e contas
+
+| | Korp Matriz | Korp Filial | DCK |
+|---|---|---|---|
+| CNPJ | 03.623.045/0001-00 | 03.623.045/0002-91 | 13.645.287/0001-59 |
+| Empresa no razão Korp | 1 | 9 | 2 |
+| Sicredi (coop. 0737) | c/c 70514-7 | c/c 83185-9 | c/c 92693-0 |
+| Itaú | ag. 3892 c/c 98804-3 (conta 3029) | — | conta corrente + aplicação (o extrato ainda não foi enviado; códigos das contas a confirmar) |
+
+Contas do plano Korp:
+- **2871** Banco Sicredi (cada empresa tem a sua).
+- **3029** Banco Itaú (Korp Matriz).
+- **2872** Transferência de recursos: conta de ligação Matriz ↔ Filial. Cada operação gera um par (Matriz e Filial) com sinais opostos. O consolidado tem de ser zero.
+- **3085** Empréstimo de Mútuo DCK: passivo da Korp (Matriz e Filial usam a mesma conta).
+- **3086** Empréstimo DCK/KORP Intercompany: a receber, registrado **na DCK** (espelho da 3085).
+- Centros de custo: **CC318** transferências, empréstimos e aplicações; **CC384** tarifas e cobrança; **CC320** administrativo.
+
+Convenções:
+- No razão, débito é entrada no banco e crédito é saída. No balancete, variação = C − D.
+- A diferença é sempre **razão − extrato**. Positivo: o razão mostra mais dinheiro do que o banco tem.
+- O DCK do extrato aparece às vezes como "INCORE INFORMATICA" (mesmo CNPJ 13.645.287/0001-59).
+
+## 2. Como fazer a conciliação
+
+1. **Extratos Sicredi:**
+   - Se tiverem texto: `pdftotext -layout` e depois `scripts/parse_ext_txt.py extrato.txt saida.pkl`.
+   - Se forem só imagem (aconteceu com Korp 09–11 e DCK 10–11): `pdftoppm -r 200 -png`, depois `scripts/ocr.py "img/*.png" ocr.json` (precisa de `pip install rapidocr-onnxruntime`) e depois `scripts/parse_ext.py` (ou `parse_ext_dck.py`).
+   - **A cadeia de saldos tem de fechar (0 quebras)**. Se não fechar, a leitura está errada.
+   - **Conferir o período no cabeçalho do extrato.** Em 12/2026 o arquivo "EXTRATO_DCK_CC_01.26" era de 01/2025.
+2. **Razão:** `pdftotext -layout` e depois `scripts/parse_raz.py razao.txt '2871 - Banco' saida.pkl`. Para a DCK use `parse_raz_dck.py`, que aceita o cabeçalho da DCK e mostra os meses de 01 a 11. A cadeia de saldo do razão também tem de fechar.
+3. **Comparar:**
+   - Primeiro o saldo final de cada mês: extrato × razão.
+   - Depois os dias com diferença: `match.py` / `porDia.py`.
+   - Depois o detalhe do dia: `dia.py` / `dia_dck.py`. LIQ.COBRANCA SIMPLES no banco vira vários boletos no razão; se o total do dia bate, está certo.
+4. **Classificar cada diferença** em **A Lançar** (não existe no razão) ou **Corrigir** (existe, mas com conta, sinal, data ou empresa errada). Anotar o **efeito no saldo da 2871** e conferir que a soma dos efeitos zera a diferença de cada mês. Os scripts `build_*.py` fazem essa conferência com `assert`.
+5. **Mútuo DCK:** cruzar cada PIX/TED da DCK para a Korp (extrato da DCK) com a entrada no extrato da Korp. O CNPJ mostra se foi para a Matriz ou para a Filial. Depois conferir a 3085 da Korp com a 3086 da DCK.
+6. Antes de pedir DARF, guia ou comprovante à Rosangela, **procurar no Drive**.
+
+## 3. Entregas (formato que a Rosangela aprovou)
+
+- **Planilha completa Korp:** `Korp/Conciliacao_Bancaria/Conciliacao_Korp_Matriz_Filial_08-11_2026.xlsx`, gerada por `build_unico.py dados saida.xlsx`. Abas: Resumo, A Lançar, Corrigir, Conciliação Matriz, Conciliação Filial, Empréstimo DCK, Origem 14.286,42.
+- **Planilha do que fazer (a que a Rosangela usa):** `Korp/Conciliacao_Bancaria/Korp_Lancar_e_Corrigir_Matriz_Filial_08-11_2026.xlsx`, gerada por `build_acoes_korp.py <planilha completa> saida.xlsx`.
+  - **Uma aba por empresa** (Matriz, Filial), cada uma com "1. A Lançar" e "2. Corrigir".
+  - **Colunas separadas** (pedido de 22/12/2026, "tava muito misturado"): Ref. | Data | **Nº lanç.** (sozinho, em negrito) | Movimento no extrato | **Valor** | **Hoje Débito** | **Hoje Crédito** (fundo vermelho) | **Deve ficar Débito** | **Deve ficar Crédito** (fundo verde) | CC | **O que fazer** (curto) | Efeito no saldo da 2871 | Feito? (Sim/Não) | Observação.
+  - "O que fazer" usa só estas ações: Lançar, Trocar conta do débito, Trocar conta do crédito, Inverter D e C, Completar o débito, Excluir, Trocar a data.
+  - Um lançamento por linha: se o item tem dois números (ex.: tarifa e estorno), são duas linhas com a mesma Ref.
+  - A conta que não muda vai entre parênteses, como "(férias)" ou "(FGTS)".
+- **Planilha DCK:** `Korp/Conciliacao_Bancaria/DCK/Conciliacao_DCK_Sicredi_02-11_2026.xlsx`, gerada por `build_dck.py DCK/dados saida.xlsx`. Abas: Resumo, A Lançar, Corrigir, Conciliação DCK, Envios à Korp.
+- Valores já calculados (o visualizador não calcula fórmula). Fazer commit e push, e enviar o arquivo com SendUserFile.
+- Dados já lidos ficam em `Korp/Conciliacao_Bancaria/dados/*.pkl` e `DCK/dados/*.pkl`, para não refazer o OCR.
+
+## 4. Erros que se repetem na Korp (procurar primeiro)
+
+- **2872 no lugar da 2871** em pagamentos que saíram do banco da própria empresa (salário, férias, rescisão, FGTS, 13º).
+- **Saídas da Filial lançadas invertidas:** D 2871 / C 2872 em vez de D 2872 / C 2871 (tarifas, Vivo, Ligga, folha de 13º). O lado da Matriz desses pares costuma estar certo.
+- **Movimento do Itaú lançado na 2871 da Matriz:** tem de ir para a 3029 (rendimento automático, boletos recebidos no Itaú, tarifa de cobrança de 6,88 e estorno).
+- **Lançamento sem contrapartida:** só o crédito na 2872, sem débito em nenhuma conta. Em 10/2026 foram o 152253 (105.000,00) e o 153118 (25.000,00). A Rosangela confirmou em 22/12/2026 que não têm contrapartida. A correção é **completar o débito na 2871**; se o sistema não deixar, excluir e lançar de novo D 2871 / C 2872. O efeito na conciliação é o mesmo (+130.000,00 na 2871). Também deixa o balancete com débitos ≠ créditos, então vale conferir o total do balancete.
+- **Duplicidade:** a mesma TED lançada duas vezes com CC diferente (151418 CC320 e 153603 CC318, de 70.000,00). Excluir uma.
+- **Empréstimo da DCK:**
+  - lançado na Matriz quando entrou no banco da Filial (olhar o CNPJ no extrato);
+  - lançado com D e C na 2871;
+  - crédito na 3086 (que é conta da DCK) em vez da 3085.
+- Tarifas pequenas do Sicredi não lançadas.
+
+## 5. Erros que se repetem na DCK (procurar primeiro)
+
+- **Movimento do Itaú lançado na 2871 (Sicredi):**
+  - transferências Sicredi → Itaú com D e C na 2871 (o débito tem de ir para o Itaú). Foram 1.350.500,00 de 06 a 08/2026;
+  - Itaú → aplicação Itaú com D e C na 2871 (550.000,00 e 800.000,00). Efeito zero, mas tem de sair da 2871;
+  - rendimento, IRRF e IOF da aplicação Itaú na 2871 (07 a 11/2026);
+  - boletos recebidos no Itaú (nº 1048/1 em diante) e a tarifa Itaú de 6,88 do mesmo dia, na 2871 (10 e 11/2026).
+- **Empréstimos à Korp sem lançamento** (11/2026: 50.000 Filial, 30.000 Matriz e 85.000 Filial). O lançamento a fazer é D 3086 / C 2871, CC318.
+- PIX para a Korp lançado com outro histórico (limpeza, PIS/COFINS) e entrada da Korp lançada como boleto de cliente. Nesses casos, perguntar.
+
+## 6. Decisões da Rosangela
+
+- **21/12/2026:** a diferença de **14.286,42** entre Korp 3085 e DCK 3086 vem de 2023 e 2024 e **não será ajustada**, porque os anos anteriores estão fechados e certos. A conferência Korp × DCK considera só o movimento do ano corrente. A origem está na aba "Origem 14.286,42" (dados em `dados/mutuo_dck/3085_3086_ECD_2024.txt`):
+  - +18.709,90 de juros lançados só na DCK em 26/06/2024;
+  - +3.014,52 da LAM, só na DCK;
+  - +1.377,28 de créditos na 3085 da DCK;
+  - −8.815,28 que vêm de 2023.
+- **22/12/2026:** os lançamentos 152253 e 153118 da Matriz não têm contrapartida (ver seção 4).
+- **22/12/2026:** na planilha do que fazer, o nº do lançamento e o débito/crédito ficam em colunas separadas (ver seção 3).
+
+## 7. Situação em 22/12/2026
+
+**Korp, 08 a 11/2026 (concluída):**
+
+| Diferença razão − extrato | Ago | Set | Out | Nov |
+|---|---|---|---|---|
+| Matriz | 0,18 | 0,18 | −150.149,57 | −159.875,48 |
+| Filial | 0,00 | −70.000,00 | −38.655,10 | −58.728,32 |
+
+- Itens: L1–L9 a lançar e C1–C25 a corrigir. Matriz: 2 a lançar e 14 a corrigir. Filial: 7 a lançar e 11 a corrigir. Com eles, a diferença zera em todos os meses.
+- Conta 2872: o consolidado ficou em −145.520,32 em 30/11. Volta a zero com as correções.
+- Itaú 3029: a diferença de 830,58 são os lançamentos do Itaú que estão na 2871.
+- Mútuo: depois das correções, a 3085 vai para 1.358.271,90 (Matriz 308.390,72 e Filial 1.049.881,18).
+- Informativo: a Kondustec pagou o boleto 762/1 (1.079,89) duas vezes na Filial, em 04/08 e 21/08.
+
+**DCK, 02 a 11/2026 (conferida; falta janeiro):**
+- De 02 a 05 bate. Em 30/11 a diferença é de 1.569.207,64, e zera com 4 itens a lançar e 23 a corrigir.
+- Envios à Korp em 2026: 716.000,00 líquidos, iguais aos da Korp. Pela divisão feita, 436.000,00 foram para a Matriz e 280.000,00 para a Filial, contando como da Filial a devolução de 110.000,00 de 13/01. No razão da DCK estão 551.000,00.
+
+**Pendências:**
+1. **PIS 2.886,03 e COFINS 13.320,14 de 04/2026 da DCK:** em 20/05 saíram em PIX para a Korp Filial, não para a Receita. Pode ser que a Korp tenha pago o DARF da DCK, ou o imposto está em aberto. O DARF e o extrato da Filial de 05/2026 não foram achados no Drive.
+2. DCK 14/05: 100,00 lançados como limpeza, mas o PIX foi para a Korp Filial.
+3. DCK 17/06 (400,00) e 20/07 (1.250,00): lançados como boletos de clientes, mas o dinheiro veio da Korp Matriz. Pode ser repasse de cliente que pagou na Korp.
+4. Documentos que faltam:
+   - extrato Sicredi da DCK de 01/2026;
+   - extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026 e os códigos dessas contas.
+5. Quando a Korp fizer as correções: conferir de novo a 2871 das duas empresas e as contas 2872, 3029 e 3085.
+6. Ainda não começou: análise das outras contas do balancete de 11/2026 (`Analise_Matriz_11.26.xls` e `Analise_Filial_11.26.xls`, que na verdade são xlsx).
+
+## 8. Scripts (`scripts/`)
+
+| Script | Para que serve |
+|---|---|
+| `ocr.py`, `rows.py`, `parse_ext.py`, `parse_ext_dck.py`, `fixdesc.py` | Extrato Sicredi em imagem: OCR, montagem das linhas e conferência da cadeia de saldos |
+| `parse_ext_txt.py` | Extrato com texto (depois de `pdftotext -layout`) |
+| `parse_raz.py`, `parse_raz_dck.py` | Razão da Korp/DCK (depois de `pdftotext -layout`) |
+| `match.py`, `porDia.py`, `dia.py`, `dia_dck.py` | Diferenças por dia e detalhe do dia |
+| `build_unico.py` | Planilha completa Korp: itens na lista `I` |
+| `build_acoes_korp.py` | Planilha do que lançar e corrigir: itens nas listas `L` e `C`, com nº do lançamento e D/C separados; confere os efeitos com a planilha completa |
+| `build_dck.py` | Planilha DCK: itens na lista `I`; a aba Envios à Korp fica na lista `EN` |
+| `ecd_contas.py` | Extrai do SPED ECD os saldos e lançamentos de contas (usado no mútuo 2023–2024) |
+| `dump.py` | Mostra o conteúdo de uma planilha |
+
+Os scripts usam os caminhos do repositório (`Korp/Conciliacao_Bancaria/...`). O histórico detalhado está em `Korp/Conciliacao_Bancaria/PASSAGEM_DE_SESSAO.md`.
