@@ -143,3 +143,10 @@ Dados em `dados/raz_mtz_2212.pkl` e `raz_fil_2212.pkl` (08 a 11/2026, cadeia de 
 - A Rosangela não tem permissão para excluir no sistema Korp: deixa o lançamento com 0,01. Para zerar o efeito, débito e crédito têm de ser a 2871. No 151418 (Filial), trocar o débito para 2871.
 
 **22/12/2026, razão corrigido da Filial:** Matriz e Filial com razão 2871 = extrato no fim de 08, 09, 10 e 11/2026 e em todos os dias. Conciliação da 2871 concluída. Falta conferir 2872, 3029 e 3085 (pedir os razões).
+
+## Razões 2872, 3029, 3085 e 3086 de 22/12/2026 (08 a 11/2026)
+
+- **2872:** zero em todos os dias, pares Matriz × Filial batendo. OK.
+- **3029:** 76,82 (31/08), 86,82 (31/10), 907,22 (30/11) = extrato Itaú. OK (C1, C2, C5, C6, C8, C9 feitos).
+- **3085:** 1.322.271,90; falta 36.000,00 (lanç. 153641 de 10/11, Matriz: crédito trocar de 3086 para 3085). Com ele, 1.358.271,90.
+- **3086 (DCK):** 1.178.985,48; faltam 50.000,00 (06/11), 30.000,00 (19/11) e 85.000,00 (30/11): D 3086 / C 2871 da DCK. Depois disso, 3085 − 3086 = 14.286,42 (saldo antigo, não ajustar).
