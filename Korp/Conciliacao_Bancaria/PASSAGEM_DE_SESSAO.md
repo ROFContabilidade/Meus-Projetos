@@ -141,3 +141,5 @@ Dados em `dados/raz_mtz_2212.pkl` e `raz_fil_2212.pkl` (08 a 11/2026, cadeia de 
 - Matriz: 153562 e 154565 ficaram com D e C de 0,01 (efeito zero) → excluir.
 - Não verificável só com a 2871: 2872, 3029, 3085, C2 (data do 148845) e C12 (153641, 3086 → 3085).
 - A Rosangela não tem permissão para excluir no sistema Korp: deixa o lançamento com 0,01. Para zerar o efeito, débito e crédito têm de ser a 2871. No 151418 (Filial), trocar o débito para 2871.
+
+**22/12/2026, razão corrigido da Filial:** Matriz e Filial com razão 2871 = extrato no fim de 08, 09, 10 e 11/2026 e em todos os dias. Conciliação da 2871 concluída. Falta conferir 2872, 3029 e 3085 (pedir os razões).
