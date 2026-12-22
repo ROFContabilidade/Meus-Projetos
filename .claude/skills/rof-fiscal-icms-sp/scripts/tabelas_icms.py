@@ -83,15 +83,18 @@ NCM_ST_ALERTA = [
 # Autopeças (CEST 01.xxx, Anexo XIV da Portaria CAT 68/2019): fora da ST em SP desde 01/10/2026 (Portaria SRE 34/2026)
 # e SP excluído do Protocolo ICMS 41/2008 (Protocolo ICMS 93/2026). Estoque: Portaria CAT 28/2020.
 SAIRAM_ST = [
-    {'cest_prefixo': '01', 'desde': '2026-10-01',
+    {'cest_prefixo': '01', 'ncm_prefixos': ('8708',), 'desde': '2026-10-01',
      'texto': 'Autopeças (CEST 01) fora da ST em SP desde 01/10/2026 (Portaria SRE 34/2026; SP fora do Prot. ICMS 41/2008 '
               'pelo Prot. 93/2026): sem ST e sem antecipação na entrada'},
 ]
 
 
-def saiu_st(cest, data_iso):
+def saiu_st(cest, data_iso, ncm=''):
+    # sem CEST na nota, usa o NCM típico do segmento (ex.: 8708 = partes e acessórios de veículos)
+    ncm = (ncm or '').replace('.', '')
     for r in SAIRAM_ST:
-        if (cest or '').startswith(r['cest_prefixo']) and (data_iso or '') >= r['desde']:
+        bate = (cest or '').startswith(r['cest_prefixo']) if cest else ncm.startswith(r.get('ncm_prefixos', ('~',)))
+        if bate and (data_iso or '') >= r['desde']:
             return r['texto']
     return None
 

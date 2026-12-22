@@ -152,7 +152,11 @@ def auditar(dados, cfg):
             if cfop in T.CFOP_ESTRANHO:
                 add(ALERTA, n, ni, T.CFOP_ESTRANHO[cfop])
             if cfop in T.CFOP_ST and it['vICMSST'] == 0 and cfop != '6404':
-                add(ERRO, n, ni, f'CFOP {cfop} (com ST) sem ICMS-ST destacado')
+                if T.saiu_st(it['cest'], n['emissao'], it['ncm']):
+                    add(APONT, n, ni, f'CFOP {cfop} (venda com ST) em produto que já saiu da ST em SP: CFOP correto seria 6102. '
+                                      f'Sem ST a pagar e o cálculo não muda - avisar o fornecedor para as próximas notas')
+                else:
+                    add(ERRO, n, ni, f'CFOP {cfop} (com ST) sem ICMS-ST destacado')
             if cfop == '6404' or it['cst'] == '60' or it['csosn'] == '500':
                 add(ALERTA, n, ni, 'Interestadual com "ST já retida anteriormente" (CFOP 6404/CST 60/CSOSN 500): o ST recolhido em '
                                     'outra UF NÃO vale para SP - conferir se há acordo PR-SP p/ o produto ou se a empresa deve recolher ST/antecipação')
@@ -204,7 +208,7 @@ def auditar(dados, cfg):
                 add(ALERTA, n, ni, f"NCM {it['ncm']}: {a_aliq}. DIFAL calculado com 18% até a analista confirmar")
             a_st = T.busca_prefixo(it['ncm'], T.NCM_ST_ALERTA)
             st_retido = it['vICMSST'] > 0
-            fora_st = T.saiu_st(it['cest'], n['emissao'])
+            fora_st = T.saiu_st(it['cest'], n['emissao'], it['ncm'])
             if fora_st:
                 a_st = None
                 add(APONT, n, ni, fora_st)
@@ -237,6 +241,11 @@ def auditar(dados, cfg):
                 add(APONT, n, ni, f"Base do DIFAL = base do ICMS da nota R$ {it['vBC']:,.2f} (política do escritório). "
                                    f"Valor da operação na nota R$ {V_oper:,.2f}: se o fisco exigir sobre ele, a diferença de "
                                    f"base é R$ {V_oper - it['vBC']:,.2f}")
+            if not usa_vbc and cfg.get('politica_base', 'vbc_nota') == 'vbc_nota' and interestadual:
+                add(APONT, n, ni, f"Nota SEM base de ICMS destacada (vBC 0,00 - fornecedor do Simples/sem destaque): base do DIFAL = "
+                                   f"valor da operação R$ {V_oper:,.2f}" + (f", com o frete de R$ {it['vFrete']:,.2f} cobrado na nota "
+                                   f"(LC 87/96 art. 13 §1º II 'b'); sem o frete seria R$ {V_oper - it['vFrete']:,.2f}" if it['vFrete'] else '')
+                                   + ' - confirmar com a analista')
             difal = 0.0; bc_dest = 0.0; icms_orig = 0.0; regra = ''
             if not interestadual:
                 regra = 'Interna - sem DIFAL'
