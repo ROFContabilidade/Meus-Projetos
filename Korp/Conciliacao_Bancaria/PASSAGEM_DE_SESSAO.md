@@ -140,3 +140,4 @@ Dados em `dados/raz_mtz_2212.pkl` e `raz_fil_2212.pkl` (08 a 11/2026, cadeia de 
   3. 154025 (19/11, 8.270,23, rescisão Antonio Sergio, item C19): ainda não está na 2871 → crédito na 2871.
 - Matriz: 153562 e 154565 ficaram com D e C de 0,01 (efeito zero) → excluir.
 - Não verificável só com a 2871: 2872, 3029, 3085, C2 (data do 148845) e C12 (153641, 3086 → 3085).
+- A Rosangela não tem permissão para excluir no sistema Korp: deixa o lançamento com 0,01. Para zerar o efeito, débito e crédito têm de ser a 2871. No 151418 (Filial), trocar o débito para 2871.
