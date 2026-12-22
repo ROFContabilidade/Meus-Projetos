@@ -172,7 +172,7 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **Acumulado pelo balancete (método):** no balancete 01/01 até o mês, mesmo com `Desconsiderar Zeramento: Não`, acumulado = movimento do período na conta **2810** (meses já zerados; crédito = lucro, débito = prejuízo), somando Matriz e Filial, **mais** o saldo da 3122 (mês em aberto). Não precisa reemitir.
 
-**11/2026:** Matriz 01–10 -5.412.781,41 + Filial 01–10 4.979.273,62 + Nov -73.291,90 = **-506.799,69**; suspende, salvo adições líquidas acima desse valor. As DREs somam -186.779,01 (diferença -320.020,68: foram emitidas antes de ajustes; para achar o mês, reemitir as DREs 01 a 10).
+**11/2026 (confirmado pelos balancetes 01/01–30/11 com `Desconsiderar Zeramento: Sim`):** resultado líquido Matriz -5.771.975,85 + Filial 5.265.176,16 = **-506.799,69**. Para a suspensão partir da linha **3125 (antes do IRPJ e da CSLL)**: a provisão (conta 2748, -393.070,86) volta como adição → **-113.728,83**; suspende, salvo outras adições líquidas acima disso. Na tela do balancete acumulado: Data Inicial 01/01 e `Desconsiderar Zeramento` marcado.
 
 ## 8. Scripts (`scripts/`)
 
