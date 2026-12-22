@@ -195,3 +195,16 @@ Os scripts usam os caminhos do repositório (`Korp/Conciliacao_Bancaria/...`). O
 `scripts/dre_bi.py` monta a DRE que o cliente quer (Matriz, Filial, Consolidado) e o De-Para conta → linha; é o vínculo a cadastrar no sistema. Ajustar no script os caminhos dos 3 balancetes do mês e os valores do "DRE (BI)" atual (dicionário `BI`). Saída: `Korp/Analise_Balancete/DRE_BI_Korp_MM-AAAA.xlsx`. Conferir: lucro líquido = linha 3122 do balancete consolidado.
 
 11/2026: correto -73.291,90; o "DRE (BI)" do sistema dá -122.434,95 (folhas por área não seguem as contas contábeis e Consultor Interno sai zerado). Grupo CS/Consultor Interno = Consultores (Rosangela, 22/12/2026). A confirmar: contas 2647/2680 (viagem adm.) na linha Comercial; 2648/2649/2651 sem linha no modelo.
+
+## Lançamentos a 1 centavo (pedido de exclusão)
+
+Quando a Rosangela pedir "os lançamentos a 1 centavo", entregar direto, sem perguntar o que é: tabela com nº do lançamento, data, empresa, conta (D e C), valor original e motivo, para ela pedir a exclusão. Rodar `scripts/centavos.py` em todos os diários e razões disponíveis, somar a lista abaixo e dizer quais meses não foram pesquisados. Não incluir os "TROCO DO MES/MÊS ANTERIOR" da folha (ex.: 150504, 155255). Ao deixar um novo lançamento com 0,01, acrescentar aqui.
+
+| Lançamento | Data | Empresa | D e C | Valor original | Motivo |
+|---|---|---|---|---|---|
+| 148144 | 31/08/2026 | Filial | 3114 | 452,90 | IR que o fundo não descontou |
+| 151418 | 28/09/2026 | Filial | 2871 | 70.000,00 | TED em duplicidade com o 153603 |
+| 153562 | 06/11/2026 | Matriz | 2871 | 50.000,00 | lançado na Matriz, era da Filial |
+| 154565 | 30/11/2026 | Matriz | 2871 | 85.000,00 | lançado na Matriz, era da Filial |
+
+Pesquisado em 22/12/2026: diários 08 e 11 e razões 08–11 (2871 Filial, 2872, 3029, 3085, 3086). Faltam os diários 09 e 10, os meses 01–07 e a DCK.
