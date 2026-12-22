@@ -139,6 +139,23 @@ Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar 
 - **11/2026: PODE FECHAR** (22/12/2026). Todas as conferências do `fechamento.py` OK. 3085 = 1.358.271,90 (Matriz 308.390,72).
 - Próximo: 12/2026. Observações antigas que não impedem: fornecedores devedor, 13º/férias devedor, 2822 com 33,49, IRRF da aplicação Sicredi, acumulado de receita (ver balancete desde 01/01).
 
+## 7-E. Classificação das notas de fornecedores (pelo Diário do mês)
+
+Pedir o **Diário Contábil** do mês (mostra débito e crédito de cada lançamento). Toda nota credita a 2230; conferir o débito. Depois procurar pagamentos na 2230 sem nota (nota não lançada = 2230 devedora).
+
+| Conta | Fornecedores vistos em 11/2026 |
+|---|---|
+| 3065 Consultores | Instituto Synapse, Renata Favretto, Rocha, Guilherme Bandeira, Boca, DSM, Vinicius Ramos |
+| 3139 Desenvolvedor | K B Robetti, Rafael Maffud, Gabriel Di Domenico, LNBXYZ, 3G, R M T Tyszka, Fernando Porto, Amos |
+| 3138 Qualidade | Ribeiro e Sbardelotto |
+| 2859 Softwares | Advant, ACBR, Simeão, Iandev, DG Technology |
+| 2637 Terceiros Adm | Alex Sandro (a confirmar) |
+| 3003 / 2634 / 2628 / 2629 | Unimed / Gupy, Mapa HDS / Precision / Sufiatti |
+| 2647 Viagens | Modena, Centro Cívico Apart-Hotel |
+| 2649 Pequeno valor | compras de material e informática |
+
+Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 (deve ser 2649).
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
