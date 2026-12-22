@@ -93,32 +93,25 @@ Convenções:
 
 ## 7. Situação em 22/12/2026
 
-**Korp, 08 a 11/2026 (concluída):**
-
-| Diferença razão − extrato | Ago | Set | Out | Nov |
-|---|---|---|---|---|
-| Matriz | 0,18 | 0,18 | −150.149,57 | −159.875,48 |
-| Filial | 0,00 | −70.000,00 | −38.655,10 | −58.728,32 |
-
-- Itens: L1–L9 a lançar e C1–C25 a corrigir. Matriz: 2 a lançar e 14 a corrigir. Filial: 7 a lançar e 11 a corrigir. Com eles, a diferença zera em todos os meses.
-- Conta 2872: o consolidado ficou em −145.520,32 em 30/11. Volta a zero com as correções.
-- Itaú 3029: a diferença de 830,58 são os lançamentos do Itaú que estão na 2871.
-- Mútuo: depois das correções, a 3085 vai para 1.358.271,90 (Matriz 308.390,72 e Filial 1.049.881,18).
+**Korp Matriz e Filial, 08 a 11/2026: ENCERRADA** (razões reconferidos em 22/12/2026).
+- 2871 = extrato Sicredi em todos os dias (30/11: Matriz 2.503,27; Filial 9.796,31).
+- 2872 zero em todos os dias. 3029 = extrato Itaú (907,22 em 30/11).
+- 3085: a Rosangela informou que corrigiu o 153641 (36.000,00); saldo esperado 1.358.271,90, ainda sem razão novo.
+- A Rosangela não tem permissão para excluir: o lançamento fica com 0,01, com D e C na mesma conta.
 - Informativo: a Kondustec pagou o boleto 762/1 (1.079,89) duas vezes na Filial, em 04/08 e 21/08.
+- Não analisadas: as demais contas do balancete de 11/2026.
 
-**DCK, 02 a 11/2026 (conferida; falta janeiro):**
-- De 02 a 05 bate. Em 30/11 a diferença é de 1.569.207,64, e zera com 4 itens a lançar e 23 a corrigir.
-- Envios à Korp em 2026: 716.000,00 líquidos, iguais aos da Korp. Pela divisão feita, 436.000,00 foram para a Matriz e 280.000,00 para a Filial, contando como da Filial a devolução de 110.000,00 de 13/01. No razão da DCK estão 551.000,00.
+**PRÓXIMO TRABALHO: DCK, com o mesmo método** (pedir razões atuais da 2871, 3086 e das contas do Itaú).
+- Faltava lançar na DCK, D 3086 / C 2871, CC318: 50.000,00 (06/11, PIX CX590982), 30.000,00 (19/11, CX781771) e 85.000,00 (30/11, CX913794).
+- Conferida de 02 a 11/2026 (falta janeiro). Em 30/11 a diferença era 1.569.207,64, com 4 itens a lançar e 23 a corrigir (planilha DCK). Reconferir com razão novo.
 
-**Pendências:**
+**Pendências da DCK:**
 1. **PIS 2.886,03 e COFINS 13.320,14 de 04/2026 da DCK:** em 20/05 saíram em PIX para a Korp Filial, não para a Receita. Pode ser que a Korp tenha pago o DARF da DCK, ou o imposto está em aberto. O DARF e o extrato da Filial de 05/2026 não foram achados no Drive.
 2. DCK 14/05: 100,00 lançados como limpeza, mas o PIX foi para a Korp Filial.
 3. DCK 17/06 (400,00) e 20/07 (1.250,00): lançados como boletos de clientes, mas o dinheiro veio da Korp Matriz. Pode ser repasse de cliente que pagou na Korp.
 4. Documentos que faltam:
    - extrato Sicredi da DCK de 01/2026;
    - extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026 e os códigos dessas contas.
-5. Quando a Korp fizer as correções: conferir de novo a 2871 das duas empresas e as contas 2872, 3029 e 3085.
-6. Ainda não começou: análise das outras contas do balancete de 11/2026 (`Analise_Matriz_11.26.xls` e `Analise_Filial_11.26.xls`, que na verdade são xlsx).
 
 ## 8. Scripts (`scripts/`)
 
