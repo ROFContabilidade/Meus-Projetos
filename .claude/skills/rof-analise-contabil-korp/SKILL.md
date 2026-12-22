@@ -208,3 +208,7 @@ Quando a Rosangela pedir "os lançamentos a 1 centavo", entregar direto, sem per
 | 154565 | 30/11/2026 | Matriz | 2871 | 85.000,00 | lançado na Matriz, era da Filial |
 
 Pesquisado em 22/12/2026: diários 08 e 11 e razões 08–11 (2871 Filial, 2872, 3029, 3085, 3086). Faltam os diários 09 e 10, os meses 01–07 e a DCK.
+
+## Relatório mensal para arquivo (pasta KORP\Balancetes)
+
+`Korp/Analise_Balancete/Korp_DRE_Analise_Balancete_MM-AAAA.xlsx`: resumo e análise (Matriz, Filial, Consolidado), DRE do mês, DRE acumulada, DRE no formato do cliente e balancete das três visões. Base: `scripts/relatorio_mensal.py` (pasta de trabalho em `KORP_TRABALHO`, com os balancetes convertidos em .xlsx; atualizar textos da análise e retirar o ajuste do 148144 quando os balancetes já vierem reemitidos).
