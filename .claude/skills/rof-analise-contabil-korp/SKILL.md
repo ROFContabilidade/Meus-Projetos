@@ -166,6 +166,8 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **Regime (Rosangela, 22/12/2026):** Korp Matriz e Filial = **Lucro Real**; DCK = **Lucro Presumido**. Na Korp, IRPJ/CSLL saem do lucro ajustado (LALUR), não de presunção sobre a receita.
 
+**Apuração mensal:** estimativa mensal (validada todo mês); a Korp está no prejuízo há alguns meses. A cada mês, conferir o **balancete de suspensão/redução** acumulado (01/01 até o mês): com prejuízo fiscal acumulado, suspende IRPJ e CSLL, desde que transcrito no Diário e no LALUR até o vencimento da estimativa (último dia útil do mês seguinte). 11/2026: vence 30/12/2026.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
