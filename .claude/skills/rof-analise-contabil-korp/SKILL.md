@@ -211,4 +211,8 @@ Pesquisado em 22/12/2026: diários 08 e 11 e razões 08–11 (2871 Filial, 2872,
 
 ## Relatório mensal para arquivo (pasta KORP\Balancetes)
 
-`Korp/Analise_Balancete/Korp_DRE_Analise_Balancete_MM-AAAA.xlsx`: resumo e análise (Matriz, Filial, Consolidado), DRE do mês, DRE acumulada, DRE no formato do cliente e balancete das três visões. Base: `scripts/relatorio_mensal.py` (pasta de trabalho em `KORP_TRABALHO`, com os balancetes convertidos em .xlsx; atualizar textos da análise e retirar o ajuste do 148144 quando os balancetes já vierem reemitidos).
+Como a Rosangela quer (22/12/2026): **só o mês** (sem acumulado) e **sem o formato do cliente** (aquele é para o cliente). Entregar:
+- `Korp_DRE_e_Balancetes_MM-AAAA.xlsx`: DRE explicada (Matriz, Filial, Consolidado, % e "o que é") e os balancetes da Matriz, da Filial e do Consolidado.
+- `Korp_DRE_explicada_MM-AAAA.pdf`: indicadores, cascata do faturamento ao resultado, "de cada R$ 100", pontos principais e a DRE explicada.
+
+Base: `scripts/relatorio_mensal.py` (pasta de trabalho em `KORP_TRABALHO`, balancetes convertidos em .xlsx; gera o d.html, que vira PDF pelo Playwright do Node). Rever os textos e valores fixos das explicações a cada mês e retirar o ajuste do 148144 quando os balancetes vierem reemitidos.
