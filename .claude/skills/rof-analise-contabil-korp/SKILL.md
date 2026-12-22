@@ -162,6 +162,8 @@ Em 11/2026 ficaram 87.722,29 pagos sem nota (conferir em 12/2026). O saldo anter
 
 Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 (deve ser 2649).
 
+**Filial (9) em 11/2026:** só uma nota de fornecedor (154606, 74,00 → 3039, certa). Receita 500.475,76; lucro contábil 285.902,54 (sem IRPJ/CSLL). Fornecedores pagos pela Filial para a Matriz passam pela 2872. O Diário pode vir consolidado (empresas 1, 2 e 9): separar pela linha "Empresa:" antes de analisar.
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
