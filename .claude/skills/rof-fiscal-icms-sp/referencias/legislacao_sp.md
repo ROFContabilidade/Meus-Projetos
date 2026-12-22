@@ -74,6 +74,14 @@ Portaria CAT 125/2011 art. 7º-M (red. Portaria SRE 76/2023): 046-2 e 063-2 só 
 ERRO anterior desta skill (corrigido em 19/11/2026 pela Rosangela): indicava 063-2 para o Simples.
 
 ## NÃO lidos no texto oficial ainda (só fonte secundária - tratar como "a confirmar")
+- **Portaria SRE 52/2026** (publicada em 28/10/2026, segundo LegisWeb/ACL/Ecotec): altera a CAT 68/19 e exclui da ST em SP
+  mais um grupo (alimentos como margarina e conservas de tomate, materiais de construção, 7 grupos de eletrodomésticos;
+  ~73 itens) com **efeitos a partir de 01/02/2027**. Achada na busca de 22/12/2026 (site da SEFAZ-SP fora do ar para a
+  sessão). LER o texto oficial e conferir item a item antes de aplicar. Entrada até 31/01/2027: ST normal; a partir de
+  01/02/2027: Simples paga a equalização (art. 115 XV-A). Estoque: Portaria CAT 28/20.
+- RC 33987/2026 (27/08/2026): vedada a redução de base no diferencial do Simples (LC 123 art. 13 §1º XIII "h" e §5º) - ler.
+- Falha do monitoramento corrigida em 22/12/2026: antes só os títulos dos anexos da CAT 68/19 eram comparados, o que não
+  pegava exclusão de itens. Agora também compara o texto integral (parâmetro "texto integral (itens de cada anexo)").
 - RICMS/SP art. 117 §5º/§6º; art. 37 VI; art. 49 (base dupla RPA) - via Respostas à Consulta.
 - "SEFAZ-SP veda redução de base no DIFAL do Simples" - notícia de 2026, sem a RC lida.
 - Alíquotas internas por NCM em tabelas_icms.py (cerveja, fumo, perfumes, máquinas) - todas "conferir".

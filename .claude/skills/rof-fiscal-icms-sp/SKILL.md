@@ -31,6 +31,9 @@ códigos do DARE-SP** (046-2/04602 do Simples). Com `--cest/--ncm`, diz se o pro
   "Portaria SRE substituição tributária SP", "DARE SP código") - norma nova que o script não cobre vira apontamento e,
   se confirmada no texto oficial, entra no script (lista `PARAMETROS`) e em `referencias/legislacao_sp.md`.
 - Produto de segmento ainda não monitorado (ex.: ST de outro anexo): ler o anexo da CAT 68/19 do produto no dia.
+- **Pendente (22/12/2026):** Portaria SRE 52/2026 exclui mais itens da ST a partir de **01/02/2027** (alimentos, materiais
+  de construção, eletrodomésticos) - só fonte secundária. Em toda nota desses segmentos, conferir a data da entrada e o item
+  no texto oficial; ver `referencias/legislacao_sp.md`.
 
 Exemplo do porquê: em 19/11/2026 esta skill indicava a guia 063-2 para o Simples; a tabela oficial já dizia 046-2/04602.
 A analista é que pegou - isso não pode se repetir.

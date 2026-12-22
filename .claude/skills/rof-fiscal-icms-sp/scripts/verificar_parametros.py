@@ -44,6 +44,8 @@ PARAMETROS = [
      'Antecipação na entrada p/ medicamentos, bebidas, perfumaria, higiene e limpeza'),
     ('Portaria CAT 68/19 - anexos de ST e revogações', 'CAT68', ('anexos',), ['ANEXO XIV'],
      'Lista de segmentos com ST em SP (anexo revogado = sem ST)'),
+    ('Portaria CAT 68/19 - texto integral (itens de cada anexo)', 'CAT68', ('integral',), ['ANEXO XIV'],
+     'Inclusão/exclusão de ITENS da ST (ex.: Portaria SRE 52/2026, efeitos 01/02/2027) - os títulos dos anexos não mostram isso'),
     ('DARE-SP - códigos do Simples', 'DARE', ('dare',),
      ['04602', 'Diferencial de Alíquota (DeSTDA - DIF) - Simples Nacional', '14603'],
      'Simples: diferencial 046-2/04602; antecipação ST 146-6/14603'),
@@ -88,6 +90,10 @@ def extrair(texto, ext):
         for m in re.finditer(r'\nANEXO [IVXL]+\b[^\n]*\n[^\n]*\n[^\n]*', texto):
             out.append(' '.join(m.group(0).split()))
         return '\n'.join(out)
+    if ext[0] == 'integral':  # corpo da portaria, sem menus e rodapé do site
+        i = texto.find('PORTARIA CAT')
+        f = texto.rfind('Comentário')
+        return texto[i if i >= 0 else 0: f if f > i else len(texto)]
     if ext[0] == 'dare':
         linhas = [l.strip() for l in texto.split('\n') if re.search(r'\b\d{3}-\d\b|\b\d{5}\b|Simples Nacional', l)]
         i = next((k for k, l in enumerate(linhas) if 'novos códigos' in l), 0)
@@ -180,8 +186,12 @@ if __name__ == '__main__':
         ncm = a[a.index('--ncm') + 1] if '--ncm' in a else None
         dt = a[a.index('--data') + 1] if '--data' in a else None
         print('ST do produto (Portaria CAT 68/19, texto oficial):')
-        for l in st_do_produto(cest, ncm, dt):
-            print('  ', l)
+        try:
+            for l in st_do_produto(cest, ncm, dt):
+                print('  ', l)
+        except Exception as e:
+            print(f'   [FALHOU] não consegui ler a Portaria CAT 68/19 hoje ({e.__class__.__name__}) - ST do produto NÃO verificada; '
+                  'usar a última leitura de referencias/legislacao_sp.md com essa ressalva')
     ruins = [r for r in res if r[0] in ('MUDOU', 'REGRA?', 'FALHOU')]
     if ruins:
         print('\nATENÇÃO: há parâmetro mudado ou não verificado. Revisar ANTES de passar valor/guia/prazo à analista.')
