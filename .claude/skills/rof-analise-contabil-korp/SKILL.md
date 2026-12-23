@@ -7,6 +7,18 @@ description: "Análise contábil Korp. KORP INFORMÁTICA (Matriz CNPJ 03.623.045
 
 Atenção: esta **DCK** é a DCK SERVIÇOS DE T.I. LTDA (empresa 2 no sistema Korp). Não confundir com a D C GRUP DUNK'S (empresa 7 no Domínio, skill rof-contabilidade-dck).
 
+## COMO FAZER O MÊS (Korp e DCK)
+
+1. **Pedir:** balancete do mês e de 01/01 até o fim do mês (marcar "Desconsiderar Zeramento", período fechado no sistema), Diário do mês, extratos (bancos e aplicação) e relatório de serviços. Korp: Matriz, Filial e Consolidado. DCK: só a DCK.
+2. **Rodar** os passos 1 a 6 de `scripts/roteiro/` (ver `ROTEIRO.md`).
+3. **Analisar** o que o script não decide: conciliação bancária, conta de despesa de cada nota, pagamentos sem nota (adiantamento, não mandar lançar), adições e exclusões (Korp).
+4. **Corrigir** sem excluir: valor 0,01 com D e C na mesma conta, e anotar na lista de 1 centavo.
+5. **Entregar:** DRE explicada (PDF) e Excel com DRE e balancetes, só do mês, para `KORP\Balancetes`. A DRE no formato do cliente é uso interno, para vincular contas (aba "Vincular contas").
+
+**Aplicação financeira:** o saldo contábil tem de bater com o "Saldo Bruto" do extrato. IRRF só se lança quando aparecer no "Resumo da Movimentação" (come-cotas); a "Provisão IRRF" da "Posição para Saque" não se lança. Caso real: 148144, IR de 15% sobre o rendimento (452,90) lançado em 08/2026 contra a 2230.
+
+**DCK, o que muda:** empresa única (`config_dck_modelo.json`), Lucro Presumido (sem suspensão). Começar pelas pendências da seção 7 e pelo lançamento 154530 (27/11), com 44,80 a mais no crédito.
+
 ## 1. Empresas, bancos e contas
 
 | | Korp Matriz | Korp Filial | DCK |
