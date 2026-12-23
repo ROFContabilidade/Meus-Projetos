@@ -126,6 +126,12 @@ Convenções:
 
 **23/12/2026, Sicredi DCK 01/2026:** não há extrato (o arquivo veio de 2025); não pedir de novo. Decisão da Rosangela: validar pelo saldo. Saldo inicial do razão 333.723,41 = Banco Sicredi no Balanço de 31/12/2025; saldo do razão em 31/01/2026 246.421,40 = saldo anterior do extrato de 02/2026. Os lançamentos de janeiro não foram conferidos um a um.
 
+**23/12/2026, aplicações DCK em 30/11:**
+- Itaú CDB: saldo 1.406.452,82 = 1.350.000,00 aplicados + 56.452,82 de rendimentos lançados (jul–nov). Os extratos são telas "Posição detalhada" (arquivos `DCK APLIC MM.2026.jpg`).
+- **Valor IR / Valor IOF da tela do Itaú é provisão acumulada: não lançar.** Foram lançados de 07 a 11 (155189, 155190, 154996, 154997, 155191, 155192, 155193; 35.718,24). Deixar 0,01 (D e C 2871), não transferir para a conta da aplicação.
+- Sicredi (conta 2876): aplicado 3.980.509,12; saldo bruto 4.447.948,25 (467.439,13 de rendimento provisionado nos Sicredinvest). Pedir razão da 2876 para conferir. Perguntar se o rendimento provisionado deve ser lançado.
+- Itaú conta 98720-1, agência 3892. Extratos Sicredi em `Arquivos PRECISION Dominio/2026/DCK` (PDF em imagem: `pdftoppm` e ler).
+
 ## 7-B. Análise do balancete (começou em 22/12/2026)
 
 - Arquivos em `Korp/Analise_Balancete/`: balancetes 11/2026 (xlsx com nome .xls), plano de contas (`.txt` para consulta) e `scripts/analise.py`, que gera a planilha de achados e o consolidado.
