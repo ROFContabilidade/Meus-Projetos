@@ -126,7 +126,7 @@ Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar 
 
 **Pedir de uma vez só:** balancete Matriz e Filial do mês; relatório "Acompanhamento de Serviços" das duas; saldo final dos extratos Sicredi (Matriz, Filial) e Itaú; guias (ISS, PIS, COFINS, DARF 1708/5952).
 
-**Rodar:** `scripts/fechamento.py` (uso no cabeçalho). Ordem: balancete fecha → bancos → 2872 zero → 3086 zerada na Korp → receita × serviços → ISS/PIS/COFINS → retidos → saldos invertidos.
+**Rodar:** `scripts/roteiro/p01_conferir_balancete.py` (uso no cabeçalho). Ordem: balancete fecha → bancos → 2872 zero → 3086 zerada na Korp → receita × serviços → ISS/PIS/COFINS → retidos → saldos invertidos.
 
 **Regras:**
 - PIS 0,65% e COFINS 3% sobre Matriz + Filial somadas (uma guia só, pela Matriz). ISS 5% Matriz e 2% Filial.
@@ -136,7 +136,7 @@ Pedido da Rosangela (22/12/2026): analista que não perde tempo. Não verificar 
 
 ## 7-D. Meses fechados
 
-- **11/2026: PODE FECHAR** (22/12/2026). Todas as conferências do `fechamento.py` OK. 3085 = 1.358.271,90 (Matriz 308.390,72).
+- **11/2026: PODE FECHAR** (22/12/2026). Todas as conferências do passo 1 (balancete) OK. 3085 = 1.358.271,90 (Matriz 308.390,72).
 - Próximo: 12/2026. Observações antigas que não impedem: fornecedores devedor, 13º/férias devedor, 2822 com 33,49, IRRF da aplicação Sicredi, acumulado de receita (ver balancete desde 01/01).
 
 ## 7-E. Classificação das notas de fornecedores (pelo Diário do mês)
@@ -174,6 +174,10 @@ Erros de 11/2026: Robson Del Angelo (consultoria) em 2663; compra Kabum em 2875 
 
 **11/2026 (confirmado pelos balancetes 01/01–30/11 com `Desconsiderar Zeramento: Sim`):** resultado líquido Matriz -5.771.975,85 + Filial 5.265.176,16 = **-506.799,69**. Para a suspensão partir da linha **3125 (antes do IRPJ e da CSLL)**: a provisão (conta 2748, -393.070,86) volta como adição → **-113.728,83**; suspende, salvo outras adições líquidas acima disso. Na tela do balancete acumulado: Data Inicial 01/01 e `Desconsiderar Zeramento` marcado.
 
+## ROTEIRO MENSAL (usar primeiro)
+
+Passos 1 a 6 em `scripts/roteiro/`, na ordem descrita em `scripts/roteiro/ROTEIRO.md`, um config por empresa e mês. Vale para Korp e DCK (a DCK é a próxima).
+
 ## 8. Scripts (`scripts/`)
 
 | Script | Para que serve |
@@ -192,13 +196,13 @@ Os scripts usam os caminhos do repositório (`Korp/Conciliacao_Bancaria/...`). O
 
 ## DRE (BI) no formato do cliente
 
-`scripts/dre_bi.py` monta a DRE que o cliente quer (Matriz, Filial, Consolidado) e o De-Para conta → linha; é o vínculo a cadastrar no sistema. Ajustar no script os caminhos dos 3 balancetes do mês e os valores do "DRE (BI)" atual (dicionário `BI`). Saída: `Korp/Analise_Balancete/DRE_BI_Korp_MM-AAAA.xlsx`. Conferir: lucro líquido = linha 3122 do balancete consolidado.
+`scripts/roteiro/p04_dre_depara.py` monta a DRE que o cliente quer (Matriz, Filial, Consolidado) e o De-Para conta → linha; é o vínculo a cadastrar no sistema. Caminhos dos balancetes e valores do "DRE (BI)" atual (`bi_hoje`) vão no config. Saída: `Korp/Analise_Balancete/DRE_BI_Korp_MM-AAAA.xlsx`. Conferir: lucro líquido = linha 3122 do balancete consolidado.
 
 11/2026: correto -73.291,90; o "DRE (BI)" do sistema dá -122.434,95 (folhas por área não seguem as contas contábeis e Consultor Interno sai zerado). Grupo CS/Consultor Interno = Consultores (Rosangela, 22/12/2026). A confirmar: contas 2647/2680 (viagem adm.) na linha Comercial; 2648/2649/2651 sem linha no modelo.
 
 ## Lançamentos a 1 centavo (pedido de exclusão)
 
-Quando a Rosangela pedir "os lançamentos a 1 centavo", entregar direto, sem perguntar o que é: tabela com nº do lançamento, data, empresa, conta (D e C), valor original e motivo, para ela pedir a exclusão. Rodar `scripts/centavos.py` em todos os diários e razões disponíveis, somar a lista abaixo e dizer quais meses não foram pesquisados. Não incluir os "TROCO DO MES/MÊS ANTERIOR" da folha (ex.: 150504, 155255). Ao deixar um novo lançamento com 0,01, acrescentar aqui.
+Quando a Rosangela pedir "os lançamentos a 1 centavo", entregar direto, sem perguntar o que é: tabela com nº do lançamento, data, empresa, conta (D e C), valor original e motivo, para ela pedir a exclusão. Rodar `scripts/roteiro/p06_centavos.py` em todos os diários e razões disponíveis, somar a lista abaixo e dizer quais meses não foram pesquisados. Não incluir os "TROCO DO MES/MÊS ANTERIOR" da folha (ex.: 150504, 155255). Ao deixar um novo lançamento com 0,01, acrescentar aqui.
 
 | Lançamento | Data | Empresa | D e C | Valor original | Motivo |
 |---|---|---|---|---|---|
@@ -215,4 +219,4 @@ Como a Rosangela quer (22/12/2026): **só o mês** (sem acumulado) e **sem o for
 - `Korp_DRE_e_Balancetes_MM-AAAA.xlsx`: DRE explicada (Matriz, Filial, Consolidado, % e "o que é") e os balancetes da Matriz, da Filial e do Consolidado.
 - `Korp_DRE_explicada_MM-AAAA.pdf`: indicadores, cascata do faturamento ao resultado, "de cada R$ 100", pontos principais e a DRE explicada.
 
-Base: `scripts/relatorio_mensal.py` (pasta de trabalho em `KORP_TRABALHO`, balancetes convertidos em .xlsx; gera o d.html, que vira PDF pelo Playwright do Node). Rever os textos e valores fixos das explicações a cada mês e retirar o ajuste do 148144 quando os balancetes vierem reemitidos.
+Base: `scripts/roteiro/p05_dre_explicada.py` (config do mês; comentários e ajustes manuais vão no config).

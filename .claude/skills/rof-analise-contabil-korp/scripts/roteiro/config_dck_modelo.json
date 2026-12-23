@@ -1,0 +1,12 @@
+{
+ "empresa": "DCK", "mes": "11/2026", "regime": "presumido",
+ "cnpj": "13.645.287/0001-59",
+ "balancetes": {"DCK": "trabalho/DCK_11.xls"},
+ "balancetes_ano": {"DCK": "trabalho/DCK_01_a_11.xls"},
+ "diarios": ["trabalho/Diario_DCK_11.pdf"],
+ "plano_de_contas": "../../../../../Korp/Analise_Balancete/Plano_de_Contas_Korp.xls",
+ "saida": "trabalho/saida",
+ "extratos": {"DCK": {}},
+ "zerar_no_consolidado": [],
+ "aliquotas": {"pis": 0.0065, "cofins": 0.03}
+}
