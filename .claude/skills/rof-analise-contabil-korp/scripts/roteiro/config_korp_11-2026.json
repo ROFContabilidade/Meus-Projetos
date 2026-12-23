@@ -1,18 +1,172 @@
 {
- "empresa": "KORP", "mes": "11/2026", "regime": "real",
+ "empresa": "KORP",
+ "mes": "11/2026",
+ "regime": "real",
  "cnpj": "Matriz 03.623.045/0001-00 e Filial 03.623.045/0002-91",
- "balancetes": {"Matriz": "trabalho/Matriz_11.xls", "Filial": "trabalho/Filial_11.xls", "Consolidado": "trabalho/Consolidado_11.xls"},
- "balancetes_ano": {"Matriz": "trabalho/Matriz_01_a_11.xls", "Filial": "trabalho/Filial_01_a_11.xls", "Consolidado": "trabalho/Consolidado_01_a_11.xls"},
- "diarios": ["../../../../../Korp/Analise_Balancete/Diario_Consolidado_11-2026.pdf"],
+ "balancetes": {
+  "Matriz": "trabalho/Matriz_11.xls",
+  "Filial": "trabalho/Filial_11.xls",
+  "Consolidado": "trabalho/Consolidado_11.xls"
+ },
+ "balancetes_ano": {
+  "Matriz": "trabalho/Matriz_01_a_11.xls",
+  "Filial": "trabalho/Filial_01_a_11.xls",
+  "Consolidado": "trabalho/Consolidado_01_a_11.xls"
+ },
+ "diarios": [
+  "../../../../../Korp/Analise_Balancete/Diario_Consolidado_11-2026.pdf"
+ ],
  "plano_de_contas": "../../../../../Korp/Analise_Balancete/Plano_de_Contas_Korp.xls",
  "saida": "trabalho/saida",
- "ajustes": [{"motivo": "148144 corrigido depois da emissão dos balancetes (retirar se reemitidos)", "visoes": ["Filial", "Consolidado"], "contas": [3114, 2230], "valor": 452.90}],
- "extratos": {"Filial": {"3114": 281575.29}},
- "zerar_no_consolidado": [2872, 3086],
- "aliquotas": {"pis": 0.0065, "cofins": 0.03},
- "faturamento": {"Matriz": {"valor": 23893.43, "iss": 1194.68}, "Filial": {"valor": 500475.76, "iss": 10009.53}},
- "retidos": {"2498": 90.00, "2822": 312.49},
- "bi_hoje": {"MRR": 457481.19, "RSD": 11088, "RCI": 21800, "RLDU": 34000, "PIS": -3408.38, "COF": -15731.11, "ISS": -11204.21, "FD": -261004.82, "PJD": -110862.46, "FQ": -18059.08, "PJQ": -6944.90, "FS": -75137.88, "PJS": 0, "FC": 0, "PJC": -43597.04, "INF": -11941.06, "FADM": -29284.47, "CONT": -6160, "CADM": -33650.63, "CON": -3671.16, "CLT": -6460.37, "COMIS": -4180.26, "MKT": -989, "VIAG": -6217.72, "TELC": -585.04, "RF": 2867.56, "DF": -582.11},
- "ja_vinculadas": {"FS": [2891, 2913, 3010], "FQ": [2900, 2924, 3012], "CLT": [2323, 2577, 2578]},
- "comentarios": ["O custo do mês carrega provisões de férias e 13º na qualidade e no CS interno (16.592,61)."]
+ "ajustes": [
+  {
+   "motivo": "148144 corrigido depois da emissão dos balancetes (retirar se reemitidos)",
+   "visoes": [
+    "Filial",
+    "Consolidado"
+   ],
+   "contas": [
+    3114,
+    2230
+   ],
+   "valor": 452.9
+  }
+ ],
+ "extratos": {
+  "Filial": {
+   "3114": 281575.29
+  }
+ },
+ "zerar_no_consolidado": [
+  2872,
+  3086
+ ],
+ "aliquotas": {
+  "pis": 0.0065,
+  "cofins": 0.03
+ },
+ "faturamento": {
+  "Matriz": {
+   "valor": 23893.43,
+   "iss": 1194.68
+  },
+  "Filial": {
+   "valor": 500475.76,
+   "iss": 10009.53
+  }
+ },
+ "retidos": {
+  "2498": 90.0,
+  "2822": 312.49
+ },
+ "bi_hoje": {
+  "MRR": 457481.19,
+  "RSD": 11088,
+  "RCI": 21800,
+  "RLDU": 34000,
+  "PIS": -3408.38,
+  "COF": -15731.11,
+  "ISS": -11204.21,
+  "FD": -261004.82,
+  "PJD": -110862.46,
+  "FQ": -18059.08,
+  "PJQ": -6944.9,
+  "FS": -75137.88,
+  "PJS": 0,
+  "FC": 0,
+  "PJC": -43597.04,
+  "INF": -11941.06,
+  "FADM": -29284.47,
+  "CONT": -6160,
+  "CADM": -33650.63,
+  "CON": -3671.16,
+  "CLT": -6460.37,
+  "COMIS": -4180.26,
+  "MKT": -989,
+  "VIAG": -6217.72,
+  "TELC": -585.04,
+  "RF": 2867.56,
+  "DF": -582.11
+ },
+ "ja_vinculadas": {
+  "FS": [
+   2891,
+   2913,
+   3010
+  ],
+  "FQ": [
+   2900,
+   2924,
+   3012
+  ],
+  "CLT": [
+   2323,
+   2577,
+   2578
+  ]
+ },
+ "comentarios": [
+  "O custo do mês carrega provisões de férias e 13º na qualidade e no CS interno (16.592,61)."
+ ],
+ "conciliacao": [
+  {
+   "nome": "Matriz Sicredi",
+   "conta": "2871",
+   "razao": "razao_2871.pdf",
+   "extratos": [
+    "extrato_Matriz_Sicredi.pdf"
+   ],
+   "empresa": 1
+  },
+  {
+   "nome": "Matriz Itau",
+   "conta": "3029",
+   "razao": "razao_3029.pdf",
+   "extratos": [
+    "extrato_Matriz_Itau.pdf"
+   ],
+   "empresa": 1
+  },
+  {
+   "nome": "Filial Sicredi",
+   "conta": "2871",
+   "razao": "razao_2871.pdf",
+   "extratos": [
+    "extrato_Filial_Sicredi.pdf"
+   ],
+   "empresa": 9
+  }
+ ],
+ "aplicacoes": [
+  {
+   "nome": "Matriz Aplicacao Itau",
+   "conta": "3032",
+   "razao": "razao_3032.pdf",
+   "meses": {
+    "MM/AAAA": {
+     "saldo_bruto": 0,
+     "aplicado": 0,
+     "rendimento": 0,
+     "resgate": 0,
+     "ir": 0,
+     "iof": 0
+    }
+   }
+  },
+  {
+   "nome": "Filial Aplicacao Sicredi",
+   "conta": "3114",
+   "razao": "razao_3114.pdf",
+   "meses": {
+    "MM/AAAA": {
+     "saldo_bruto": 0,
+     "aplicado": 0,
+     "rendimento": 0,
+     "resgate": 0,
+     "ir": 0,
+     "iof": 0
+    }
+   }
+  }
+ ]
 }

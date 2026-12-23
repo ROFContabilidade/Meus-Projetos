@@ -1,12 +1,60 @@
 {
- "empresa": "DCK", "mes": "11/2026", "regime": "presumido",
+ "empresa": "DCK",
+ "mes": "11/2026",
+ "regime": "presumido",
  "cnpj": "13.645.287/0001-59",
- "balancetes": {"DCK": "trabalho/DCK_11.xls"},
- "balancetes_ano": {"DCK": "trabalho/DCK_01_a_11.xls"},
- "diarios": ["trabalho/Diario_DCK_11.pdf"],
+ "balancetes": {
+  "DCK": "trabalho/DCK_11.xls"
+ },
+ "balancetes_ano": {
+  "DCK": "trabalho/DCK_01_a_11.xls"
+ },
+ "diarios": [
+  "trabalho/Diario_DCK_11.pdf"
+ ],
  "plano_de_contas": "../../../../../Korp/Analise_Balancete/Plano_de_Contas_Korp.xls",
  "saida": "trabalho/saida",
- "extratos": {"DCK": {}},
+ "extratos": {
+  "DCK": {}
+ },
  "zerar_no_consolidado": [],
- "aliquotas": {"pis": 0.0065, "cofins": 0.03}
+ "aliquotas": {
+  "pis": 0.0065,
+  "cofins": 0.03
+ },
+ "conciliacao": [
+  {
+   "nome": "DCK Sicredi",
+   "conta": "2871",
+   "razao": "razao_2871.pdf",
+   "extratos": [
+    "extrato_DCK_Sicredi.pdf"
+   ]
+  },
+  {
+   "nome": "DCK Itau",
+   "conta": "CODIGO_ITAU_DCK",
+   "razao": "razao_CODIGO_ITAU_DCK.pdf",
+   "extratos": [
+    "extrato_DCK_Itau.pdf"
+   ]
+  }
+ ],
+ "aplicacoes": [
+  {
+   "nome": "DCK Aplicacao Itau",
+   "conta": "CODIGO_APLICACAO_DCK",
+   "razao": "razao_CODIGO_APLICACAO_DCK.pdf",
+   "meses": {
+    "MM/AAAA": {
+     "saldo_bruto": 0,
+     "aplicado": 0,
+     "rendimento": 0,
+     "resgate": 0,
+     "ir": 0,
+     "iof": 0
+    }
+   }
+  }
+ ]
 }

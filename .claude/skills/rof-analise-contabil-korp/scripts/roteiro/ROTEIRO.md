@@ -24,3 +24,19 @@ conciliação bancária (seção 2), comentários do passo 5 (`comentarios` no c
 - Os passos foram testados com dados da Korp (inclusive em modo de uma empresa só); ainda não com balancete da DCK.
 - `aliquotas`: confirmar PIS/COFINS da DCK no primeiro mês.
 - Pendências conhecidas (seção 7): mútuo 3086 sem 50.000 + 30.000 + 85.000 na DCK; lançamento 154530 com 44,80 a mais no crédito.
+
+## Passo 7 - banco e aplicação x razão (`p07_conciliar_banco.py config.json`)
+
+Fazer **todas** as contas, todo mês:
+
+| Empresa | Conta corrente | Aplicação |
+|---|---|---|
+| Korp Matriz | Sicredi 2871 e Itaú 3029 | Itaú 3032 |
+| Korp Filial | Sicredi 2871 | Sicredi 3114 |
+| DCK | Sicredi e Itaú | a aplicação que tiver extrato (códigos a confirmar) |
+
+- Se o balancete tiver movimento em outra conta de banco ou aplicação (ex.: Mercado Pago 3132, Bradesco 2837), incluir também.
+- Pedir: extrato de cada conta corrente (OFX é o melhor; PDF serve) e extrato de cada aplicação; razão de cada conta.
+- Extrato só em imagem: `../ocr.py` e `../parse_ext.py` antes.
+- Aplicação: copiar do extrato para o config o saldo bruto, aplicações, rendimento, resgates, IR e IOF do mês. Provisão de IR da "Posição para Saque" não entra.
+- Saída: `Conciliacao_<empresa>_<mes>.xlsx` (Resumo, Dias com diferença, Só no banco, Só no razão, Aplicações).

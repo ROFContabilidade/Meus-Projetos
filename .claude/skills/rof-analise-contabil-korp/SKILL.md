@@ -9,8 +9,8 @@ Atenção: esta **DCK** é a DCK SERVIÇOS DE T.I. LTDA (empresa 2 no sistema Ko
 
 ## COMO FAZER O MÊS (Korp e DCK)
 
-1. **Pedir:** balancete do mês e de 01/01 até o fim do mês (marcar "Desconsiderar Zeramento", período fechado no sistema), Diário do mês, extratos (bancos e aplicação) e relatório de serviços. Korp: Matriz, Filial e Consolidado. DCK: só a DCK.
-2. **Rodar** os passos 1 a 6 de `scripts/roteiro/` (ver `ROTEIRO.md`).
+1. **Pedir:** balancete do mês e de 01/01 até o fim do mês (marcar "Desconsiderar Zeramento", período fechado no sistema), Diário do mês, extratos (bancos e aplicação) relatório de serviços e o **razão de cada conta de banco e aplicação**. Korp: Matriz, Filial e Consolidado. DCK: só a DCK.
+2. **Rodar** os passos 1 a 7 de `scripts/roteiro/` (ver `ROTEIRO.md`). O passo 7 compara **todos** os extratos (corrente e aplicação, Sicredi e Itaú) com o razão de cada conta; é obrigatório.
 3. **Analisar** o que o script não decide: conciliação bancária, conta de despesa de cada nota, pagamentos sem nota (adiantamento, não mandar lançar), adições e exclusões (Korp).
 4. **Corrigir** sem excluir: valor 0,01 com D e C na mesma conta, e anotar na lista de 1 centavo.
 5. **Entregar:** DRE explicada (PDF) e Excel com DRE e balancetes, só do mês, para `KORP\Balancetes`. A DRE no formato do cliente é uso interno, para vincular contas (aba "Vincular contas").
