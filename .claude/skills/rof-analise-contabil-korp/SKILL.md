@@ -122,8 +122,9 @@ Convenções:
 2. DCK 14/05: 100,00 lançados como limpeza, mas o PIX foi para a Korp Filial.
 3. DCK 17/06 (400,00) e 20/07 (1.250,00): lançados como boletos de clientes, mas o dinheiro veio da Korp Matriz. Pode ser repasse de cliente que pagou na Korp.
 4. Documentos que faltam:
-   - extrato Sicredi da DCK de 01/2026;
    - extrato do Itaú da DCK (corrente e aplicação) de 06 a 11/2026 e os códigos dessas contas.
+
+**23/12/2026, Sicredi DCK 01/2026:** não há extrato (o arquivo veio de 2025); não pedir de novo. Decisão da Rosangela: validar pelo saldo. Saldo inicial do razão 333.723,41 = Banco Sicredi no Balanço de 31/12/2025; saldo do razão em 31/01/2026 246.421,40 = saldo anterior do extrato de 02/2026. Os lançamentos de janeiro não foram conferidos um a um.
 
 ## 7-B. Análise do balancete (começou em 22/12/2026)
 
