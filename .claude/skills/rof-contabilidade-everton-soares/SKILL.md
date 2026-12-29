@@ -60,7 +60,7 @@ Jan a nov: R$ 243.868,56. **Agosto diverge:** o resumo do topo soma 26.168,93 e 
 
 - **Asaas é passagem:** o cliente paga na Asaas, que repassa por Pix ao Nubank ou Sicoob. Em 2025 e no TXT de 05/2026 o lançamento é na entrada do banco (D 6 / C 504) e a taxa é D 373 / C 504. Não lançar de novo pelo extrato Asaas; usar o extrato Asaas para identificar o cliente.
 - Os arquivos `6624412e-...` são o **Nubank**, mesmo que a conversão diga "Asaas". Os de nome `Extrato Asaas` são a Asaas.
-- A planilha "Controle de Extratos" cita também Banco do Brasil: confirmar se há conta.
+- A planilha "Controle de Extratos" cita também Banco do Brasil: conferir nos extratos do mês se há conta.
 
 ## Plano usado em 2025 (ECD)
 Ativo/passivo: 48 cotas Viacred · 117/119 imobilizado · 593 consórcio · 127/128 depreciação acumulada · 152 empréstimo Viacredi · 612 empréstimo cartão · 188 pró-labore a pagar · 191 INSS · 479 Simples a recolher · 504 clientes diversos · 506 fornecedor · 510 honorários contábeis · **535 honorários advocatícios/outros (repasses)** · 579 distribuição de lucros · 610 empréstimos Everton · 613 adiantamento de clientes.
@@ -92,8 +92,8 @@ Só o titular: pró-labore R$ 1.621,00 (11/2026), INSS 11% R$ 178,31, líquido R
 
 ## Impostos
 - DAS 11/2026: R$ 2.397,38 sobre R$ 40.962,26 (5,85%), vencimento 21/12/2026. IRPJ, CSLL, PIS, Cofins e ISS; sem CPP.
-- **Parcelamento do Simples** pedido em 29/12/2026: PA 06 a 10/2026, R$ 8.843,75 em 24 x R$ 368,48. Primeira parcela até 30/12/2026, senão o pedido perde o efeito. Confirmar o pagamento e, depois, controlar as parcelas todo mês.
-- Contabilização do parcelamento: ainda não definida (não há conta no plano de 2025). Perguntar antes de lançar.
+- **Parcelamento do Simples** pedido em 29/12/2026: PA 06 a 10/2026, R$ 8.843,75 em 24 x R$ 368,48. Primeira parcela até 30/12/2026, senão o pedido perde o efeito. Procurar o comprovante na pasta `12_2026` e controlar as parcelas todo mês.
+- Contabilização do parcelamento: ainda não definida (não há conta no plano de 2025). Procurar no razão de 2026 a conta usada.
 
 ## Balanço de 2025 (ponto de partida de 2026)
 Receita R$ 253.040,41 · DAS R$ 15.813,30 · despesas R$ 119.315,57 · lucro R$ 117.911,54. Distribuição acumulada R$ 88.646,32 (R$ 85.000 em 2025). Lucros/prejuízos acumulados com saldo devedor de R$ 55.357,51, afetado por ajuste de exercícios anteriores (empréstimo, R$ 65.000).
@@ -110,7 +110,15 @@ Planilha "Controle de Extratos" de 25/11/2026: já lançados 04, 05, 06, 08 e 10
 6. Listar o que não identificou e perguntar. Não chutar conta.
 7. Gerar TXT (leiaute: skill `extrato-dominio`) e salvar na subpasta `Extrato` do mês.
 
-## Perguntas em aberto para a Rosangela
-- Asaas continua sem conta própria?
-- Qual conta para o parcelamento do Simples?
-- Pix para terceiros sem descrição (ex.: CPF mascarado): repasse (535) ou advogado associado (604)?
+## Outros prazos
+- Certificado digital A1 instalado no computador do Dr.: vence em 03/01/2027 (ficha de emissão).
+
+## Como trabalhar (pedidos da Rosangela)
+- Gastar poucos tokens: um mês por vez, abrir só o extrato, o relatório salvo e o bloco do mês no faturamento; não repetir o levantamento desta skill; respostas curtas.
+- Não devolver itens "a confirmar": conferir no razão, nos documentos e em fonte oficial e trazer a resposta.
+- Ela separa o que falta lançar e salva os relatórios na pasta; esperar o aviso dela antes de lançar.
+
+## A resolver no primeiro lançamento (conferir no razão de 2026)
+- Se a Asaas segue sem conta própria.
+- Conta do parcelamento do Simples.
+- Pix a terceiros sem descrição: repasse (535) ou advogado associado (604).
