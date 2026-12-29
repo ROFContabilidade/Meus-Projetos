@@ -1,9 +1,9 @@
 ---
-name: rof-contabilidade-everton-soares
-description: EVERTON SOARES SOCIEDADE INDIVIDUAL DE ADVOCACIA (Soares Advocacia FRG), CNPJ 43.174.172/0001-94, código 106 no Domínio, Simples Nacional Anexo IV, Fazenda Rio Grande/PR. Lançamentos contábeis, conciliação bancária (Sicoob, Viacredi, Nubank, Asaas), conferência do faturamento x NFS-e x DAS, folha/pró-labore e TXT para o Domínio. Use para qualquer extrato, razão, faturamento ou pergunta contábil desta empresa. Não confundir com a Lucas Soares (CNPJ 49.325.547/0001-56, empresa 84, Curitiba).
+name: soares-advocacia
+description: Soares Advocacia - EVERTON SOARES SOCIEDADE INDIVIDUAL DE ADVOCACIA, Soares FRG, CNPJ 43.174.172/0001-94, código 106 no Domínio, Simples Nacional Anexo IV, Fazenda Rio Grande/PR. Lançamentos contábeis, conciliação bancária (Sicoob, Viacredi, Nubank, Asaas), conferência do faturamento x NFS-e x DAS, folha/pró-labore e TXT para o Domínio. Use para qualquer extrato, razão, faturamento ou pergunta contábil desta empresa. Não confundir com a Lucas Soares (CNPJ 49.325.547/0001-56, empresa 84, Curitiba).
 ---
 
-# Everton Soares Sociedade Individual de Advocacia (empresa 106)
+# Soares Advocacia (Everton Soares Sociedade Individual de Advocacia, empresa 106)
 
 Perfil levantado em 29/12/2026. Antes de usar um valor daqui, conferir se continua valendo.
 
