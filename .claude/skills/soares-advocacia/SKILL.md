@@ -101,8 +101,19 @@ Receita R$ 253.040,41 · DAS R$ 15.813,30 · despesas R$ 119.315,57 · lucro R$ 
 ## Situação dos lançamentos 2026
 Planilha "Controle de Extratos" de 25/11/2026: já lançados 04, 05, 06, 08 e 10; prontos para lançar 07 e 09. 11 ainda não constava. Conferir no razão antes de gerar TXT, para não duplicar.
 
+## Conferência do Asaas (todo mês, obrigatória — pedido da Rosangela, 12/2026)
+O extrato do Asaas entra em toda conferência e antes de gerar qualquer TXT.
+1. Abrir o `Extrato Asaas` do mês (PDF, ou o `_extrato.md`) e fechar: saldo inicial + cobranças - taxas - transferências = saldo final.
+2. Casar cada cobrança recebida (cliente) com a linha do faturamento: a linha é o honorário; o que exceder é repasse.
+3. Casar cada transferência do Asaas com o crédito no banco. O crédito no banco não é recebimento novo.
+4. Crédito do próprio CNPJ no banco que não está no Asaas é transferência entre contas: procurar o débito na outra conta. Não lançar como recebimento de cliente.
+5. Saldo que fica no Asaas no fim do mês já foi recebido do cliente: considerar no repasse.
+6. Cobrança sem linha no faturamento, ou linha com taxa sem cobrança: apontar (nota pode estar faltando).
+
+Fechamento das entradas: o que entra além do faturamento é empréstimo (cartão, banco ou terceiros) ou repasse a cliente. Conferir também a data do TXT contra a data do banco (razão com data de fim de semana).
+
 ## Rotina do mês
-1. Ler todos os extratos do mês e conferir saldo inicial e final de cada conta.
+1. Ler todos os extratos do mês, inclusive o do Asaas, e conferir saldo inicial e final de cada conta.
 2. Conferir o mês no razão (não duplicar).
 3. Casar créditos com a planilha de faturamento (cliente, acordo, sucumbência, repasse).
 4. Faturamento = soma das NFS-e = base do DAS. Apontar diferença.
