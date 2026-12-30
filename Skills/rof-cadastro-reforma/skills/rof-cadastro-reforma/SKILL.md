@@ -13,7 +13,8 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 "Enviada" e "Ajustada" só quando a usuária disser.
 
 ## Como fazer cada empresa
-1. Ler as NF-e/NFC-e de saída do ano (NFe_CFe_XML_*.zip ou DownloadDFe_*.zip nas pastas mensais), só as emitidas pelo CNPJ da empresa.
+1. Ler todas as notas de ENTRADA de janeiro a novembro que houver na pasta do cliente (DownloadDFe_*.zip, NFe.zip, notasXML, xml_nfe), sem repetir nota. Fora: consumo, embalagem, material de propaganda, brindes, combustível e ingredientes. Indústria e marmoraria: os produtos vendidos saem das notas de venda, porque a entrada é matéria-prima.
+   Quem salva na pasta do cliente e mantém o controle sou eu; a usuária não precisa clicar nem salvar nada.
 2. Uma planilha por empresa, nunca misturar. Nome: `<código>_<Empresa>_Cadastro_NFe_2027.xlsx`, na pasta 2026 da empresa.
 3. Abas: Parametros (CRT, CSOSN/CST, datas), Operacoes (CFOP, CST IBS/CBS, cClassTrib), Produtos (NCM e CEST de hoje e corretos, o que mudar).
 4. Conferir cada NCM na tabela oficial antes de entregar. Sem o nome do escritório no material do cliente.
@@ -34,4 +35,10 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 | 29/12/2026 | 67 Ligiane | Planilha salva, com 19,5% e 12%; corrigir CRT para 3 já em janeiro |
 | 29/12/2026 | 18 GL Car | Planilha salva; conferir notas 56 e 57 (11/2026) |
 | 29/12/2026 | 23 Marca Metal | Planilha salva (notas de 07 a 10/2026) |
+| 29/12/2026 | 148 Mundo Marceneiro | Planilha salva (entradas 03 a 11) |
+| 29/12/2026 | 20 Aphrodite | Planilha salva (entradas 03 a 11) |
+| 29/12/2026 | 1005 Miss Mohr | Planilha salva (entradas 02 a 11) |
+| 29/12/2026 | 110 Cacau Ribeiro | Planilha salva (entradas 01 a 10) |
+| 29/12/2026 | 85 Leticia Doces | Planilha salva, revenda (entradas 05 a 11) |
+| 29/12/2026 | 80 LFE, 82 FWS, 161 UPEC | Planilhas salvas, pelas notas de venda (indústria) |
 | 29/12/2026 | Controle | Criado com 27 empresas do Simples com venda de produto |
