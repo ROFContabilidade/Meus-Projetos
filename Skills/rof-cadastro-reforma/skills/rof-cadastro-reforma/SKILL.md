@@ -29,6 +29,47 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 - PR, alíquota 19,5%: consumidor final paga 19,5%; venda a contribuinte que revende ou industrializa tem carga de 12% (CST 51, diferimento 38,46%, cBenef PR830001).
 - Veículos usados: CEST 25.003.00 (até 1.000 cm³, NCM 8703.21.00), 25.004.00 (até 1.500, 8703.22.10), 25.006.00 (até 3.000, 8703.23.10), 26.001.00 (moto, 8711).
 
+## Conferência antes de entregar (auditoria de 30/12/2026)
+
+- O NCM da nota de compra não é prova: comparar cada NCM com a descrição do produto. Fornecedor repete um NCM para tudo.
+- O CEST da nota de compra também erra (chiclete veio com CEST de bebida; CEST 28 é porta a porta). CEST tem que casar com o NCM.
+- Venda 5405 / CSOSN 500 sem CEST não pode sair: preencher o CEST.
+- Para corrigir uma planilha, baixar a versão que está no Drive; a cópia local pode estar desatualizada (a da Artsu estava).
+- Antes de fazer ou manter planilha, ver se a empresa está ativa: 110 Cacau Ribeiro foi baixada em 30/11/2026.
+
+### CEST conferidos
+| NCM | CEST | Produto |
+|---|---|---|
+| 2202.10.00 lata | 03.010.02 | Refrigerante |
+| 2202.99.00 até 599 ml | 03.013.00 | Energético |
+| 2202.99.00 de 600 ml ou mais | 03.014.00 | Energético |
+| 8708 (sem item próprio) | 01.999.00 | Outras autopeças |
+| 3303.00.20 | 20.008.00 | Água de colônia |
+| 3304.99.90 | 20.015.00 | Outros produtos de cuidado da pele |
+| 3307.20.90 | 20.029.00 | Outros desodorantes |
+| 3401.30.00 | 20.037.00 | Sabonete líquido ou em creme |
+
+Fontes: anexos estaduais de SEFAZ-RO, SEFAZ-PB e SEFAZ-PE (o decreto de PE foi revogado em 2024 e serviu só para os códigos do segmento 20). O CONFAZ estava fora do ar.
+
+## Correções da auditoria ainda NÃO aplicadas nas planilhas
+| Empresa | Corrigir |
+|---|---|
+| 110 Cacau Ribeiro | Baixada: planilha não precisa; tirar do controle como pendência |
+| 20 Aphrodite | 66 itens 5405 sem CEST. NCM da compra errado: algemas, chicotes, camisolas, conjuntos e gel em 6108.21.00; lingerie em 6112.12.00 (agasalho); boné em 6109.90.00; plug de alumínio em 3904.22.00; cinta em 8509.90.00 |
+| 85 Leticia Doces | CEST nos 14 energéticos |
+| 75 A F Emerich | CEST 01.999.00 nos 5 itens 8708.29.99 |
+| 1005 Miss Mohr | CEST em 3 itens; polo está em 6205.20.00/6109.10.00 (é 6105.10.00); "T-shirt" em 6117.80.90 (é 6109.10.00); blusa térmica em 6204.62.00; "Camisas Diversas" e "Saias Diversas" em 6202.30.00 |
+| 120 Guria Chic | Legging, short e macacão de malha em 6109.10.00 (são calça/short 6104.6x ou 6114.30.00) |
+| 15 Império Baggio | Tirar CEST de bebida dos chicletes (NCM 1704.10.00) |
+| 39 Artsu | CEST 03.010.02 na Coca-Cola lata |
+| 72 Loucos por Papelaria | Limpa telas em 2909.44.11 e spray de cabelo em 3213.90.00 não conferem |
+| 30 F.V.S | Oxidante em 2847.00.00: creme oxidante de cabelo é 3305.90.00 |
+| 148 Mundo Marceneiro | "MDF AVARIA 15MM" em 4410.12.10 (é MDF, posição 4411) |
+
+Os NCM sugeridos são classificação pela descrição; conferir na tabela oficial ao aplicar.
+
+Ainda não auditado: cobertura das notas por empresa, controle x Drive, planilha da FWL, mapeamento, e a comparação das demais cópias locais com o Drive.
+
 ## Registro
 | Data | Empresa | Feito |
 |---|---|---|
@@ -56,3 +97,4 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 | 30/12/2026 | 156 Dona Maria | Planilha salva (cupons 09 a 11); refeição 5101, bebida com ST 5405/500 |
 | 30/12/2026 | 97 L. Vitória | Planilha salva (cupons 12/2025 a 05/2026); cupom sai com NCM 00000000 |
 | 30/12/2026 | 59, 150, 157 | Conferidas: não emitem nota de venda |
+| 30/12/2026 | Auditoria | Parcial: NCM, CEST e 5405; correções listadas acima, ainda não aplicadas |
