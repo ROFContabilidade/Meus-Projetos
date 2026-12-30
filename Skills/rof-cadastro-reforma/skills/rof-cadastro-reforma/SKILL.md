@@ -20,6 +20,8 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 4. Conferir cada NCM na tabela oficial antes de entregar. Sem o nome do escritório no material do cliente.
 5. Atualizar o controle e o registro abaixo, com a data.
 
+6. Só marcar "Sem nota emitida" depois de procurar na pasta inteira do cliente, todos os meses: cupons (NFC-e, `*-nfce.zip`), NF-e, DownloadDFe, XML solto, relatórios `Saídas.xls` e o nome pela razão social (ex.: Dona Maria = M C da Silva).
+
 ## Regras
 - Simples puro: IBS/CBS nos documentos a partir de 01/03/2027, CRT 1, CST 000, cClassTrib 000001, cAtivSN 01 em venda e industrialização, sem destaque.
 - Híbrido e regime normal: desde 01/01/2027; CBS 10,4%, IBS UF 0,05%, IBS Mun 0,05%; cobrança e fim do PIS/Cofins em 01/03/2027.
@@ -50,3 +52,7 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 | 29/12/2026 | 39 Artsu | Planilha salva (compras e vendas 07 e 08) |
 | 29/12/2026 | 64 LMP3 | Não precisa: só serviço |
 | 29/12/2026 | 163 D M O | Sem pasta e sem notas no Drive |
+| 30/12/2026 | 30 F.V.S | Planilha salva (vendas 12/2025 a 03/2026); SP sem ICMS-ST de cosméticos desde 01/04/2026 |
+| 30/12/2026 | 156 Dona Maria | Planilha salva (cupons 09 a 11); refeição 5101, bebida com ST 5405/500 |
+| 30/12/2026 | 97 L. Vitória | Planilha salva (cupons 12/2025 a 05/2026); cupom sai com NCM 00000000 |
+| 30/12/2026 | 59, 150, 157 | Conferidas: não emitem nota de venda |
