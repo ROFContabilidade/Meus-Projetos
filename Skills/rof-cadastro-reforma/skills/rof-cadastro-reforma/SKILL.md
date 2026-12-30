@@ -9,11 +9,11 @@ description: Controle do cadastro de produtos para IBS/CBS 2027 das empresas do 
 `Controle_Cadastro_IBS_CBS_2027.xlsx`, na mesma pasta do Drive de "Regime normal ou hibrido.xlsx".
 Usar sempre o mais recente e manter só um: subir a versão nova e mandar a anterior para a lixeira.
 Colunas: situação, data da planilha, arquivo, envio ao cliente, ajuste no sistema.
-Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sistema, Sem nota emitida.
+Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sistema, Sem nota emitida, Não precisa, Sem notas no Drive.
 "Enviada" e "Ajustada" só quando a usuária disser.
 
 ## Como fazer cada empresa
-1. Ler todas as notas de ENTRADA de janeiro a novembro que houver na pasta do cliente (DownloadDFe_*.zip, NFe.zip, notasXML, xml_nfe), sem repetir nota. Fora: consumo, embalagem, material de propaganda, brindes, combustível e ingredientes. Indústria e marmoraria: os produtos vendidos saem das notas de venda, porque a entrada é matéria-prima.
+1. Ler todas as notas de ENTRADA de janeiro a novembro que houver na pasta do cliente (DownloadDFe_*.zip, NFe.zip, notasXML, xml_nfe), sem repetir nota (paginar a busca até o fim: os meses antigos ficam nas subpastas, inclusive `full_AAAAMMDD_*.zip`). Fora: consumo, embalagem, material de propaganda, brindes, combustível e ingredientes. Indústria e marmoraria: os produtos vendidos saem das notas de venda, porque a entrada é matéria-prima.
    Quem salva na pasta do cliente e mantém o controle sou eu; a usuária não precisa clicar nem salvar nada.
 2. Uma planilha por empresa, nunca misturar. Nome: `<código>_<Empresa>_Cadastro_NFe_2027.xlsx`, na pasta 2026 da empresa.
 3. Abas: Parametros (CRT, CSOSN/CST, datas), Operacoes (CFOP, CST IBS/CBS, cClassTrib), Produtos (NCM e CEST de hoje e corretos, o que mudar).
@@ -42,3 +42,11 @@ Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sist
 | 29/12/2026 | 85 Leticia Doces | Planilha salva, revenda (entradas 05 a 11) |
 | 29/12/2026 | 80 LFE, 82 FWS, 161 UPEC | Planilhas salvas, pelas notas de venda (indústria) |
 | 29/12/2026 | Controle | Criado com 27 empresas do Simples com venda de produto |
+| 29/12/2026 | 15 Império Baggio | Planilha salva (entradas 02 a 11), revenda |
+| 29/12/2026 | 75 A F Emerich, 115 G M | Planilhas salvas (entradas 08 a 11 e 09 a 11) |
+| 29/12/2026 | 120 Guria Chic, 72 Loucos por Papelaria | Planilhas salvas (entradas 02 a 11 e 06 a 11) |
+| 29/12/2026 | 34, 118 e 66 Óticas | Planilhas salvas (entradas 02/03 a 11) |
+| 29/12/2026 | 25 Celular no Boleto | Planilha salva (vendas 08 a 11); NCM errado em todos os itens |
+| 29/12/2026 | 39 Artsu | Planilha salva (compras e vendas 07 e 08) |
+| 29/12/2026 | 64 LMP3 | Não precisa: só serviço |
+| 29/12/2026 | 163 D M O | Sem pasta e sem notas no Drive |
