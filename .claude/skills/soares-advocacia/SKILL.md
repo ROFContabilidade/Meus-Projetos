@@ -118,6 +118,9 @@ O que entra além disso é empréstimo de terceiro ou repasse a cliente, nunca 5
 1. Conferir planilha de faturamento x PGDAS (declaração; se só houver a guia, recalcular pela alíquota do RBT12) x crédito líquido na 504 do TXT x 411.
 2. Se algum não bater, não entregar o TXT: achar a diferença.
 
+## Achar o repasse no extrato (pedido da Rosangela, 12/2026)
+Para cada entrada grande, procurar nos dias seguintes um pagamento (ou a soma de alguns) cerca de 30% menor que ela: isso pode ser repasse, e esses pagamentos entram como repasse (535).
+
 ## Rotina do mês
 1. Ler todos os extratos do mês, inclusive o do Asaas, e conferir saldo inicial e final de cada conta.
 2. Conferir o mês no razão (não duplicar).
