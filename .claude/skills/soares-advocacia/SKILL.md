@@ -112,6 +112,12 @@ O extrato do Asaas entra em toda conferência e antes de gerar qualquer TXT.
 
 Fechamento das entradas: o que entra além do faturamento é empréstimo (cartão, banco ou terceiros) ou repasse a cliente. Conferir também a data do TXT contra a data do banco (razão com data de fim de semana).
 
+## Trava da conta 504 (antes de entregar ou subir qualquer TXT — pedido da Rosangela, 12/2026)
+Em cada mês, o que é creditado na 504 (extrato, mais o que entrou em dinheiro no caixa) tem de ser igual à receita declarada no PGDAS. Sem diferença.
+O que entra além disso é empréstimo de terceiro ou repasse a cliente, nunca 504.
+1. Conferir planilha de faturamento x PGDAS (declaração; se só houver a guia, recalcular pela alíquota do RBT12) x crédito líquido na 504 do TXT x 411.
+2. Se algum não bater, não entregar o TXT: achar a diferença.
+
 ## Rotina do mês
 1. Ler todos os extratos do mês, inclusive o do Asaas, e conferir saldo inicial e final de cada conta.
 2. Conferir o mês no razão (não duplicar).
