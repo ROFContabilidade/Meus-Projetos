@@ -1,0 +1,37 @@
+---
+name: rof-cadastro-reforma
+description: Controle do cadastro de produtos para IBS/CBS 2027 das empresas do escritório. Usar ao pedirem planilha de ajuste de cadastro, mapeamento Simples/reforma, ou para saber o que já foi feito e quando.
+---
+
+# Cadastro IBS/CBS 2027: controle
+
+## Onde está o controle
+`Controle_Cadastro_IBS_CBS_2027.xlsx`, na mesma pasta do Drive de "Regime normal ou hibrido.xlsx".
+Usar sempre o mais recente e manter só um: subir a versão nova e mandar a anterior para a lixeira.
+Colunas: situação, data da planilha, arquivo, envio ao cliente, ajuste no sistema.
+Situações: Não iniciada, Planilha salva, Enviada ao cliente, Ajustada no sistema, Sem nota emitida.
+"Enviada" e "Ajustada" só quando a usuária disser.
+
+## Como fazer cada empresa
+1. Ler as NF-e/NFC-e de saída do ano (NFe_CFe_XML_*.zip ou DownloadDFe_*.zip nas pastas mensais), só as emitidas pelo CNPJ da empresa.
+2. Uma planilha por empresa, nunca misturar. Nome: `<código>_<Empresa>_Cadastro_NFe_2027.xlsx`, na pasta 2026 da empresa.
+3. Abas: Parametros (CRT, CSOSN/CST, datas), Operacoes (CFOP, CST IBS/CBS, cClassTrib), Produtos (NCM e CEST de hoje e corretos, o que mudar).
+4. Conferir cada NCM na tabela oficial antes de entregar. Sem o nome do escritório no material do cliente.
+5. Atualizar o controle e o registro abaixo, com a data.
+
+## Regras
+- Simples puro: IBS/CBS nos documentos a partir de 01/03/2027, CRT 1, CST 000, cClassTrib 000001, cAtivSN 01 em venda e industrialização, sem destaque.
+- Híbrido e regime normal: desde 01/01/2027; CBS 10,4%, IBS UF 0,05%, IBS Mun 0,05%; cobrança e fim do PIS/Cofins em 01/03/2027.
+- Venda para outro estado a não contribuinte: 6107 (produção) ou 6108 (revenda).
+- PR, alíquota 19,5%: consumidor final paga 19,5%; venda a contribuinte que revende ou industrializa tem carga de 12% (CST 51, diferimento 38,46%, cBenef PR830001).
+- Veículos usados: CEST 25.003.00 (até 1.000 cm³, NCM 8703.21.00), 25.004.00 (até 1.500, 8703.22.10), 25.006.00 (até 3.000, 8703.23.10), 26.001.00 (moto, 8711).
+
+## Registro
+| Data | Empresa | Feito |
+|---|---|---|
+| 29/12/2026 | 164 FWL Indústria | Planilha de cadastro (híbrido) |
+| 29/12/2026 | 147 SDM Compensados | Planilha salva |
+| 29/12/2026 | 67 Ligiane | Planilha salva, com 19,5% e 12%; corrigir CRT para 3 já em janeiro |
+| 29/12/2026 | 18 GL Car | Planilha salva; conferir notas 56 e 57 (11/2026) |
+| 29/12/2026 | 23 Marca Metal | Planilha salva (notas de 07 a 10/2026) |
+| 29/12/2026 | Controle | Criado com 27 empresas do Simples com venda de produto |
